@@ -373,6 +373,7 @@ export default function Calculator({ strings, brand }: { strings: UiStrings; bra
           <PrimaryAction
             type="submit"
             onClick={run}
+            data-jtbd-action="calculate"
             aria-disabled={notReady || undefined}
             aria-busy={busy || undefined}
           >
