@@ -1,0 +1,413 @@
+"use client";
+
+import { useEffect, useRef, useState, type ChangeEvent, type ReactNode } from "react";
+import { Field, Fields, PrimaryAction, ToolFrame } from "../Layout";
+import { formatMessage, type UiStrings } from "@/lib/ui-strings";
+import { SIGNS, computePair, parseBirthday, verdictKey } from "@/lib/match";
+
+type PairResult = NonNullable<ReturnType<typeof computePair>>;
+type Sign = (typeof SIGNS)[number];
+
+/** Element colours, shared by the wheel's nodes and the shareable card. */
+const DOT: Record<string, string> = {
+  fire: "#E4693B",
+  earth: "#7C9A5A",
+  air: "#D9C25E",
+  water: "#5E9BB0",
+};
+
+function ElementReadout({ sign }: { sign: Sign }) {
+  return (
+    <span className="zdc-element">
+      <span className={`element-dot ${sign.element}`} aria-hidden="true" />
+      {sign.element}
+    </span>
+  );
+}
+
+/** The aspect wheel: twelve ticks, the pair's chord, the score at the centre. */
+function Ring({ result, strings }: { result: PairResult; strings: UiStrings }) {
+  const at = (index: number, radius: number) => {
+    const rad = ((index * 30 - 90) * Math.PI) / 180;
+    return { x: 140 + radius * Math.cos(rad), y: 140 + radius * Math.sin(rad) };
+  };
+  const indexA = SIGNS.findIndex((sign) => sign.id === result.a.id);
+  const indexB = SIGNS.findIndex((sign) => sign.id === result.b.id);
+  return (
+    <svg
+      className="zdc-ring"
+      viewBox="0 0 280 280"
+      role="img"
+      aria-label={formatMessage(strings.ariaResult, {
+        a: result.a.name,
+        b: result.b.name,
+        score: result.score,
+        aspect: result.aspect.name,
+      })}
+    >
+      <circle className="zdc-ring-track" cx="140" cy="140" r="112" />
+      {SIGNS.map((sign, index) => {
+        const inner = at(index, 106);
+        const outer = at(index, 118);
+        const label = at(index, 133);
+        const inPair = index === indexA || index === indexB;
+        return (
+          <g key={sign.id} className={`zdc-tick${inPair ? " is-in" : ""}`}>
+            <line x1={inner.x} y1={inner.y} x2={outer.x} y2={outer.y} />
+            <text x={label.x} y={label.y} textAnchor="middle" dominantBaseline="central">
+              {sign.name.slice(0, 3)}
+            </text>
+          </g>
+        );
+      })}
+      {indexA === indexB ? (
+        <circle className={`zdc-node ${result.a.element}`} cx={at(indexA, 112).x} cy={at(indexA, 112).y} r="9" />
+      ) : (
+        <>
+          <line
+            className="zdc-chord"
+            x1={at(indexA, 112).x}
+            y1={at(indexA, 112).y}
+            x2={at(indexB, 112).x}
+            y2={at(indexB, 112).y}
+          />
+          <circle className={`zdc-node ${result.a.element}`} cx={at(indexA, 112).x} cy={at(indexA, 112).y} r="7" />
+          <circle className={`zdc-node ${result.b.element}`} cx={at(indexB, 112).x} cy={at(indexB, 112).y} r="7" />
+        </>
+      )}
+      <text className="zdc-score" x="140" y="136">{result.score}%</text>
+      <text className="zdc-score-word" x="140" y="168">{strings.matchWord}</text>
+    </svg>
+  );
+}
+
+/** The shareable result card, drawn on a canvas from the real result. */
+async function drawCard(pair: PairResult, strings: UiStrings, brand: string | undefined): Promise<Blob | null> {
+  try {
+    await Promise.all([
+      document.fonts.load("64px Gloock"),
+      document.fonts.load("500 30px 'Instrument Sans'"),
+    ]).catch(() => undefined);
+  } catch {
+    /* the fallback serif is fine */
+  }
+  const W = 1080;
+  const H = 1350;
+  const canvas = document.createElement("canvas");
+  canvas.width = W;
+  canvas.height = H;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return null;
+  const cx = W / 2;
+  const cy = 560;
+  const r = 300;
+  const at = (index: number, radius: number) => {
+    const rad = ((index * 30 - 90) * Math.PI) / 180;
+    return { x: cx + radius * Math.cos(rad), y: cy + radius * Math.sin(rad) };
+  };
+  ctx.fillStyle = "#0C2A2E";
+  ctx.fillRect(0, 0, W, H);
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  ctx.fillStyle = "#F4EFE4";
+  ctx.font = "64px Gloock, Georgia, serif";
+  ctx.fillText(`${pair.a.name} & ${pair.b.name}`, cx, 106);
+  ctx.strokeStyle = "#2C555B";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.arc(cx, cy, r, 0, Math.PI * 2);
+  ctx.stroke();
+  ctx.font = "26px 'Instrument Sans', Arial, sans-serif";
+  SIGNS.forEach((sign, index) => {
+    const inner = at(index, r - 8);
+    const outer = at(index, r + 8);
+    const label = at(index, r + 38);
+    ctx.beginPath();
+    ctx.moveTo(inner.x, inner.y);
+    ctx.lineTo(outer.x, outer.y);
+    ctx.stroke();
+    ctx.fillStyle = "#F4EFE4";
+    ctx.fillText(sign.name.slice(0, 3), label.x, label.y);
+  });
+  const ia = SIGNS.findIndex((sign) => sign.id === pair.a.id);
+  const ib = SIGNS.findIndex((sign) => sign.id === pair.b.id);
+  ctx.lineCap = "round";
+  if (ia === ib) {
+    const p = at(ia, r);
+    ctx.fillStyle = DOT[SIGNS[ia].element];
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, 15, 0, Math.PI * 2);
+    ctx.fill();
+  } else {
+    const pa = at(ia, r);
+    const pb = at(ib, r);
+    ctx.strokeStyle = "#E9B44C";
+    ctx.lineWidth = 6;
+    ctx.beginPath();
+    ctx.moveTo(pa.x, pa.y);
+    ctx.lineTo(pb.x, pb.y);
+    ctx.stroke();
+    ctx.fillStyle = DOT[SIGNS[ia].element];
+    ctx.beginPath();
+    ctx.arc(pa.x, pa.y, 13, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = DOT[SIGNS[ib].element];
+    ctx.beginPath();
+    ctx.arc(pb.x, pb.y, 13, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.fillStyle = "#E9B44C";
+  ctx.font = "150px Gloock, Georgia, serif";
+  ctx.fillText(`${pair.score}%`, cx, cy + 8);
+  ctx.fillStyle = "#F4EFE4";
+  ctx.font = "500 34px 'Instrument Sans', Arial, sans-serif";
+  ctx.fillText(strings.matchWord, cx, cy + 112);
+  const base = cy + r + 92;
+  ctx.fillStyle = "#F4EFE4";
+  ctx.font = "600 44px 'Instrument Sans', Arial, sans-serif";
+  ctx.fillText(String(strings[verdictKey(pair.score)]), cx, base);
+  ctx.fillStyle = "#AEC3C1";
+  ctx.font = "30px 'Instrument Sans', Arial, sans-serif";
+  ctx.fillText(`${pair.aspect.name} (${pair.aspect.degrees}\u00B0)`, cx, base + 58);
+  ctx.fillStyle = "#A9C0BE";
+  ctx.font = "28px 'Instrument Sans', Arial, sans-serif";
+  ctx.fillText(brand || "Zodiac Compatibility Calculator", cx, H - 72);
+  return new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png"));
+}
+
+export default function Calculator({ strings, brand }: { strings: UiStrings; brand?: string }) {
+  const [a, setA] = useState("leo");
+  const [b, setB] = useState("aries");
+  const [birthA, setBirthA] = useState("");
+  const [birthB, setBirthB] = useState("");
+  const [badA, setBadA] = useState(false);
+  const [badB, setBadB] = useState(false);
+  const [result, setResult] = useState<PairResult | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const [notice, setNotice] = useState<string | null>(null);
+  const timer = useRef<number | null>(null);
+  const latest = useRef({ a, b, live: false, busy: false });
+  latest.current = { a, b, live: result !== null, busy };
+
+  useEffect(() => () => { if (timer.current) window.clearTimeout(timer.current); }, []);
+
+  const run = () => {
+    if (latest.current.busy) return;
+    if (!latest.current.a || !latest.current.b) return;
+    setBusy(true);
+    setNotice(null);
+    timer.current = window.setTimeout(() => {
+      const pair = computePair(latest.current.a, latest.current.b);
+      setResult(pair);
+      setBusy(false);
+    }, 420);
+  };
+
+  // After the first result the tool re-scores in place as either input changes.
+  useEffect(() => {
+    if (!latest.current.live || latest.current.busy) return;
+    if (!a || !b) { setResult(null); return; }
+    setResult(computePair(a, b));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [a, b]);
+
+  const setBirth = (side: "a" | "b", raw: string) => {
+    const text = raw.trim();
+    if (side === "a") {
+      setBirthA(raw);
+      if (!text) { setBadA(false); return; }
+      const sign = parseBirthday(text);
+      setBadA(!sign);
+      if (sign) setA(sign.id);
+    } else {
+      setBirthB(raw);
+      if (!text) { setBadB(false); return; }
+      const sign = parseBirthday(text);
+      setBadB(!sign);
+      if (sign) setB(sign.id);
+    }
+  };
+
+  const copy = async () => {
+    if (!result) return;
+    const text = `${result.a.name} & ${result.b.name}: ${result.score}% match — ${result.aspect.name} (${result.aspect.degrees}\u00B0). ${result.reading}`;
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      try {
+        const area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        document.execCommand("copy");
+        area.remove();
+      } catch {
+        setNotice(strings.copyFailed);
+        return;
+      }
+    }
+    setCopied(true);
+    window.setTimeout(() => setCopied(false), 2500);
+  };
+
+  const download = async () => {
+    if (!result) return;
+    try {
+      const blob = await drawCard(result, strings, brand);
+      if (!blob) { setNotice(strings.saveFailed); return; }
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = `zodiac-${result.a.id}-${result.b.id}-${result.score}.png`;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 4000);
+    } catch {
+      setNotice(strings.saveFailed);
+    }
+  };
+
+  const reset = () => {
+    if (timer.current) window.clearTimeout(timer.current);
+    setBusy(false);
+    setResult(null);
+    setA("");
+    setB("");
+    setBirthA("");
+    setBirthB("");
+    setBadA(false);
+    setBadB(false);
+    setCopied(false);
+    setNotice(null);
+  };
+
+  const derivedA = birthA.trim() ? parseBirthday(birthA.trim()) : null;
+  const derivedB = birthB.trim() ? parseBirthday(birthB.trim()) : null;
+  const notReady = !a || !b;
+
+  const signField = (
+    side: "a" | "b",
+    id: string,
+    hook: string,
+    label: string,
+    value: string,
+    onChange: (event: ChangeEvent<HTMLSelectElement>) => void,
+  ) => {
+    const chosen = SIGNS.find((sign) => sign.id === value);
+    return (
+      <Field
+        label={label}
+        htmlFor={id}
+        value={chosen ? <ElementReadout sign={chosen} /> : null}
+      >
+        <select id={id} data-tool-input={hook} value={value} onChange={onChange}>
+          <option value="" disabled>{strings.signPlaceholder}</option>
+          {SIGNS.map((sign) => (
+            <option key={sign.id} value={sign.id}>{sign.name}</option>
+          ))}
+        </select>
+      </Field>
+    );
+  };
+
+  const birthField = (
+    side: "a" | "b",
+    id: string,
+    hook: string,
+    label: string,
+    value: string,
+    bad: boolean,
+    derived: ReturnType<typeof parseBirthday>,
+    onChange: (raw: string) => void,
+  ): ReactNode => (
+    <Field
+      label={label}
+      htmlFor={id}
+      value={
+        derived && !bad ? (
+          <span className="zdc-derived">{formatMessage(strings.derivedSign, { sign: derived.name })}</span>
+        ) : bad ? (
+          <span className="zdc-warn">{strings.birthdayBad}</span>
+        ) : null
+      }
+    >
+      <input
+        id={id}
+        type="text"
+        data-tool-input={hook}
+        autoComplete="off"
+        placeholder={strings.birthdayPlaceholder}
+        value={value}
+        aria-invalid={bad || undefined}
+        onChange={(event) => onChange(event.target.value)}
+      />
+    </Field>
+  );
+
+  return (
+    <ToolFrame
+      label={strings.toolLabel}
+      state={busy ? "working" : result ? "success" : "idle"}
+      input={
+        <form
+          className="zdc-form"
+          onSubmit={(event) => {
+            event.preventDefault();
+            run();
+          }}
+        >
+          <Fields>
+            {signField("a", "zdc-sign-a", "person-a", strings.yourSign, a, (event) => setA(event.target.value))}
+            {signField("b", "zdc-sign-b", "person-b", strings.theirSign, b, (event) => setB(event.target.value))}
+          </Fields>
+          <Fields>
+            {birthField("a", "zdc-birth-a", "birthday-a", strings.orYourBirthday, birthA, badA, derivedA, (raw) => setBirth("a", raw))}
+            {birthField("b", "zdc-birth-b", "birthday-b", strings.orTheirBirthday, birthB, badB, derivedB, (raw) => setBirth("b", raw))}
+          </Fields>
+          <PrimaryAction
+            type="submit"
+            onClick={run}
+            aria-disabled={notReady || undefined}
+            aria-busy={busy || undefined}
+          >
+            {busy ? strings.working : notReady ? strings.calculateNeed : strings.calculate}
+          </PrimaryAction>
+        </form>
+      }
+      result={
+        <div className="zdc-result" aria-live="polite">
+          {result ? (
+            <div className="zdc-well" data-tool-output>
+              <div className="zdc-ring-wrap" key={`${result.a.id}-${result.b.id}`}>
+                <Ring result={result} strings={strings} />
+              </div>
+              <div className="zdc-answer">
+                <p className="zdc-pair">{result.a.name} &amp; {result.b.name}</p>
+                <p className="zdc-verdict">{String(strings[verdictKey(result.score)])}</p>
+                <p className="zdc-aspect">{result.aspect.name} ({result.aspect.degrees}°)</p>
+                <p className="zdc-reading">{result.reading}</p>
+                <div className="zdc-actions">
+                  <button type="button" className="ss-secondary" onClick={() => void copy()}>
+                    {copied ? strings.copied : strings.copyResult}
+                  </button>
+                  <button type="button" className="ss-secondary" onClick={() => void download()}>
+                    {strings.downloadCard}
+                  </button>
+                  <button type="button" className="ss-link" onClick={reset}>
+                    {strings.startOver}
+                  </button>
+                </div>
+                {notice ? <p className="zdc-notice" role="status">{notice}</p> : null}
+              </div>
+            </div>
+          ) : null}
+        </div>
+      }
+    />
+  );
+}

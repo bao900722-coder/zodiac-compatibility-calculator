@@ -41,6 +41,14 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-d12a7e92-0d4-zodiac-compatib.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_d12a7e92-0d4"
+LLM_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai"
+LLM_MODEL = "gemini-flash-latest"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "zodiac-compat-preview"
+database_id = "1b7891ce-8941-4538-acc1-a2a610168fcf"
 
 [env.production]
 name = "zodiac-compatibility-calculator"
@@ -61,3 +69,11 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-d12a7e92-0d4-zodiac-compatib.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_d12a7e92-0d4"
+LLM_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai"
+LLM_MODEL = "gemini-flash-latest"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "zodiac-compat-production"
+database_id = "30220603-fd96-4f16-890f-231f65ac65b0"

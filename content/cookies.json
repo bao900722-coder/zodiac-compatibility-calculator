@@ -1,33 +1,25 @@
 {
-  "title": "Cookie policy",
-  "description": "Which cookies the Zodiac Compatibility Calculator uses and why: session, preferences and Stripe checkout.",
-  "h1": "Cookie policy",
-  "heroText": "Last updated: December 2026. This site keeps cookies to the few jobs they do, and this page names them.",
+  "title": "Cookie Policy — Zodiac Compatibility Calculator",
+  "description": "Cookie Policy for Zodiac Compatibility Calculator: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Zodiac Compatibility Calculator. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "what-we-use",
-      "title": "What we use",
-      "body": "We use a small number of first-party cookies: one keeps your plan session alive after you sign in, and one remembers preferences such as your billing view on the pricing page. These are needed for the site to work as you expect."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "payments-cookies",
-      "title": "Payments",
-      "body": "Checkout is handled by Stripe. Stripe may set its own cookies during payment; its policy governs those."
-    },
-    {
-      "id": "no-tracking",
-      "title": "No tracking",
-      "body": "We run no advertising cookies and no third-party analytics on this site. What we hold is described in the [privacy policy](/privacy/)."
-    },
-    {
-      "id": "control",
-      "title": "Your control",
-      "body": "You can clear cookies in your browser at any time. Clearing them signs you out and resets preferences, nothing else."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-12"
   }
 }

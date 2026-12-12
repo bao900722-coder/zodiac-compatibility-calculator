@@ -6,331 +6,290 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Zodiac Compatibility Calculator",
-    "description": "",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "03117143b9c7dd3830fd84c0b5667430234490b609b32aa7ed75518de412e598",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:59e5298dcea4336468f35d26e38ec7cd5834f36cd4573f1cb85f6ea8e427f86d",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Zodiac Compatibility Calculator",
-    "description": "Write to the team behind the free zodiac compatibility score: wrong results, billing, privacy or feature requests.",
-    "index": true,
-    "canonical": "/contact/",
-    "coverageMode": "inherited_template",
-    "publicExposure": true,
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "representativeScreenId": null,
-    "designIrHash": "510f0a4ee6c111d14164a557898b69b14fb07f20b298ed8c67a0524b1700b3ab",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:e728e696cd245f96e80fe18c2f60accfa6e55be42259ba3f6739a50e19030368",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Zodiac Compatibility Calculator Plans — Report Pricing",
-    "description": "Compare the free on-device match score with the paid plans: monthly cloud compatibility reports from $6.99, cancel anytime.",
-    "index": true,
-    "canonical": "/pricing/",
-    "routeArchetype": "pricing",
-    "coverageMode": "direct_screen",
-    "publicExposure": true,
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "representativeScreenId": null,
-    "designIrHash": "8fd69c1c64d2d94ad5e837e437845fdb3282eb98e643a75aca44fdedbf9de4e4",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:70ef4b7d35020e59fffb67d52aec7f4eaabc52b6756841b7e0114a7cadc3ecad",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy policy",
-    "description": "What the Zodiac Compatibility Calculator stores and does not store: the free score runs on your device; cloud reports and payments are handled separately.",
-    "index": true,
-    "canonical": "/privacy/",
-    "routeArchetype": "legal",
-    "coverageMode": "inherited_template",
-    "publicExposure": true,
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "representativeScreenId": null,
-    "designIrHash": "b94e1897efaa9822f425ec6d4d2497bc365868524372d62d4605752aacf8abef",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:3f6ded339c9b3ad1da9f2357e002536e045e571c6cc96a395458d50d963f59cc",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of use",
-    "description": "The terms of use for the Zodiac Compatibility Calculator: entertainment purpose, acceptable use, subscriptions and liability.",
-    "index": true,
-    "canonical": "/terms/",
-    "routeArchetype": "legal",
-    "coverageMode": "inherited_template",
-    "publicExposure": true,
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "representativeScreenId": null,
-    "designIrHash": "54c69ce5381b1dd1439efc6c3308cc1f6f1ab6129f928eaea3b280a7a62a5acc",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:64cbc6cc3c10bbb0e8e0f4a9337d94d473df7d3a6e00fec45187caaf3bdb3aec",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie policy",
-    "description": "Which cookies the Zodiac Compatibility Calculator uses and why: session, preferences and Stripe checkout.",
-    "index": true,
-    "canonical": "/cookies/",
-    "routeArchetype": "legal",
-    "coverageMode": "inherited_template",
-    "publicExposure": true,
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "representativeScreenId": null,
-    "designIrHash": "90563c5ed6266808bdbc43367eaed41678f2236ed8322d99d78622738ff36b73",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:fb1c1a053df779ae827789e244456d12f5746167dc17a28496c9561a41b2a51a",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-12"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Refund policy",
-    "description": "Cancel anytime, keep access until the paid period ends; accidental charges are refunded within 14 days.",
-    "index": true,
-    "canonical": "/refund/",
-    "routeArchetype": "legal",
-    "coverageMode": "inherited_template",
-    "publicExposure": true,
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "representativeScreenId": null,
-    "designIrHash": "c7b08f4f3f815c101370779c1168f27738cf18eb316309900e65f6e8e4ff0c68",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:d16c1411ae029a74dacf1ad894e3d423c46f1ae2d8892b228593eec7258fe8fd",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-12"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Zodiac Compatibility Calculator",
+      "description": "",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "03117143b9c7dd3830fd84c0b5667430234490b609b32aa7ed75518de412e598",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:59e5298dcea4336468f35d26e38ec7cd5834f36cd4573f1cb85f6ea8e427f86d",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Zodiac Compatibility Calculator",
+      "description": "Write to the team behind the free zodiac compatibility score: wrong results, billing, privacy or feature requests.",
+      "index": true,
+      "canonical": "/contact/",
+      "coverageMode": "inherited_template",
+      "publicExposure": true,
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "representativeScreenId": null,
+      "designIrHash": "510f0a4ee6c111d14164a557898b69b14fb07f20b298ed8c67a0524b1700b3ab",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:e728e696cd245f96e80fe18c2f60accfa6e55be42259ba3f6739a50e19030368",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Zodiac Compatibility Calculator Plans — Report Pricing",
+      "description": "Compare the free on-device match score with the paid plans: monthly cloud compatibility reports from $6.99, cancel anytime.",
+      "index": true,
+      "canonical": "/pricing/",
+      "routeArchetype": "pricing",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "representativeScreenId": null,
+      "designIrHash": "8fd69c1c64d2d94ad5e837e437845fdb3282eb98e643a75aca44fdedbf9de4e4",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:70ef4b7d35020e59fffb67d52aec7f4eaabc52b6756841b7e0114a7cadc3ecad",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy policy",
+      "description": "What the Zodiac Compatibility Calculator stores and does not store: the free score runs on your device; cloud reports and payments are handled separately.",
+      "index": true,
+      "canonical": "/privacy/",
+      "routeArchetype": "legal",
+      "coverageMode": "inherited_template",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "representativeScreenId": null,
+      "designIrHash": "b94e1897efaa9822f425ec6d4d2497bc365868524372d62d4605752aacf8abef",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:3f6ded339c9b3ad1da9f2357e002536e045e571c6cc96a395458d50d963f59cc",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of use",
+      "description": "The terms of use for the Zodiac Compatibility Calculator: entertainment purpose, acceptable use, subscriptions and liability.",
+      "index": true,
+      "canonical": "/terms/",
+      "routeArchetype": "legal",
+      "coverageMode": "inherited_template",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "representativeScreenId": null,
+      "designIrHash": "54c69ce5381b1dd1439efc6c3308cc1f6f1ab6129f928eaea3b280a7a62a5acc",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:64cbc6cc3c10bbb0e8e0f4a9337d94d473df7d3a6e00fec45187caaf3bdb3aec",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie policy",
+      "description": "Which cookies the Zodiac Compatibility Calculator uses and why: session, preferences and Stripe checkout.",
+      "index": true,
+      "canonical": "/cookies/",
+      "routeArchetype": "legal",
+      "coverageMode": "inherited_template",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "representativeScreenId": null,
+      "designIrHash": "90563c5ed6266808bdbc43367eaed41678f2236ed8322d99d78622738ff36b73",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:fb1c1a053df779ae827789e244456d12f5746167dc17a28496c9561a41b2a51a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund policy",
+      "description": "Cancel anytime, keep access until the paid period ends; accidental charges are refunded within 14 days.",
+      "index": true,
+      "canonical": "/refund/",
+      "routeArchetype": "legal",
+      "coverageMode": "inherited_template",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "representativeScreenId": null,
+      "designIrHash": "c7b08f4f3f815c101370779c1168f27738cf18eb316309900e65f6e8e4ff0c68",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:d16c1411ae029a74dacf1ad894e3d423c46f1ae2d8892b228593eec7258fe8fd",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-12"
+    }
+  ],
   "nav": [
-  {
-    "label": "Calculator",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Calculator",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#0c2a2e",
-  "surface": "#faf6ed",
-  "text": "#f4efe4",
-  "accent": "#e9b44c",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "a calculation bench on a committed night field: tool pages c",
-  "navigationModel": "one header row with grouped links, all sibling tools and gui",
-  "heroComposition": "one compact title line, then the tool card fills the fold; t",
-  "radiusFamily": "soft draftsman's corners: 14px panels, 10px controls, full-r",
-  "buttonGeometry": "48px tall, 10px radius, flat gold fill, ink label; quiet sec",
-  "surfaceTreatment": "warm paper cards on the teal ground, separated by tone steps",
-  "backgroundTexture": "none — the teal field is flat; the star-field appears only o",
-  "dataDisplay": "the aspect ring for the pair's answer, tinted 12×12 cells fo",
-  "iconLanguage": "no icon set; meaning is carried by element dots and the ring",
-  "sectionSequence": [
-    "tool",
-    "how-it-works",
-    "faq",
-    "back-to-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "the chord draws across the ring in 300ms when a result lands",
-    "element dots settle into place as the signs resolve",
-    "press answers deepen the fill, never lift"
-  ],
-  "typeScale": 1.35,
-  "headingWeight": 400,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1160,
-  "colors": {
     "background": "#0c2a2e",
     "surface": "#faf6ed",
     "text": "#f4efe4",
     "accent": "#e9b44c",
-    "secondary": "#5e9bb0",
-    "gradient": {
-      "angle": 150,
-      "from": "#273b32",
-      "to": "#4e5337"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "a calculation bench on a committed night field: tool pages c",
+    "navigationModel": "one header row with grouped links, all sibling tools and gui",
+    "heroComposition": "one compact title line, then the tool card fills the fold; t",
+    "radiusFamily": "soft draftsman's corners: 14px panels, 10px controls, full-r",
+    "buttonGeometry": "48px tall, 10px radius, flat gold fill, ink label; quiet sec",
+    "surfaceTreatment": "warm paper cards on the teal ground, separated by tone steps",
+    "backgroundTexture": "none — the teal field is flat; the star-field appears only o",
+    "dataDisplay": "the aspect ring for the pair's answer, tinted 12×12 cells fo",
+    "iconLanguage": "no icon set; meaning is carried by element dots and the ring",
+    "sectionSequence": [
+      "tool",
+      "how-it-works",
+      "faq",
+      "back-to-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "the chord draws across the ring in 300ms when a result lands",
+      "element dots settle into place as the signs resolve",
+      "press answers deepen the fill, never lift"
+    ],
+    "typeScale": 1.35,
+    "headingWeight": 400,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1160,
+    "colors": {
+      "background": "#0c2a2e",
+      "surface": "#faf6ed",
+      "text": "#f4efe4",
+      "accent": "#e9b44c",
+      "secondary": "#5e9bb0",
+      "gradient": {
+        "angle": 150,
+        "from": "#273b32",
+        "to": "#4e5337"
+      },
+      "font": "'Instrument Sans', 'Segoe UI', sans-serif",
+      "headingFont": "'Gloock', Georgia, serif"
     },
-    "font": "'Instrument Sans', 'Segoe UI', sans-serif",
-    "headingFont": "'Gloock', Georgia, serif"
-  },
-  "variantDefaults": {
-    "hero": "one display line in Gloock on the field, nothing between it"
-  },
-  "aestheticDirection": "ephemeris bench — teal-ink night, gold-ink answer, warm pape",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.1,
-      "section": 1.2
+    "variantDefaults": {
+      "hero": "one display line in Gloock on the field, nothing between it"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1.1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.9,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Every pair has an angle.",
-    "lede": "Pick two zodiac signs and get an instant match percentage, a plain-English reading and a shareable result card — free, right in your browser."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "ephemeris bench — teal-ink night, gold-ink answer, warm pape",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.2
       },
-      {
-        "type": "hero",
-        "variant": "one compact title line on the teal field, nothing else above",
-        "source": "tool",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "paper bench: sign pickers with element dots and optional bir",
-        "source": "tool",
-        "capability": "zodiac-compat-score"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "prose",
-            "variant": "reading column with steps",
-            "source": "how-it-works",
-            "span": 8
-          }
-        ]
-      },
-      {
-        "type": "faq",
-        "source": "faq"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/": {
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Every pair has an angle.",
+      "lede": "Pick two zodiac signs and get an instant match percentage, a plain-English reading and a shareable result card — free, right in your browser."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -339,12 +298,13 @@
         },
         {
           "type": "hero",
+          "variant": "one compact title line on the teal field, nothing else above",
           "source": "tool",
           "emphasis": "lead"
         },
         {
           "type": "tool",
-          "variant": "paper bench with aspect-ring result well",
+          "variant": "paper bench: sign pickers with element dots and optional bir",
           "source": "tool",
           "capability": "zodiac-compat-score"
         },
@@ -353,6 +313,7 @@
           "children": [
             {
               "type": "prose",
+              "variant": "reading column with steps",
               "source": "how-it-works",
               "span": 8
             }
@@ -368,686 +329,654 @@
       ]
     }
   },
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one headline line with the monthly/annual billing toggle bes",
-          "source": "plans",
-          "emphasis": "lead"
-        },
-        {
-          "type": "cards",
-          "variant": "three plan cards side by side: Free, Insight (highlighted ba",
-          "source": "plans"
-        },
-        {
-          "type": "table",
-          "variant": "feature comparison with the recommended column tinted",
-          "source": "compare",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "prose",
-          "variant": "trust line: secure checkout, cancel anytime, where the refun",
-          "source": "trust"
-        },
-        {
-          "type": "footer"
-        }
-      ]
+  "routeCompositions": {
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "source": "tool",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "paper bench with aspect-ring result well",
+            "source": "tool",
+            "capability": "zodiac-compat-score"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "how-it-works",
+                "span": 8
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one headline line with the monthly/annual billing toggle bes",
+            "source": "plans",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "three plan cards side by side: Free, Insight (highlighted ba",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "variant": "feature comparison with the recommended column tinted",
+            "source": "compare",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "prose",
+            "variant": "trust line: secure checkout, cancel anytime, where the refun",
+            "source": "trust"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "source": "what-to-write",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "variant": "the monitored email address shown where the eye lands, with",
+                "source": "what-to-write",
+                "span": 7
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "free-score"
+          },
+          {
+            "type": "prose",
+            "source": "paid-reports"
+          },
+          {
+            "type": "prose",
+            "source": "payments"
+          },
+          {
+            "type": "prose",
+            "source": "contact-data"
+          },
+          {
+            "type": "prose",
+            "source": "choices"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "entertainment"
+          },
+          {
+            "type": "prose",
+            "source": "acceptable-use"
+          },
+          {
+            "type": "prose",
+            "source": "subscriptions"
+          },
+          {
+            "type": "prose",
+            "source": "liability"
+          },
+          {
+            "type": "prose",
+            "source": "changes"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "what-we-use"
+          },
+          {
+            "type": "prose",
+            "source": "payments-cookies"
+          },
+          {
+            "type": "prose",
+            "source": "no-tracking"
+          },
+          {
+            "type": "prose",
+            "source": "control"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "cancellation"
+          },
+          {
+            "type": "prose",
+            "source": "refunds"
+          },
+          {
+            "type": "prose",
+            "source": "not-refundable"
+          },
+          {
+            "type": "prose",
+            "source": "how-paid"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
     }
   },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "zodiac-compat-score",
+      "title": "Zodiac Compatibility Calculator",
+      "jtbd": "Given two western sun signs (chosen directly or derived from two birth dates), return instantly in the browser a 0–100 match percentage, the aspect that explains it, a plain-English reading and a shareable result card, using a locally store",
+      "inputs": [
         {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "source": "what-to-write",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
+          "id": "person-a",
+          "kind": "select",
+          "label": "Your sign",
+          "options": [
             {
-              "type": "prose",
-              "variant": "the monitored email address shown where the eye lands, with",
-              "source": "what-to-write",
-              "span": 7
+              "value": "aries",
+              "label": "Aries"
+            },
+            {
+              "value": "taurus",
+              "label": "Taurus"
+            },
+            {
+              "value": "gemini",
+              "label": "Gemini"
+            },
+            {
+              "value": "cancer",
+              "label": "Cancer"
+            },
+            {
+              "value": "leo",
+              "label": "Leo"
+            },
+            {
+              "value": "virgo",
+              "label": "Virgo"
+            },
+            {
+              "value": "libra",
+              "label": "Libra"
+            },
+            {
+              "value": "scorpio",
+              "label": "Scorpio"
+            },
+            {
+              "value": "sagittarius",
+              "label": "Sagittarius"
+            },
+            {
+              "value": "capricorn",
+              "label": "Capricorn"
+            },
+            {
+              "value": "aquarius",
+              "label": "Aquarius"
+            },
+            {
+              "value": "pisces",
+              "label": "Pisces"
             }
           ]
         },
         {
-          "type": "footer"
+          "id": "person-b",
+          "kind": "select",
+          "label": "Their sign",
+          "options": [
+            {
+              "value": "aries",
+              "label": "Aries"
+            },
+            {
+              "value": "taurus",
+              "label": "Taurus"
+            },
+            {
+              "value": "gemini",
+              "label": "Gemini"
+            },
+            {
+              "value": "cancer",
+              "label": "Cancer"
+            },
+            {
+              "value": "leo",
+              "label": "Leo"
+            },
+            {
+              "value": "virgo",
+              "label": "Virgo"
+            },
+            {
+              "value": "libra",
+              "label": "Libra"
+            },
+            {
+              "value": "scorpio",
+              "label": "Scorpio"
+            },
+            {
+              "value": "sagittarius",
+              "label": "Sagittarius"
+            },
+            {
+              "value": "capricorn",
+              "label": "Capricorn"
+            },
+            {
+              "value": "aquarius",
+              "label": "Aquarius"
+            },
+            {
+              "value": "pisces",
+              "label": "Pisces"
+            }
+          ]
+        },
+        {
+          "id": "birthday-a",
+          "kind": "text",
+          "label": "Or your birthday"
+        },
+        {
+          "id": "birthday-b",
+          "kind": "text",
+          "label": "Or their birthday"
         }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
+      ],
+      "output": {
+        "label": "Match result"
+      },
+      "acceptance": [
         {
-          "type": "nav"
+          "id": "trine-pair",
+          "given": {
+            "person-a": "leo",
+            "person-b": "aries"
+          },
+          "expect": [
+            {
+              "kind": "non-empty"
+            },
+            {
+              "kind": "contains",
+              "value": "trine"
+            },
+            {
+              "kind": "contains",
+              "value": "fire"
+            }
+          ]
         },
         {
-          "type": "prose",
-          "source": "free-score"
+          "id": "square-pair",
+          "given": {
+            "person-a": "taurus",
+            "person-b": "leo"
+          },
+          "expect": [
+            {
+              "kind": "non-empty"
+            },
+            {
+              "kind": "contains",
+              "value": "square"
+            },
+            {
+              "kind": "not-contains",
+              "value": "should not be together"
+            }
+          ]
         },
         {
-          "type": "prose",
-          "source": "paid-reports"
+          "id": "birthday-derives-sign",
+          "given": {
+            "birthday-a": "March 15",
+            "person-b": "libra"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Pisces"
+            }
+          ]
         },
         {
-          "type": "prose",
-          "source": "payments"
-        },
-        {
-          "type": "prose",
-          "source": "contact-data"
-        },
-        {
-          "type": "prose",
-          "source": "choices"
-        },
-        {
-          "type": "footer"
+          "id": "same-sign",
+          "given": {
+            "person-a": "gemini",
+            "person-b": "gemini"
+          },
+          "expect": [
+            {
+              "kind": "non-empty"
+            },
+            {
+              "kind": "contains",
+              "value": "conjunction"
+            }
+          ]
         }
-      ]
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Runs entirely in this browser; the free score is made on your device and never uploaded."
     }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": false,
+    "requiredCapabilityOperations": [],
+    "requiresAuth": true,
+    "requiresBilling": false
   },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "entertainment"
-        },
-        {
-          "type": "prose",
-          "source": "acceptable-use"
-        },
-        {
-          "type": "prose",
-          "source": "subscriptions"
-        },
-        {
-          "type": "prose",
-          "source": "liability"
-        },
-        {
-          "type": "prose",
-          "source": "changes"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "what-we-use"
-        },
-        {
-          "type": "prose",
-          "source": "payments-cookies"
-        },
-        {
-          "type": "prose",
-          "source": "no-tracking"
-        },
-        {
-          "type": "prose",
-          "source": "control"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "cancellation"
-        },
-        {
-          "type": "prose",
-          "source": "refunds"
-        },
-        {
-          "type": "prose",
-          "source": "not-refundable"
-        },
-        {
-          "type": "prose",
-          "source": "how-paid"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  }
-},
-  "capabilities": [],
-  "toolSpecs": [
-  {
-    "id": "zodiac-compat-score",
-    "title": "Zodiac Compatibility Calculator",
-    "jtbd": "Given two western sun signs (chosen directly or derived from two birth dates), return instantly in the browser a 0–100 match percentage, the aspect that explains it, a plain-English reading and a shareable result card, using a locally store",
-    "inputs": [
-      {
-        "id": "person-a",
-        "kind": "select",
-        "label": "Your sign",
-        "options": [
-          {
-            "value": "aries",
-            "label": "Aries"
-          },
-          {
-            "value": "taurus",
-            "label": "Taurus"
-          },
-          {
-            "value": "gemini",
-            "label": "Gemini"
-          },
-          {
-            "value": "cancer",
-            "label": "Cancer"
-          },
-          {
-            "value": "leo",
-            "label": "Leo"
-          },
-          {
-            "value": "virgo",
-            "label": "Virgo"
-          },
-          {
-            "value": "libra",
-            "label": "Libra"
-          },
-          {
-            "value": "scorpio",
-            "label": "Scorpio"
-          },
-          {
-            "value": "sagittarius",
-            "label": "Sagittarius"
-          },
-          {
-            "value": "capricorn",
-            "label": "Capricorn"
-          },
-          {
-            "value": "aquarius",
-            "label": "Aquarius"
-          },
-          {
-            "value": "pisces",
-            "label": "Pisces"
-          }
-        ]
-      },
-      {
-        "id": "person-b",
-        "kind": "select",
-        "label": "Their sign",
-        "options": [
-          {
-            "value": "aries",
-            "label": "Aries"
-          },
-          {
-            "value": "taurus",
-            "label": "Taurus"
-          },
-          {
-            "value": "gemini",
-            "label": "Gemini"
-          },
-          {
-            "value": "cancer",
-            "label": "Cancer"
-          },
-          {
-            "value": "leo",
-            "label": "Leo"
-          },
-          {
-            "value": "virgo",
-            "label": "Virgo"
-          },
-          {
-            "value": "libra",
-            "label": "Libra"
-          },
-          {
-            "value": "scorpio",
-            "label": "Scorpio"
-          },
-          {
-            "value": "sagittarius",
-            "label": "Sagittarius"
-          },
-          {
-            "value": "capricorn",
-            "label": "Capricorn"
-          },
-          {
-            "value": "aquarius",
-            "label": "Aquarius"
-          },
-          {
-            "value": "pisces",
-            "label": "Pisces"
-          }
-        ]
-      },
-      {
-        "id": "birthday-a",
-        "kind": "text",
-        "label": "Or your birthday"
-      },
-      {
-        "id": "birthday-b",
-        "kind": "text",
-        "label": "Or their birthday"
-      }
-    ],
-    "output": {
-      "label": "Match result"
-    },
-    "acceptance": [
-      {
-        "id": "trine-pair",
-        "given": {
-          "person-a": "leo",
-          "person-b": "aries"
-        },
-        "expect": [
-          {
-            "kind": "non-empty"
-          },
-          {
-            "kind": "contains",
-            "value": "trine"
-          },
-          {
-            "kind": "contains",
-            "value": "fire"
-          }
-        ]
-      },
-      {
-        "id": "square-pair",
-        "given": {
-          "person-a": "taurus",
-          "person-b": "leo"
-        },
-        "expect": [
-          {
-            "kind": "non-empty"
-          },
-          {
-            "kind": "contains",
-            "value": "square"
-          },
-          {
-            "kind": "not-contains",
-            "value": "should not be together"
-          }
-        ]
-      },
-      {
-        "id": "birthday-derives-sign",
-        "given": {
-          "birthday-a": "March 15",
-          "person-b": "libra"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Pisces"
-          }
-        ]
-      },
-      {
-        "id": "same-sign",
-        "given": {
-          "person-a": "gemini",
-          "person-b": "gemini"
-        },
-        "expect": [
-          {
-            "kind": "non-empty"
-          },
-          {
-            "kind": "contains",
-            "value": "conjunction"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Runs entirely in this browser; the free score is made on your device and never uploaded."
-  },
-  {
-    "id": "chinese-zodiac-score",
-    "title": "Chinese Zodiac Match Tool",
-    "jtbd": "Given two birth years (or exact dates when the birthday falls near Chinese New Year), resolve each animal locally, apply the triad, harmony and clash tables plus the year element, and return a 0–100 score with a short read on the pair's str",
-    "inputs": [
-      {
-        "id": "year-a",
-        "kind": "number",
-        "label": "Your birth year"
-      },
-      {
-        "id": "year-b",
-        "kind": "number",
-        "label": "Their birth year"
-      },
-      {
-        "id": "exact-date-a",
-        "kind": "text",
-        "label": "Your exact birthday (if born 21 Jan – 20 Feb)"
-      },
-      {
-        "id": "exact-date-b",
-        "kind": "text",
-        "label": "Their exact birthday (if born 21 Jan – 20 Feb)"
-      }
-    ],
-    "output": {
-      "label": "Match result"
-    },
-    "acceptance": [
-      {
-        "id": "triad-pair",
-        "given": {
-          "year-a": "1996",
-          "year-b": "2000"
-        },
-        "expect": [
-          {
-            "kind": "non-empty"
-          },
-          {
-            "kind": "contains",
-            "value": "Rat"
-          },
-          {
-            "kind": "contains",
-            "value": "Dragon"
-          }
-        ]
-      },
-      {
-        "id": "clash-pair",
-        "given": {
-          "year-a": "1990",
-          "year-b": "1996"
-        },
-        "expect": [
-          {
-            "kind": "non-empty"
-          },
-          {
-            "kind": "contains",
-            "value": "clash"
-          },
-          {
-            "kind": "not-contains",
-            "value": "should not be together"
-          }
-        ]
-      },
-      {
-        "id": "january-birthday",
-        "given": {
-          "year-a": "1990",
-          "exact-date-a": "15 January 1990"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Snake"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Runs entirely in this browser; nothing is sent anywhere."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":false,"requiredCapabilityOperations":[],"requiresAuth":true,"requiresBilling":false},
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "d5b1876844812b5d55a91a882767f8dbb44af24778acd81774a02ee82e676ae4",
   "assetPlan": [
-  {
-    "path": "/images/entities/aries-leo.svg",
-    "subject": "Aries & Leo",
-    "purpose": "",
-    "alt": "Aries & Leo",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Aries & Leo",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/taurus-virgo.svg",
-    "subject": "Taurus & Virgo",
-    "purpose": "",
-    "alt": "Taurus & Virgo",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Taurus & Virgo",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/aries-libra.svg",
-    "subject": "Aries & Libra",
-    "purpose": "",
-    "alt": "Aries & Libra",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Aries & Libra",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/gemini-scorpio.svg",
-    "subject": "Gemini & Scorpio",
-    "purpose": "",
-    "alt": "Gemini & Scorpio",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Gemini & Scorpio",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/free-score.svg",
-    "subject": "Free score in your browser",
-    "purpose": "",
-    "alt": "Free score in your browser",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "free-score",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cloud-reports.svg",
-    "subject": "Cloud compatibility reports per month",
-    "purpose": "",
-    "alt": "Cloud compatibility reports per month",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cloud-reports",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/report-content.svg",
-    "subject": "Report written for your two signs",
-    "purpose": "",
-    "alt": "Report written for your two signs",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "report-content",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/aries-leo.svg",
+      "subject": "Aries & Leo",
+      "purpose": "",
+      "alt": "Aries & Leo",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Aries & Leo",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/taurus-virgo.svg",
+      "subject": "Taurus & Virgo",
+      "purpose": "",
+      "alt": "Taurus & Virgo",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Taurus & Virgo",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/aries-libra.svg",
+      "subject": "Aries & Libra",
+      "purpose": "",
+      "alt": "Aries & Libra",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Aries & Libra",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/gemini-scorpio.svg",
+      "subject": "Gemini & Scorpio",
+      "purpose": "",
+      "alt": "Gemini & Scorpio",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Gemini & Scorpio",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/free-score.svg",
+      "subject": "Free score in your browser",
+      "purpose": "",
+      "alt": "Free score in your browser",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "free-score",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cloud-reports.svg",
+      "subject": "Cloud compatibility reports per month",
+      "purpose": "",
+      "alt": "Cloud compatibility reports per month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cloud-reports",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/report-content.svg",
+      "subject": "Report written for your two signs",
+      "purpose": "",
+      "alt": "Report written for your two signs",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "report-content",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#0C2A2E;--surface:#FAF6ED;--surface-alt:#123C41;--text:#F4EFE4;--ink:#14262A;--accent:#E9B44C;--on-accent:#14262A;--line:#2C555B;--radius:14px;--radius-small:10px;--font-display:'Gloock',Georgia,serif;--font-body:'Instrument Sans','Segoe UI',sans-serif;--step-ring:280px}\nbody{background:var(--background);color:var(--text);font-family:var(--font-body)}\nh1,h2,h3{font-family:var(--font-display);font-weight:400;letter-spacing:-.01em;color:var(--text)}\nbutton.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius-small);min-height:48px;font-weight:600;padding:0 28px;cursor:pointer;transition:background .15s ease,transform .15s ease}\nbutton.ss-primary:hover{background:#F2C463}\nbutton.ss-primary:active{background:#DCA43E}\nbutton.ss-primary[aria-disabled='true']{background:#8A6E31;color:#0C2A2E;cursor:not-allowed}\nbutton.ss-primary:focus-visible{outline:3px solid var(--text);outline-offset:2px}\na:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\nselect,input[type='text'],input[type='number']{background:var(--surface);color:var(--ink);border:2px solid #C9BFA8;border-radius:var(--radius-small);min-height:48px;padding:0 14px;font-family:var(--font-body);font-size:16px}\nselect:hover,input:hover{border-color:var(--ink)}\n.aspect-ring{width:var(--step-ring);height:var(--step-ring)}\n.aspect-ring .chord{stroke:var(--accent);stroke-width:3;stroke-linecap:round}\n@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}\n.element-dot{width:10px;height:10px;border-radius:50%;display:inline-block}\n.element-dot.fire{background:#E4693B}.element-dot.earth{background:#7C9A5A}.element-dot.air{background:#D9C25E}.element-dot.water{background:#5E9BB0}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "zodiac-compat-score",
-    "chinese-zodiac-score"
+    "executableCapabilityIds": [
+      "zodiac-compat-score"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Gloock&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Gloock&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Calculators",
-    "links": [
-      {
-        "label": "Zodiac compatibility calculator",
-        "href": "/"
-      }
-    ]
-  },
-  {
-    "title": "About the score",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Plans",
-    "links": [
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "Refunds",
-        "href": "/refund/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Calculators",
+      "links": [
+        {
+          "label": "Zodiac compatibility calculator",
+          "href": "/"
+        }
+      ]
+    },
+    {
+      "title": "About the score",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Plans",
+      "links": [
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Refunds",
+          "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
   "footerNote": "For entertainment purposes only — a match score is not relationship advice. An independent site, not affiliated with any astrology portal."
 }

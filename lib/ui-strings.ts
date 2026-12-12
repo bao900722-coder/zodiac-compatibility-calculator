@@ -10,15 +10,55 @@
 // `uiStringsFor(language)` to its "use client" tool as a prop; the tool
 // renders `t.someKey`. This module imports nothing, so a client component
 // that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  // Chrome
+  skipToContent: "Skip to content",
+  menu: "Menu",
+
+  // Calculator
+  toolLabel: "Compatibility calculator",
+  yourSign: "Your sign",
+  theirSign: "Their sign",
+  orYourBirthday: "Or your birthday",
+  orTheirBirthday: "Or their birthday",
+  birthdayPlaceholder: "March 21",
+  birthdayBad: "Couldn't read that date — write it like March 21.",
+  calculate: "Calculate compatibility",
+  matchWord: "match",
+  verdictStrong: "Strong match",
+  verdictPromising: "Promising match",
+  verdictGrowing: "A match to grow",
+  verdictDemanding: "A demanding match",
+  copyResult: "Copy result",
+  copied: "Copied",
+  backToTool: "Calculate another match",
+  ariaResult: "{a} and {b}: {score}% match, {aspect} aspect.",
+  derivedSign: "→ {sign}",
+  moreOptions: "More options",
+  signPlaceholder: "Choose a sign",
+
+  // Pricing
+  billingMonthly: "Monthly",
+  billingYearly: "Yearly",
+  checkoutInsight: "Get Insight",
+  checkoutPro: "Get Pro",
+  checkedLabel: "Checked",
+
+  // Contact form
+  contactEmailLabel: "Your email (for the reply)",
+  contactMessageLabel: "Your message",
+  contactSend: "Send message",
+  contactSending: "Sending…",
+  contactSent: "Message stored — we reply within a few days.",
+  contactFailed: "The message could not be stored — please try again.",
+  calculateNeed: "Pick both signs",
+  working: "Reading the wheel…",
+  startOver: "Start over",
+  downloadCard: "Download card",
+  copyFailed: "Copy didn't work — select the result text and copy it by hand.",
+  saveFailed: "The card didn't save — try again, or screenshot the result.",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
@@ -28,8 +68,7 @@ export type UiStrings = Record<UiStringKey, string>;
  * for that market, not translated word for word: its examples, units and
  * genres are the ones its visitors know. A key left out shows the primary
  * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
-};
+const translations: Record<string, Partial<UiStrings>> = {};
 
 /** The strings of one language, the primary text filling any key it lacks. */
 export function uiStringsFor(language: string): UiStrings {
@@ -38,7 +77,7 @@ export function uiStringsFor(language: string): UiStrings {
   return { ...primary, ...own } as UiStrings;
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
+/** Fill "{name}" slots: formatMessage(t.ariaResult, { a: "Leo", score: 93 }). */
 export function formatMessage(template: string, values: Record<string, string | number>): string {
   return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
 }
