@@ -7,6 +7,7 @@
   },
   "scripts": {
     "data:import:fatesight": "node scripts/import-fatesight-dataset.mjs",
+    "report:samples": "node scripts/generate-report-samples.mjs",
     "dev": "next dev --webpack",
     "predev": "node scripts/copy-pdf-assets.mjs && node scripts/prepare-media-assets.mjs && node scripts/emit-static-assets.mjs",
     "prebuild": "node scripts/copy-pdf-assets.mjs && node scripts/prepare-media-assets.mjs && node scripts/optimize-images.mjs && node scripts/emit-static-assets.mjs",
