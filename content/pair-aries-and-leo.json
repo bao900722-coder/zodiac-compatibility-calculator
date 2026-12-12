@@ -1,0 +1,15 @@
+{
+  "title": "Aries and Leo Compatibility: 80% Sun-sign Score",
+  "description": "See the rule-based Aries and Leo Sun-sign score, element breakdown, and what this simple model leaves out.",
+  "h1": "Aries and Leo compatibility",
+  "heroText": "This Sun-sign pairing scores 80 in the Fatesight rule table. The score comes from two fire signs and a cardinal–fixed pace pairing, not from relationship outcome data.",
+  "ctas": [{ "label": "Calculate your pairing", "href": "/" }],
+  "sections": [
+    { "id": "shared-element", "title": "A shared fire element", "body": "The model assigns 90 points for temperament when both signs share an element. For Aries and Leo, that contributes the higher of the two component scores. In astrology language, fire is associated with directness and initiative; that is a symbolic lens, not a measured personality result.", "items": [] },
+    { "id": "different-pace", "title": "Cardinal and fixed rhythms", "body": "Aries is cardinal and Leo is fixed. The source table assigns this modality pairing 70 points. The score combines the 90 temperament points and 70 pace points into an overall 80.", "items": [] },
+    { "id": "wheel-context", "title": "The wheel angle is separate", "body": "Aries and Leo sit four sign steps apart, a 120° trine in the wheel view. This angle is shown for context and is not part of the 80 score."
+    }
+  ],
+  "faq": [{ "question": "Does an 80 mean the relationship will work?", "answer": "No. It is the output of a hand-set Sun-sign rule table, not a probability or a validated prediction. See the [scoring method](/methodology/)." }],
+  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+}

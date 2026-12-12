@@ -1,0 +1,16 @@
+{
+  "name": "Zodiac Compatibility Calculator",
+  "short_name": "Zodiac Compatibility Cal",
+  "description": "Shipsite generated site for zodiac compatibility calculator",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0c2a2e",
+  "theme_color": "#0c2a2e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

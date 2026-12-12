@@ -1,0 +1,72 @@
+{
+  "title": "Full Birth Chart Compatibility Report",
+  "description": "Explore the planned private compatibility report, its chapter scope, birth-data requirements, and current availability.",
+  "eyebrow": "A considered reading for two charts",
+  "h1": "Go beyond your Sun signs",
+  "heroText": "The free calculator compares two Sun signs. A future Deep Dive would compare the planetary placements and supported connections in both birth charts, then turn those chart facts into a clear, practical guide for the two of you. It is still being developed and is not available to purchase.",
+  "ctas": [
+    { "label": "Get the Deep Dive — coming soon", "href": "#release-status", "primary": true, "disabled": true, "hint": "Checkout opens after sample, rights, and delivery review." },
+    { "label": "Explore the report preview", "href": "/report/sample/" },
+    { "label": "See availability and pricing", "href": "/pricing/" },
+    { "label": "Try the free compatibility calculator", "href": "/" }
+  ],
+  "sections": [
+    {
+      "id": "free-vs-deep-dive",
+      "title": "A different kind of comparison",
+      "body": "A Sun-sign score is a quick, consistent starting point. A full synastry reading needs both birth charts and should explain which placements support each observation. The report will not reuse the free score as if it were a full chart analysis.",
+      "items": [
+        { "title": "Free compatibility result", "body": "Compares the two tropical Sun signs using the published, attributed rule table. It needs no birth location or birth time." },
+        { "title": "Planned Deep Dive", "body": "Uses the chart details each person provides to identify supported cross-chart themes, explain uncertainty, and offer questions and practical ways to talk through them." },
+        { "title": "What astrology can and cannot say", "body": "Interpretations are reflective prompts, not a scientific assessment, a promise of relationship success, or a substitute for professional advice." }
+      ]
+    },
+    {
+      "id": "report-contents",
+      "title": "What the Deep Dive is designed to help you explore",
+      "body": "Each chapter is intended to connect a plain-language observation to the chart evidence behind it. The final report will include only topics supported by the calculations; the outline may change after sample review.",
+      "items": [
+        { "title": "Your relationship at a glance", "body": "A concise overview of the most notable supported themes, with a clear note about the birth details used." },
+        { "title": "How you communicate", "body": "A look at relevant Mercury connections and the ways each person may express ideas, listen, and navigate disagreement." },
+        { "title": "Emotional needs and support", "body": "A grounded discussion of relevant Moon connections, including what may help each person feel understood and supported." },
+        { "title": "Affection, attraction, and closeness", "body": "A careful reading of supported Venus and Mars contacts, framed as possibilities to explore together rather than fixed roles." },
+        { "title": "Where you work well as a team", "body": "The strongest areas of ease and mutual encouragement that appear in the two-chart comparison." },
+        { "title": "Where friction may show up", "body": "Potentially demanding connections explained without doom, blame, or claims that a chart determines anyone's behavior." },
+        { "title": "Practical ways forward", "body": "Conversation prompts and small experiments tailored to the themes actually present in the charts." },
+        { "title": "Chart notes and limitations", "body": "The placements and aspects used, their chart owner, and anything left out or uncertain because of missing birth details." }
+      ]
+    },
+    {
+      "id": "birth-details",
+      "title": "What information a chart comparison needs",
+      "body": "The planned report requires both birth dates and birth locations. Birth time is useful for a more complete chart, but the flow must let either person say that their time is unknown. Only details needed to calculate and deliver the report should be requested.",
+      "items": [
+        { "title": "When both times are known", "body": "The report may include time-sensitive chart factors only when the selected calculation engine can verify them for both people." },
+        { "title": "When one or both times are unknown", "body": "An unknown time will remain unknown. The report will omit or clearly flag Ascendant, house overlays, and placements that cannot be determined reliably without that time." },
+        { "title": "Before sharing another person's details", "body": "The eventual form should explain why the details are needed and ask the person ordering to confirm they have permission to provide their partner's information." }
+      ]
+    },
+    {
+      "id": "delivery-plan",
+      "title": "The intended delivery",
+      "body": "The product is being designed as a one-time purchase for one private online report, with a printable PDF when generation is ready. A proposed delivery window, privacy terms, and recovery steps will be shown before any future checkout. No report job or payment can currently be started here.",
+      "items": [
+        { "title": "Private access", "body": "A future report link should be private and excluded from search engines; it should not expose personal birth details in a public URL." },
+        { "title": "Clear status", "body": "The planned flow should show whether a report is being prepared, ready, or needs attention, and explain what happens if generation fails." },
+        { "title": "No subscription", "body": "The proposal is a single report purchase with no automatic renewal. The amount and delivery promise are not final offers." }
+      ]
+    },
+    {
+      "id": "release-status",
+      "title": "Why the report is not on sale yet",
+      "body": "A real chart-based sample has not yet passed editorial review, commercial rights for the calculation and interpretation sources are not fully cleared, and private report delivery has not been verified end to end. The current one-time price shown on the availability page is a planning assumption only. We will publish an actual sample and final terms before accepting payment."
+    }
+  ],
+  "faq": [
+    { "question": "Is the Deep Dive available to buy?", "answer": "No. The report is still being developed. There is no checkout, and this page does not collect birth details or payment information." },
+    { "question": "Is this the same as the free compatibility result?", "answer": "No. The free result compares Sun signs. The planned Deep Dive would compare calculated details from both birth charts and explain the evidence and limitations." },
+    { "question": "What if I do not know a birth time?", "answer": "The planned report will allow an unknown-time option. It will not substitute noon as a real birth time; time-dependent details will be omitted or marked uncertain." },
+    { "question": "Will the report predict whether we will stay together?", "answer": "No. It is intended as an astrology-based reflection guide, not a prediction or a measure of relationship outcomes." }
+  ],
+  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+}

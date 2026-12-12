@@ -1,0 +1,12 @@
+{
+  "available": [
+    "/images/entities/aries-leo.svg",
+    "/images/entities/taurus-virgo.svg",
+    "/images/entities/aries-libra.svg",
+    "/images/entities/gemini-scorpio.svg",
+    "/images/entities/free-score.svg",
+    "/images/entities/cloud-reports.svg",
+    "/images/entities/report-content.svg"
+  ],
+  "missing": []
+}

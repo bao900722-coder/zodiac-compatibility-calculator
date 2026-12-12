@@ -1,0 +1,38 @@
+{
+  "title": "Terms of use",
+  "description": "Terms for using the Zodiac Compatibility Calculator, including its entertainment purpose and current lack of paid reports.",
+  "h1": "Terms of use",
+  "heroText": "Last updated: December 2026. The free Sun-sign score is available for entertainment and self-reflection. Paid reports are not currently available.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "entertainment",
+      "title": "Entertainment purpose",
+      "body": "Astrology, including every score and any future report, is for entertainment and self-reflection. It is not a scientific assessment, relationship advice, or a prediction of what will happen."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the site to explore Sun-sign pairings and their scoring rules. Do not scrape, resell, or republish the site's content, and do not interfere with how the site runs."
+    },
+    {
+      "id": "paid-reports",
+      "title": "Paid reports",
+      "body": "The site is not currently accepting orders or payments. The price on the [report availability page](/pricing/) is a research assumption, not an offer. No subscription is available."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "The site is provided as is. To the extent the law allows, we are not liable for decisions you make based on the scores or reports, or for losses that are not a direct result of our own fault."
+    },
+    {
+      "id": "changes",
+      "title": "Changes",
+      "body": "We may update these terms as the site changes. The date at the top shows the latest version."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

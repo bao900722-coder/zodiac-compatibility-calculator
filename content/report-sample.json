@@ -1,0 +1,56 @@
+{
+  "title": "Synastry Report Preview and Sample Status",
+  "description": "Preview the planned compatibility report chapters and learn why a complete chart-based sample is not available yet.",
+  "eyebrow": "Preview the planned reading",
+  "h1": "A report should show its work",
+  "heroText": "This preview explains what a future two-chart report is meant to contain. It is a chapter guide, not a generated compatibility reading: a complete sample based on two calculated charts has not yet been reviewed for accuracy, quality, and source rights.",
+  "ctas": [
+    { "label": "See the full report plan", "href": "/report/" },
+    { "label": "Check availability", "href": "/pricing/" },
+    { "label": "Return to the free calculator", "href": "/" }
+  ],
+  "sections": [
+    {
+      "id": "preview-status",
+      "title": "What this preview can tell you",
+      "body": "It shows the intended structure and editorial approach. It does not contain a couple's calculated placements, generated chart interpretations, or a finished report sample. We will not invent chart evidence to make a preview look complete, and purchases remain unavailable until the real sample and delivery checks are done.",
+      "items": [
+        { "title": "Planned", "body": "A private, personalized reading that connects each interpretation to calculated chart details and marks the limits created by missing birth information." },
+        { "title": "Not shown here", "body": "A chart wheel, aspect list, score, or compatibility conclusion for a real or fictional couple. Those require verified chart calculations first." }
+      ]
+    },
+    {
+      "id": "chapter-map",
+      "title": "The planned chapters",
+      "body": "The order below is a content blueprint, not a promise of page count. Chapters will be included only when the underlying chart data supports them.",
+      "items": [
+        { "title": "1 · Relationship overview", "body": "A short orientation to the strongest themes in the comparison, with a note about which birth details were available." },
+        { "title": "2 · The chart facts behind the reading", "body": "A readable record of relevant placements and cross-chart aspects, naming whose chart each placement belongs to and avoiding unsupported claims." },
+        { "title": "3 · Communication", "body": "Supported Mercury connections translated into questions about listening, expression, timing, and disagreement." },
+        { "title": "4 · Emotional rhythm", "body": "Relevant Moon connections discussed as possible needs and responses, not as fixed personality labels." },
+        { "title": "5 · Affection and attraction", "body": "Supported Venus and Mars themes described with care, including where the calculation is uncertain." },
+        { "title": "6 · Shared strengths", "body": "Areas where the charts suggest useful ease, encouragement, or complementary approaches." },
+        { "title": "7 · Tension and repair", "body": "Potential pressure points paired with constructive ways to slow down, clarify needs, and repair a misunderstanding." },
+        { "title": "8 · Conversation prompts", "body": "Practical questions and small experiments connected to the chart themes, so the report can lead to a real conversation." },
+        { "title": "9 · Scope and uncertainty", "body": "A plain-language account of what was calculated, what was omitted, how unknown birth time affected the reading, and which sources informed it." }
+      ]
+    },
+    {
+      "id": "sample-review",
+      "title": "What a complete sample must prove",
+      "body": "Before a finished example is published, the same review will be applied to three fictional cases: both birth times known, one unknown, and both unknown. Each case must use real outputs from the selected chart engine and independently written or cleared interpretations.",
+      "items": [
+        { "title": "Chart accuracy", "body": "Check placements, aspect angles and orbs against the calculation source, and verify that chart A and chart B are never mixed up." },
+        { "title": "Useful writing", "body": "Review every chapter for specific evidence, readable language, meaningful differences, and practical value; remove empty sections and repeated filler." },
+        { "title": "Honest limits", "body": "Confirm unknown times are never treated as known and that uncertain or time-dependent details are omitted or clearly identified." },
+        { "title": "Source rights", "body": "Document commercial rights for chart calculations, interpretation text, datasets, and software dependencies before using them in a paid product." }
+      ]
+    },
+    {
+      "id": "sample-promise",
+      "title": "When a real sample is ready",
+      "body": "The published sample will identify itself as fictional, show the chart facts that support its interpretations, and make the unknown-time limitations visible. Until then, this page is only an outline and the proposed report is not for sale."
+    }
+  ],
+  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Refund policy",
+  "description": "Current refund and order status: the site is not accepting report payments or orders.",
+  "h1": "Refund policy",
+  "heroText": "Last updated: December 2026. No report orders or payments are currently being accepted, so there are no report purchases to refund.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cancellation",
+      "title": "Current availability",
+      "body": "Paid reports and checkout are not available. The proposed amount on the [pricing page](/pricing/) is a research assumption, not a purchase offer."
+    },
+    {
+      "id": "refunds",
+      "title": "If a payment is taken in error",
+      "body": "If you believe a payment was taken in error, contact us through the [contact form](/contact/) with the payment reference. Do not send card details or birth information. We will review the issue and reply."
+    },
+    {
+      "id": "not-refundable",
+      "title": "Refund terms before launch",
+      "body": "A complete refund policy will be published before checkout becomes available. No report is sold until the sample, price, payment, and delivery flow have been reviewed."
+    },
+    {
+      "id": "how-paid",
+      "title": "No card details by email",
+      "body": "Never send card numbers or security codes through the contact form. If a future payment provider is added, its role and the final refund process will be documented before a sale is offered."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

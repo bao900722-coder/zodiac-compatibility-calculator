@@ -1,0 +1,38 @@
+{
+  "title": "Privacy policy",
+  "description": "What the Zodiac Compatibility Calculator stores and does not store: the free score runs on your device, and no paid reports are currently available.",
+  "h1": "Privacy policy",
+  "heroText": "Last updated: December 2026. This page explains the current data practices for the free score and messages sent through the contact form.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "free-score",
+      "title": "The free score",
+      "body": "The compatibility score is calculated on your own device, in your browser. The signs you enter never leave your device, and no file is uploaded."
+    },
+    {
+      "id": "paid-reports",
+      "title": "Reports not yet available",
+      "body": "No paid synastry report or checkout is currently available. The report pages explain the information a future report may require. Do not send birth details by email; a secure, documented flow must be in place before any such information is collected."
+    },
+    {
+      "id": "payments",
+      "title": "Payments",
+      "body": "This site is not currently accepting payments and does not collect card details. If a report becomes available, this policy will be updated to name the payment provider and explain what is shared before checkout opens."
+    },
+    {
+      "id": "contact-data",
+      "title": "Messages you send",
+      "body": "We keep the messages you send through the contact form only as long as it takes to answer them and settle any follow-up."
+    },
+    {
+      "id": "choices",
+      "title": "Your choices",
+      "body": "You can ask us to delete data you have given us by writing through the [contact form](/contact/). We confirm by reply."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

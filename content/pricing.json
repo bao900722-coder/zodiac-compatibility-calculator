@@ -1,0 +1,57 @@
+{
+  "title": "Deep Dive Report Availability and Pricing",
+  "description": "Current availability, proposed one-time price, and what must be ready before a personalized compatibility report can be purchased.",
+  "eyebrow": "Availability and price",
+  "h1": "The Deep Dive is still in development",
+  "heroText": "We are building a personalized two-chart compatibility report. A complete, reviewed sample and a reliable private delivery flow are not ready yet, so there is no checkout and no charge. The price below is only a working assumption.",
+  "ctas": [
+    { "label": "Get the Deep Dive — coming soon", "href": "#why-unavailable", "primary": true, "disabled": true, "hint": "There is no checkout or charge while the report is being reviewed." },
+    { "label": "Preview the planned report", "href": "/report/sample/" },
+    { "label": "Read what it is designed to include", "href": "/report/" },
+    { "label": "Use the free compatibility calculator", "href": "/" }
+  ],
+  "sections": [
+    {
+      "id": "planned-offer",
+      "title": "The offer being explored",
+      "body": "The current product hypothesis is one private compatibility report for a one-time payment, with no automatic renewal. The report would compare calculated details from two birth charts and include an online reading plus a printable PDF. Its final contents, price, and delivery timing have not been set.",
+      "items": [
+        { "title": "Working price hypothesis", "body": "$14.99 one time. This is a planning assumption, not an available price, quote, or promise." },
+        { "title": "Planned report scope", "body": "A chart-based overview, communication and emotional themes, affection and attraction where supported, shared strengths, areas to discuss, practical prompts, and notes on evidence and uncertainty." },
+        { "title": "Planned format", "body": "A private web report and printable PDF after successful generation. The actual format and timing will be confirmed before any future purchase." }
+      ]
+    },
+    {
+      "id": "why-unavailable",
+      "title": "Why checkout is closed",
+      "body": "A paid report needs to be accurate, useful, properly licensed, and deliverable. Several release checks remain open, so accepting payment now would imply a product and service we cannot yet promise.",
+      "items": [
+        { "title": "A real sample must pass review", "body": "Three fictional cases are planned to cover known and unknown birth times. Their chart facts, writing quality, uncertainty handling, and practical value must be reviewed." },
+        { "title": "Commercial rights must be clear", "body": "The chart engine, interpretation copy, datasets, and dependencies all need documented commercial-use permission." },
+        { "title": "The full delivery path must work", "body": "Payment confirmation, private access, report generation, PDF delivery, failure recovery, and support instructions need an end-to-end check." },
+        { "title": "Birth-time limitations must be visible", "body": "Unknown time must be supported as unknown; the report cannot imply reliable Ascendant or house interpretations when those calculations are not supported." }
+      ]
+    },
+    {
+      "id": "free-option",
+      "title": "The free Sun-sign calculator is available now",
+      "body": "You can compare two zodiac Sun signs without entering birth dates, locations, or names. The free result remains separate from the future chart report and does not require an account or payment.",
+      "items": [
+        { "title": "What it gives you", "body": "A rule-based Sun-sign compatibility result and a short pairing guide." },
+        { "title": "What it does not do", "body": "It does not calculate a natal chart, compare planetary aspects, or create a personalized synastry report." }
+      ]
+    },
+    {
+      "id": "payment-status",
+      "title": "No order or payment is being taken",
+      "body": "This page does not collect birth information, email addresses, or payment details. We will publish a real sample, final scope, exact price, privacy terms, and delivery estimate before opening a future checkout."
+    }
+  ],
+  "faq": [
+    { "question": "Can I buy the report now?", "answer": "No. Checkout is not available and no payment is accepted." },
+    { "question": "Is $14.99 the final price?", "answer": "No. It is a hypothesis in the product plan, not an offer or guaranteed future price." },
+    { "question": "Will the report be a PDF?", "answer": "A private online report with a printable PDF is the intended format. That delivery has not been implemented and verified yet." },
+    { "question": "Can I use the free result while I wait?", "answer": "Yes. The free Sun-sign calculator is available and does not require payment or birth-chart details." }
+  ],
+  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+}

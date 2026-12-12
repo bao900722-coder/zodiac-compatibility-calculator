@@ -1,0 +1,11 @@
+node_modules/
+.next/
+/dist/
+/out/
+.wrangler/
+.cache/
+artifacts/report-samples/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
