@@ -1,115 +1,57 @@
 {
-  "title": "Zodiac Compatibility Calculator Plans — Report Pricing",
-  "description": "Compare the free on-device match score with the paid plans: monthly cloud compatibility reports from $6.99, cancel anytime.",
-  "h1": "Plans and pricing",
-  "heroText": "Pick a plan only if you want more than the free score. Every plan sells the same compatibility report — the difference is how many you can run each month.",
+  "title": "Deep Dive Report Availability and Pricing",
+  "description": "Current availability, proposed one-time price, and what must be ready before a personalized compatibility report can be purchased.",
+  "eyebrow": "Availability and price",
+  "h1": "The Deep Dive is still in development",
+  "heroText": "We are building a personalized two-chart compatibility report. A complete, reviewed sample and a reliable private delivery flow are not ready yet, so there is no checkout and no charge. The price below is only a working assumption.",
   "ctas": [
-    {
-      "label": "See the free calculator",
-      "href": "/",
-      "primary": false
-    }
+    { "label": "Get the Deep Dive — coming soon", "href": "#why-unavailable", "primary": true, "disabled": true, "hint": "There is no checkout or charge while the report is being reviewed." },
+    { "label": "Preview the planned report", "href": "/report/sample/" },
+    { "label": "Read what it is designed to include", "href": "/report/" },
+    { "label": "Use the free compatibility calculator", "href": "/" }
   ],
   "sections": [
     {
-      "id": "plans",
-      "title": "Choose a plan",
-      "body": "The free tool runs on your own device and never costs anything. A paid plan adds cloud reports: the report is written for your two signs and sent to you after checkout. The [calculator](/) itself stays free whatever you choose.",
+      "id": "planned-offer",
+      "title": "The offer being explored",
+      "body": "The current product hypothesis is one private compatibility report for a one-time payment, with no automatic renewal. The report would compare calculated details from two birth charts and include an online reading plus a printable PDF. Its final contents, price, and delivery timing have not been set.",
       "items": [
-        {
-          "title": "Free — $0",
-          "body": "The compatibility score runs right here in your browser. No account, no sign-in, no monthly count."
-        },
-        {
-          "title": "Insight",
-          "body": "$6.99 a month. 30 reports a month."
-        },
-        {
-          "title": "Insight yearly",
-          "body": "$5.83 a month, billed $69.90 yearly. Save 16% against monthly billing. 30 reports a month."
-        },
-        {
-          "title": "Pro",
-          "body": "$12.99 a month. 90 reports a month."
-        },
-        {
-          "title": "Pro yearly",
-          "body": "$10.83 a month, billed $129.90 yearly. Save 17% against monthly billing. 90 reports a month."
-        }
+        { "title": "Working price hypothesis", "body": "$14.99 one time. This is a planning assumption, not an available price, quote, or promise." },
+        { "title": "Planned report scope", "body": "A chart-based overview, communication and emotional themes, affection and attraction where supported, shared strengths, areas to discuss, practical prompts, and notes on evidence and uncertainty." },
+        { "title": "Planned format", "body": "A private web report and printable PDF after successful generation. The actual format and timing will be confirmed before any future purchase." }
       ]
     },
     {
-      "id": "compare",
-      "title": "What separates the plans",
-      "body": "",
-      "table": {
-        "caption": "The free tool and the two paid plans, side by side.",
-        "columns": [
-          "Free",
-          "Insight",
-          "Pro"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Free score in your browser",
-              "Yes",
-              "Yes"
-            ],
-            "status": "working",
-            "recordKey": "free-score",
-            "observedAt": "2026-12-11"
-          },
-          {
-            "cells": [
-              "Cloud compatibility reports per month",
-              "None",
-              "30"
-            ],
-            "status": "working",
-            "recordKey": "cloud-reports",
-            "observedAt": "2026-12-11"
-          },
-          {
-            "cells": [
-              "Report written for your two signs",
-              "No",
-              "Yes"
-            ],
-            "status": "working",
-            "recordKey": "report-content",
-            "observedAt": "2026-12-11"
-          }
-        ],
-        "lastCheckedAt": "2026-12-11"
-      }
+      "id": "why-unavailable",
+      "title": "Why checkout is closed",
+      "body": "A paid report needs to be accurate, useful, properly licensed, and deliverable. Several release checks remain open, so accepting payment now would imply a product and service we cannot yet promise.",
+      "items": [
+        { "title": "A real sample must pass review", "body": "Three fictional cases are planned to cover known and unknown birth times. Their chart facts, writing quality, uncertainty handling, and practical value must be reviewed." },
+        { "title": "Commercial rights must be clear", "body": "The chart engine, interpretation copy, datasets, and dependencies all need documented commercial-use permission." },
+        { "title": "The full delivery path must work", "body": "Payment confirmation, private access, report generation, PDF delivery, failure recovery, and support instructions need an end-to-end check." },
+        { "title": "Birth-time limitations must be visible", "body": "Unknown time must be supported as unknown; the report cannot imply reliable Ascendant or house interpretations when those calculations are not supported." }
+      ]
     },
     {
-      "id": "trust",
-      "title": "Safe to try",
-      "body": "Checkout runs on Stripe. Every price is shown before you pay, and you can cancel any time."
+      "id": "free-option",
+      "title": "The free Sun-sign calculator is available now",
+      "body": "You can compare two zodiac Sun signs without entering birth dates, locations, or names. The free result remains separate from the future chart report and does not require an account or payment.",
+      "items": [
+        { "title": "What it gives you", "body": "A rule-based Sun-sign compatibility result and a short pairing guide." },
+        { "title": "What it does not do", "body": "It does not calculate a natal chart, compare planetary aspects, or create a personalized synastry report." }
+      ]
+    },
+    {
+      "id": "payment-status",
+      "title": "No order or payment is being taken",
+      "body": "This page does not collect birth information, email addresses, or payment details. We will publish a real sample, final scope, exact price, privacy terms, and delivery estimate before opening a future checkout."
     }
   ],
   "faq": [
-    {
-      "question": "What does a paid report contain that the free score does not?",
-      "answer": "The free score gives you a number. A report explains it: the compatibility percentage behind the score, how your two signs' elements and zodiac modalities get along, and the best zodiac matches for each sign. It is written for the two signs you enter, and it is only available on a paid plan."
-    },
-    {
-      "question": "Can I cancel a plan?",
-      "answer": "Yes, any time, with no cancellation fee. Cancelling stops the next charge and your access runs to the end of the period you paid for. The details are on the [refund page](/refund/)."
-    },
-    {
-      "question": "Do I need an account for the free score?",
-      "answer": "No. The score runs on your own device, with no sign-in and no monthly count. You only create an account when you buy a plan."
-    },
-    {
-      "question": "What happens when I use up a month's reports?",
-      "answer": "You can still use the free score. Your reports come back at the start of your next billing month, and if you regularly need more, the larger plan carries a bigger allowance."
-    }
+    { "question": "Can I buy the report now?", "answer": "No. Checkout is not available and no payment is accepted." },
+    { "question": "Is $14.99 the final price?", "answer": "No. It is a hypothesis in the product plan, not an offer or guaranteed future price." },
+    { "question": "Will the report be a PDF?", "answer": "A private online report with a printable PDF is the intended format. That delivery has not been implemented and verified yet." },
+    { "question": "Can I use the free result while I wait?", "answer": "Yes. The free Sun-sign calculator is available and does not require payment or birth-chart details." }
   ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "WebPage"
-  }
+  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
 }

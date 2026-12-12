@@ -1,0 +1,56 @@
+{
+  "title": "How the Zodiac Compatibility Score Works",
+  "description": "The source, formula, and limits behind our free Western Sun-sign compatibility score.",
+  "h1": "How the compatibility score works",
+  "heroText": "Every pairing uses the same published 78-pair Sun-sign dataset. The score is deterministic, easy to inspect, and not a prediction of relationship success.",
+  "ctas": [
+    { "label": "Try the free calculator", "href": "/" },
+    { "label": "Browse zodiac pair guides", "href": "/zodiac/" }
+  ],
+  "sections": [
+    {
+      "id": "source",
+      "title": "Score source and attribution",
+      "body": "The calculator uses the 78-pair Sun-sign compatibility dataset published by [Fatesight](https://huggingface.co/datasets/fatesight/sun-sign-compatibility). The dataset is licensed under CC BY 4.0. We converted its CSV to JSON without changing score values or labels. The score was set by hand by the dataset author, not learned from relationship outcome data."
+    },
+    {
+      "id": "formula",
+      "title": "Two inputs make the overall score",
+      "body": "The overall score is the rounded mean of an element score and a modality score. The traditional angle between signs appears as context in the result wheel, but it does not enter the calculation.",
+      "items": [
+        { "title": "Element pairing", "body": "Same element: 90. Supporting pairs (fire with air, earth with water): 80. Other element pairs: 55." },
+        { "title": "Everyday pace", "body": "The modality table assigns 60 to cardinal/cardinal and fixed/fixed, 70 to mutable/mutable and cardinal/fixed, 80 to fixed/mutable, and 85 to cardinal/mutable." },
+        { "title": "Overall score", "body": "The two values are averaged and rounded to the nearest whole number, with halves rounded up. The published dataset ranges from 58 to 88." }
+      ]
+    },
+    {
+      "id": "dimension-estimates",
+      "title": "How the six exploratory dimensions are estimated",
+      "body": "The source dataset provides only element and modality scores; it does not provide separate romance, communication, trust, emotion, values, or intimacy scores. To offer a six-bar reflection view, this site calculates its own weighted averages from those two source values. These estimates are illustrative, not separate source measurements, and have not been validated against relationship outcomes.",
+      "items": [
+        { "title": "Love & romance", "body": "60% element score + 40% everyday-pace score." },
+        { "title": "Communication", "body": "35% element score + 65% everyday-pace score." },
+        { "title": "Trust", "body": "50% element score + 50% everyday-pace score." },
+        { "title": "Emotions", "body": "65% element score + 35% everyday-pace score." },
+        { "title": "Shared values", "body": "55% element score + 45% everyday-pace score." },
+        { "title": "Sex & intimacy", "body": "70% element score + 30% everyday-pace score." }
+      ]
+    },
+    {
+      "id": "date-handling",
+      "title": "What a birthday contributes",
+      "body": "A birthday is used only to identify a conventional tropical Sun sign. The year is validated as part of the date, but it does not affect this score. This version does not calculate Moon phases or a full birth chart. Dates near a sign boundary can require the birth year, time, and place to identify the exact Sun sign."
+    },
+    {
+      "id": "limits",
+      "title": "What the score can and cannot say",
+      "body": "This is an entertainment and self-reflection tool. The rules describe broad sign patterns; they have not been validated against real couple outcomes. A lower score does not mean a relationship is doomed, and a higher score does not guarantee success. Communication, circumstances, and individual choices matter beyond Sun signs."
+    },
+    {
+      "id": "reproducibility",
+      "title": "Reproducible results",
+      "body": "There are 78 unordered combinations for 12 signs, including same-sign pairs. Switching the order of the two signs returns the same score and canonical explanation. The source CSV and complete scoring rules are preserved in the project with attribution in [the dataset notes](/methodology/#source)."
+    }
+  ],
+  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+}

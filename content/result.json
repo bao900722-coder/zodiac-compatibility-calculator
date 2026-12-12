@@ -1,0 +1,7 @@
+{
+  "title": "Your Compatibility Reading",
+  "description": "Your private zodiac compatibility result, calculated in your browser.",
+  "h1": "Your compatibility reading",
+  "heroText": "A thoughtful starting point for understanding how your Sun signs fit together. Your names and signs stay in this browser tab.",
+  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+}

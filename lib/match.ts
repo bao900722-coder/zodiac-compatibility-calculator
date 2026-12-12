@@ -1,11 +1,10 @@
 // Western sun-sign compatibility engine.
 //
-// Two signs make one aspect by their distance on the zodiac wheel; the aspect,
-// weighted by the pair's elements, becomes the 0–100 score. The rules are the
-// classic ones Western astrology publishes for love compatibility (elements,
-// modalities, opposite signs) — computed locally in the visitor's browser,
-// no network, nothing stored.
+// Scores come from Fatesight's attributed 78-pair Sun-sign table. The browser
+// looks up element and modality components locally; wheel aspects are shown
+// for context only. Names and birthdays remain in the visitor's browser.
 import dataset from "./datasets/sign-pairs";
+import compatibility from "./datasets/fatesight-compatibility.json";
 
 export type Element = "fire" | "earth" | "air" | "water";
 export type Modality = "cardinal" | "fixed" | "mutable";
@@ -75,62 +74,82 @@ export function signForDate(m: number, d: number): Sign | null {
   return null;
 }
 
-/** Read a birthday the way a visitor writes it: "March 21", "21 March",
- * "3/21", "1998-03-21". Returns the sign, or null when unreadable. */
+/** Read the displayed US format MM/DD/YYYY (and ISO dates from integrations). */
 export function parseBirthday(input: string): Sign | null {
   const text = input.trim().toLowerCase();
   if (!text) return null;
   let m: number | null = null;
   let d: number | null = null;
+  let year: number | null = null;
   const iso = text.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
-  const dayFirst = text.match(/^(\d{1,2})(?:st|nd|rd|th)?\s+([a-z]+)/);
-  const monthFirst = text.match(/^([a-z]+)\.?\s+(\d{1,2})(?:st|nd|rd|th)?/);
-  const numeric = text.match(/^(\d{1,2})[\/.\-](\d{1,2})/);
+  const us = text.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
   if (iso) {
-    m = Number(iso[2]); d = Number(iso[3]);
-  } else if (dayFirst && MONTHS[dayFirst[2]]) {
-    d = Number(dayFirst[1]); m = MONTHS[dayFirst[2]];
-  } else if (monthFirst && MONTHS[monthFirst[1]]) {
-    m = MONTHS[monthFirst[1]]; d = Number(monthFirst[2]);
-  } else if (numeric) {
-    m = Number(numeric[1]); d = Number(numeric[2]);
+    year = Number(iso[1]); m = Number(iso[2]); d = Number(iso[3]);
+  } else if (us) {
+    m = Number(us[1]); d = Number(us[2]); year = Number(us[3]);
   }
-  if (m === null || d === null) return null;
+  if (m === null || d === null || year === null || year < 1) return null;
+  const leap = year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0);
+  const daysInMonth = [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+  if (m < 1 || m > 12 || d < 1 || d > daysInMonth[m - 1]) return null;
   return signForDate(m, d);
 }
 
-export type Aspect = { k: number; name: string; degrees: number; score: number };
+/** Dates within one day of a conventional Sun-sign boundary need exact birth data. */
+export function isNearSignBoundary(input: string): boolean {
+  const text = input.trim();
+  const us = text.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  const iso = text.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+  const month = Number(us?.[1] ?? iso?.[2]);
+  const day = Number(us?.[2] ?? iso?.[3]);
+  if (!month || !day) return false;
+  const current = Date.UTC(2000, month - 1, day);
+  const yearLength = 366 * 86400000;
+  return SIGNS.some((sign) => [sign.start, sign.end].some(({ m, d }) => {
+    const boundary = Date.UTC(2000, m - 1, d);
+    const direct = Math.abs(current - boundary);
+    return Math.min(direct, yearLength - direct) <= 86400000;
+  }));
+}
 
-/** The six aspects by circular distance on the wheel, with their base score. */
+export type Aspect = { k: number; name: string; degrees: number };
+
+/** Wheel relationships by circular distance; they are visual context, not score inputs. */
 export const ASPECTS: Aspect[] = [
-  { k: 0, name: "Conjunction", degrees: 0, score: 85 },
-  { k: 1, name: "Semi-sextile", degrees: 30, score: 60 },
-  { k: 2, name: "Sextile", degrees: 60, score: 84 },
-  { k: 3, name: "Square", degrees: 90, score: 64 },
-  { k: 4, name: "Trine", degrees: 120, score: 90 },
-  { k: 5, name: "Quincunx", degrees: 150, score: 45 },
-  { k: 6, name: "Opposition", degrees: 180, score: 75 },
+  { k: 0, name: "Conjunction", degrees: 0 },
+  { k: 1, name: "Semi-sextile", degrees: 30 },
+  { k: 2, name: "Sextile", degrees: 60 },
+  { k: 3, name: "Square", degrees: 90 },
+  { k: 4, name: "Trine", degrees: 120 },
+  { k: 5, name: "Quincunx", degrees: 150 },
+  { k: 6, name: "Opposition", degrees: 180 },
 ];
 
-/** The plain-English reading: names the aspect, the two elements, what the
- * pair tends to bring out. The aspect word stays lowercase in the sentence. */
-function readingFor(k: number, a: Sign, b: Sign): string {
-  switch (k) {
-    case 0:
-      return `A conjunction pairs the same sign twice: ${a.name} and ${b.name} share one ${a.element} rhythm, so the match feels immediate — and the blind spots are shared too.`;
-    case 1:
-      return `A semi-sextile sets neighbours side by side — ${a.element} next to ${b.element}. ${a.name} and ${b.name} rarely clash, but each has to slow down and explain themselves.`;
-    case 2:
-      return `A sextile links complementary elements, ${a.element} and ${b.element}: ${a.name} and ${b.name} spark each other's ideas and build the match at an easy, curious pace.`;
-    case 3:
-      return `A square puts ${a.element} against ${b.element} — ${a.name} and ${b.name} want the same goal by different means, which keeps the match lively, productive and demanding in equal measure.`;
-    case 4:
-      return `A trine between two ${a.element} signs flows without translation: ${a.name} and ${b.name} encourage each other's instincts from the first hour.`;
-    case 5:
-      return `A quincunx joins signs with nothing structurally in common — ${a.element} and ${b.element}. ${a.name} and ${b.name} keep adjusting, which makes the match interesting work.`;
-    default:
-      return `An opposition pairs complementary ${a.element} and ${b.element} signs across the wheel: ${a.name} and ${b.name} differ in temperament and pull on each other all the same.`;
-  }
+type PairData = (typeof compatibility.pairs)[number];
+const PAIR_DATA = new Map(compatibility.pairs.map((pair) => [pair.pair_slug, pair]));
+const SIGN_ORDER = new Map(SIGNS.map((sign, index) => [sign.id, index]));
+
+function canonicalPairKey(a: string, b: string): string {
+  return SIGN_ORDER.get(a)! <= SIGN_ORDER.get(b)!
+    ? `${a}-and-${b}`
+    : `${b}-and-${a}`;
+}
+
+/** Explain only the two source rules used for the score; wheel aspects are separate context. */
+function readingFor(pair: PairData): string {
+  const temperament = pair.element_relation === "same"
+    ? `Both signs are ${pair.element_a}, so the model gives their shared element a temperament score of ${pair.temperament_score}.`
+    : pair.element_relation === "supporting"
+      ? `${pair.element_a} and ${pair.element_b} are a supporting element pair in this model, with a temperament score of ${pair.temperament_score}.`
+      : `${pair.element_a} and ${pair.element_b} are treated as different elements in this model, with a temperament score of ${pair.temperament_score}.`;
+  const pace = pair.modality_a === pair.modality_b
+    ? `Both signs have a ${pair.modality_a} rhythm; the pace score is ${pair.pace_score}.`
+    : `The signs combine ${pair.modality_a} and ${pair.modality_b} rhythms; the pace score is ${pair.pace_score}.`;
+  return `${capitalize(pair.sign_a)} and ${capitalize(pair.sign_b)}: ${temperament} ${pace} These are rule-based Sun-sign scores, not a measurement or prediction of a relationship.`;
+}
+
+function capitalize(value: string): string {
+  return value[0].toUpperCase() + value.slice(1);
 }
 
 export type PairResult = {
@@ -138,24 +157,62 @@ export type PairResult = {
   b: Sign;
   aspect: Aspect;
   score: number;
+  temperamentScore: number;
+  paceScore: number;
+  dimensionScores: { id: string; score: number }[];
+  elementRelation: string;
+  band: string;
+  bandLabel: string;
+  sourceUrl: string;
   reading: string;
 };
 
-/** Score one pair: the aspect between the two signs, weighted by element. */
+/** Exploratory category indicators derived from the two published inputs.
+ * These are our own weighted views, not additional Fatesight measurements. */
+function dimensionScores(element: number, pace: number): PairResult["dimensionScores"] {
+  const dimensions = [
+    ["romance", 0.6],
+    ["communication", 0.35],
+    ["trust", 0.5],
+    ["emotions", 0.65],
+    ["values", 0.55],
+    ["intimacy", 0.7],
+  ] as const;
+  return dimensions.map(([id, elementWeight]) => ({
+    id,
+    score: Math.round(element * elementWeight + pace * (1 - elementWeight)),
+  }));
+}
+
+/** Return Fatesight's fixed 78-pair Sun-sign score, independent of input order. */
 export function computePair(aId: string, bId: string): PairResult | null {
   const a = signById(aId);
   const b = signById(bId);
   if (!a || !b) return null;
-  const raw = Math.abs(SIGNS.findIndex((s) => s.id === a.id) - SIGNS.findIndex((s) => s.id === b.id));
-  const k = Math.min(raw, 12 - raw);
+  const pair = PAIR_DATA.get(canonicalPairKey(a.id, b.id));
+  if (!pair) return null;
+  const k = pair.wheel_distance_signs;
   const aspect = ASPECTS[k];
-  return { a, b, aspect, score: aspect.score, reading: readingFor(k, a, b) };
+  return {
+    a,
+    b,
+    aspect,
+    score: pair.overall_score,
+    temperamentScore: pair.temperament_score,
+    paceScore: pair.pace_score,
+    dimensionScores: dimensionScores(pair.temperament_score, pair.pace_score),
+    elementRelation: pair.element_relation,
+    band: pair.band,
+    bandLabel: pair.band_label,
+    sourceUrl: pair.url,
+    reading: readingFor(pair),
+  };
 }
 
 /** Which verdict string the result shows, by score. */
 export function verdictKey(score: number): "verdictStrong" | "verdictPromising" | "verdictGrowing" | "verdictDemanding" {
-  if (score >= 85) return "verdictStrong";
-  if (score >= 70) return "verdictPromising";
-  if (score >= 55) return "verdictGrowing";
+  if (score >= 80) return "verdictStrong";
+  if (score >= 73) return "verdictPromising";
+  if (score >= 66) return "verdictGrowing";
   return "verdictDemanding";
 }

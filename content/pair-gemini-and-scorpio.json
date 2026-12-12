@@ -1,0 +1,14 @@
+{
+  "title": "Gemini and Scorpio Compatibility: 68% Sun-sign Score",
+  "description": "See the rule-based Gemini and Scorpio Sun-sign score, element and pace components, and what this model leaves out.",
+  "h1": "Gemini and Scorpio compatibility",
+  "heroText": "This Sun-sign pairing scores 68 in the Fatesight rule table. The score combines different elements with a fixed–mutable pace pairing.",
+  "ctas": [{ "label": "Calculate your pairing", "href": "/" }],
+  "sections": [
+    { "id": "different-elements", "title": "Air and water in the model", "body": "The source table places air and water in its different-element category and assigns 55 temperament points. The label describes this model's rule, not a judgment about two people." },
+    { "id": "different-pace", "title": "Mutable and fixed rhythms", "body": "Gemini is mutable and Scorpio is fixed. The source table assigns this pace pairing 80 points. Their rounded average is 68." },
+    { "id": "wheel-context", "title": "A quincunx on the wheel", "body": "Gemini and Scorpio are five sign steps apart, a 150° quincunx. This wheel relationship is shown separately and does not affect the overall score." }
+  ],
+  "faq": [{ "question": "Should a lower score rule out a relationship?", "answer": "No. The score is a hand-set Sun-sign model and is not validated against relationship outcomes. It cannot determine whether two people should be together." }],
+  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+}

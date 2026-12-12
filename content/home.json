@@ -1,8 +1,8 @@
 {
   "title": "Zodiac Compatibility Calculator — Free Love Match Score",
-  "description": "Free zodiac compatibility calculator: pick two zodiac signs and get an instant love compatibility score, a plain-English reading, and a shareable result card.",
+  "description": "Compare two Western Sun signs with a free, transparent compatibility score based on an attributed 78-pair rule table.",
   "h1": "Zodiac Compatibility Calculator",
-  "heroText": "Pick two zodiac signs and this calculator scores your match in seconds — a percentage, what works between you, and what to watch for. It runs entirely on your own device: no sign-up, no cost, and nothing you enter leaves your browser.",
+  "heroText": "Choose two Sun signs or enter birthdays in MM/DD/YYYY format. Get a rule-based score and see exactly which element and modality values produced it. Names and dates stay in your browser.",
   "ctas": [
     {
       "label": "Score a match now",
@@ -10,8 +10,8 @@
       "primary": true
     },
     {
-      "label": "Get a deep cloud report",
-      "href": "/pricing/",
+      "label": "Explore zodiac pairings",
+      "href": "/zodiac/",
       "primary": false
     }
   ],
@@ -38,19 +38,19 @@
     {
       "id": "how-it-works",
       "title": "How the score is built",
-      "body": "The calculator reads your two signs from a 12×12 compatibility table built from the classic rules of Western astrology: element matches, modality clashes and each sign's opposite. The same rules the big astrology portals publish for their love compatibility readings, applied instantly and locally.",
+      "body": "The calculator looks up one of 78 unordered Sun-sign pairs in Fatesight's published rule table. The overall score is the rounded average of its element-pairing score and everyday-pace score. Wheel angles are shown as context and do not affect the number. See the full [scoring method](/methodology/) and [dataset attribution](https://huggingface.co/datasets/fatesight/sun-sign-compatibility).",
       "steps": [
         {
-          "title": "Find the elements",
-          "body": "Fire, earth, air and water signs pair smoothly with their own and their complement element; fire and water, or earth and air, take more work."
+          "title": "Score the element pairing",
+          "body": "Same elements receive 90 points; supporting pairs (fire with air, earth with water) receive 80; other element pairs receive 55."
         },
         {
-          "title": "Check the modalities",
-          "body": "Cardinal, fixed and mutable signs interact in known patterns: two fixed signs lock horns, while cardinal plus mutable balances initiative with flexibility."
+          "title": "Score the everyday pace",
+          "body": "The source table assigns 60, 70, 80, or 85 points to each cardinal, fixed, and mutable pairing."
         },
         {
-          "title": "Read the opposite signs",
-          "body": "Each sign sits directly opposite its partner on the zodiac wheel. Opposite signs are the classic attraction pairing: different in temperament, magnetic in practice."
+          "title": "Average the two values",
+          "body": "The element and pace scores are averaged and rounded, with halves rounded up. The wheel angle is not part of the score. These hand-set rules have not been validated against relationship outcomes."
         }
       ],
       "table": {
@@ -58,52 +58,61 @@
         "columns": [
           "Pair",
           "Score",
-          "Why it works"
+          "Element / pace scores"
         ],
         "rows": [
           {
             "cells": [
               "Aries & Leo",
-              "90%",
-              "Two fire signs: shared energy, mutual admiration"
+              "80%",
+              "90 / 70"
             ],
             "status": "working",
             "observedAt": "2026-12-11",
-            "sourceUrl": "https://www.astrology.com/love-compatibility-report"
+            "sourceUrl": "https://www.fatesight.com/compatibility/aries-and-leo"
           },
           {
             "cells": [
               "Taurus & Virgo",
-              "90%",
-              "Two earth signs: steady, practical, dependable"
+              "85%",
+              "90 / 80"
             ],
             "status": "working",
             "observedAt": "2026-12-11",
-            "sourceUrl": "https://www.astrology.com/love-compatibility-report"
+            "sourceUrl": "https://www.fatesight.com/compatibility/taurus-and-virgo"
           },
           {
             "cells": [
               "Aries & Libra",
-              "75%",
-              "Opposite signs on the wheel: tension that pulls both ways"
+              "70%",
+              "80 / 60"
             ],
             "status": "working",
             "observedAt": "2026-12-11",
-            "sourceUrl": "https://www.astrology.com/love-compatibility-report"
+            "sourceUrl": "https://www.fatesight.com/compatibility/aries-and-libra"
           },
           {
             "cells": [
               "Gemini & Scorpio",
-              "45%",
-              "Air and water speak different languages"
+              "68%",
+              "55 / 80"
             ],
             "status": "working",
             "observedAt": "2026-12-11",
-            "sourceUrl": "https://www.astrology.com/love-compatibility-report"
+            "sourceUrl": "https://www.fatesight.com/compatibility/gemini-and-scorpio"
           }
         ],
         "lastCheckedAt": "2026-12-11"
       }
+    },
+    {
+      "id": "full-report",
+      "title": "A full chart comparison is a separate product",
+      "body": "The free score compares Sun signs only. A future synastry report would require both birth dates, locations, and birth times when known. A complete sample, licensing review, and delivery checks are still in progress; no report is available to purchase.",
+      "items": [
+        { "title": "See the planned scope", "body": "[Read about the full report](/report/) and its current validation status." },
+        { "title": "Review the outline", "body": "[Open the proposed report outline](/report/sample/). It is not a generated sample report." }
+      ]
     },
     {
       "id": "faq",
@@ -114,19 +123,19 @@
   "faq": [
     {
       "question": "Is this zodiac compatibility calculator free?",
-      "answer": "Yes. The calculator runs in your browser at no cost, with no sign-up and no usage limit. Deep cloud-written compatibility reports are the only paid feature, sold on the pricing page starting at $6.99 a month."
+      "answer": "Yes. The Sun-sign score runs in your browser at no cost and without an account. Full chart reports are not available to purchase yet."
     },
     {
       "question": "How accurate are the scores?",
-      "answer": "The scores apply the standard element, modality and opposite-sign rules of Western astrology, the same framework published on [astrology.com's love compatibility guide](https://www.astrology.com/love-compatibility-report). They are for fun and self-reflection, not a scientific measure of a relationship."
+      "answer": "The score is the rounded average of an element score and a modality score from Fatesight's hand-set 78-pair table. Those rules have not been validated against relationship outcomes. The score is for entertainment and self-reflection, not a scientific measure or prediction. See the [methodology](/methodology/)."
     },
     {
       "question": "What are opposite signs?",
-      "answer": "Each zodiac sign sits directly across the zodiac wheel from a partner sign: Aries–Libra, Taurus–Scorpio, Gemini–Sagittarius, Cancer–Capricorn, Leo–Aquarius and Virgo–Pisces. These pairs often feel an instant pull despite different temperaments."
+      "answer": "Opposite signs are six steps apart on the zodiac wheel. The calculator shows the angle for context, but it does not contribute to the score."
     },
     {
       "question": "Do you keep the signs I enter?",
-      "answer": "No. The free calculation happens entirely on your own device, and nothing you enter is sent anywhere. Only a paid cloud report sends your input to the site's server to generate the report."
+      "answer": "No. Names, signs, and birthdays are used in your browser only. The free calculator does not send them to a server."
     }
   ],
   "schema": {
@@ -157,7 +166,7 @@
             "name": "Is this zodiac compatibility calculator free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The calculator runs in your browser at no cost, with no sign-up and no usage limit. Deep cloud-written compatibility reports are the only paid feature, sold on the pricing page starting at $6.99 a month."
+              "text": "Yes. The Sun-sign score runs in your browser at no cost and without an account. Full chart reports are not available to purchase yet."
             }
           },
           {
@@ -165,7 +174,7 @@
             "name": "How accurate are the scores?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The scores apply the standard element, modality and opposite-sign rules of Western astrology. They are for fun and self-reflection, not a scientific measure of a relationship."
+              "text": "The score is the rounded average of an element score and a modality score from Fatesight's hand-set 78-pair table. Those rules have not been validated against relationship outcomes. The score is for entertainment and self-reflection, not a scientific measure or prediction."
             }
           }
         ]

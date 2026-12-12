@@ -1,6 +1,6 @@
 {
   "title": "Zodiac Compatibility Calculator",
-  "description": "Shipsite generated site for zodiac compatibility calculator",
+  "description": "A free, transparent Western Sun-sign compatibility calculator with attributed scores and original pairing guides.",
   "brandName": "Zodiac Compatibility Calculator",
   "domain": "zodiac-compatibility-calculator.shipsite-preview.dev",
   "language": "en",
@@ -72,8 +72,8 @@
     {
       "path": "/pricing/",
       "contentKey": "pricing",
-      "title": "Zodiac Compatibility Calculator Plans — Report Pricing",
-      "description": "Compare the free on-device match score with the paid plans: monthly cloud compatibility reports from $6.99, cancel anytime.",
+      "title": "Report Pricing and Availability",
+      "description": "Current report availability and the one-time price assumption under review. No purchases are being accepted.",
       "index": true,
       "canonical": "/pricing/",
       "routeArchetype": "pricing",
@@ -126,7 +126,7 @@
       "path": "/terms/",
       "contentKey": "terms",
       "title": "Terms of use",
-      "description": "The terms of use for the Zodiac Compatibility Calculator: entertainment purpose, acceptable use, subscriptions and liability.",
+      "description": "Terms for using the Zodiac Compatibility Calculator, including its entertainment purpose and current lack of paid reports.",
       "index": true,
       "canonical": "/terms/",
       "routeArchetype": "legal",
@@ -152,7 +152,7 @@
       "path": "/cookies/",
       "contentKey": "cookies",
       "title": "Cookie policy",
-      "description": "Which cookies the Zodiac Compatibility Calculator uses and why: session, preferences and Stripe checkout.",
+      "description": "Which cookies the Zodiac Compatibility Calculator uses and why.",
       "index": true,
       "canonical": "/cookies/",
       "routeArchetype": "legal",
@@ -199,6 +199,123 @@
       "copyContractRef": "copy:d16c1411ae029a74dacf1ad894e3d423c46f1ae2d8892b228593eec7258fe8fd",
       "verdict": "not_applicable",
       "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/zodiac/",
+      "contentKey": "zodiac",
+      "title": "Western Zodiac Signs and Compatibility Scores",
+      "description": "Explore the 12 Western Sun signs and a transparent set of compatibility pairing guides.",
+      "index": true,
+      "canonical": "/zodiac/",
+      "navLabel": "Zodiac signs",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "title": "How the Zodiac Compatibility Score Works",
+      "description": "See the data source, element and modality rules, and limitations behind each Sun-sign compatibility score.",
+      "index": true,
+      "canonical": "/methodology/",
+      "navLabel": "Scoring method",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/report/",
+      "contentKey": "report",
+      "title": "Full Birth Chart Compatibility Report",
+      "description": "Learn what a full synastry report can include and see the current validation status before any purchase is offered.",
+      "index": true,
+      "canonical": "/report/",
+      "navLabel": "Full report",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/report/sample/",
+      "contentKey": "report-sample",
+      "title": "Synastry Report Sample and Outline",
+      "description": "Review the proposed report sections and what remains to be validated before reports can be sold.",
+      "index": false,
+      "canonical": "/report/sample/",
+      "navLabel": "Report sample",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/result/",
+      "contentKey": "result",
+      "title": "Your Compatibility Reading",
+      "description": "View your private zodiac compatibility result and six relationship dimension estimates.",
+      "index": false,
+      "canonical": "/result/",
+      "navLabel": "Your result",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": false,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/zodiac/aries-and-leo/",
+      "contentKey": "pair-aries-and-leo",
+      "title": "Aries and Leo Compatibility",
+      "description": "A rule-based Sun-sign compatibility overview for Aries and Leo, including element and pace scores.",
+      "index": true,
+      "canonical": "/zodiac/aries-and-leo/",
+      "navLabel": "Aries and Leo",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/zodiac/taurus-and-virgo/",
+      "contentKey": "pair-taurus-and-virgo",
+      "title": "Taurus and Virgo Compatibility",
+      "description": "A rule-based Sun-sign compatibility overview for Taurus and Virgo, including element and pace scores.",
+      "index": true,
+      "canonical": "/zodiac/taurus-and-virgo/",
+      "navLabel": "Taurus and Virgo",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/zodiac/aries-and-libra/",
+      "contentKey": "pair-aries-and-libra",
+      "title": "Aries and Libra Compatibility",
+      "description": "A rule-based Sun-sign compatibility overview for Aries and Libra, including element and pace scores.",
+      "index": true,
+      "canonical": "/zodiac/aries-and-libra/",
+      "navLabel": "Aries and Libra",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/zodiac/gemini-and-scorpio/",
+      "contentKey": "pair-gemini-and-scorpio",
+      "title": "Gemini and Scorpio Compatibility",
+      "description": "A rule-based Sun-sign compatibility overview for Gemini and Scorpio, including element and pace scores.",
+      "index": true,
+      "canonical": "/zodiac/gemini-and-scorpio/",
+      "navLabel": "Gemini and Scorpio",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
     }
   ],
   "nav": [
@@ -207,26 +324,34 @@
       "href": "/"
     },
     {
-      "label": "Pricing",
-      "href": "/pricing/"
+      "label": "Zodiac signs",
+      "href": "/zodiac/"
+    },
+    {
+      "label": "Scoring method",
+      "href": "/methodology/"
+    },
+    {
+      "label": "Full report",
+      "href": "/report/"
     }
   ],
   "navGroups": [],
   "navMore": [],
   "design": {
-    "background": "#0c2a2e",
-    "surface": "#faf6ed",
-    "text": "#f4efe4",
-    "accent": "#e9b44c",
+    "background": "#f5f0e8",
+    "surface": "#fffcf7",
+    "text": "#29221e",
+    "accent": "#b45b5d",
     "font": "system-ui, sans-serif"
   },
   "visual": {
-    "layoutArchetype": "a calculation bench on a committed night field: tool pages c",
+    "layoutArchetype": "an editorial paper field with an offset title and paired sign entry",
     "navigationModel": "one header row with grouped links, all sibling tools and gui",
-    "heroComposition": "one compact title line, then the tool card fills the fold; t",
+    "heroComposition": "a left aligned title above a compact paired entry panel",
     "radiusFamily": "soft draftsman's corners: 14px panels, 10px controls, full-r",
     "buttonGeometry": "48px tall, 10px radius, flat gold fill, ink label; quiet sec",
-    "surfaceTreatment": "warm paper cards on the teal ground, separated by tone steps",
+    "surfaceTreatment": "soft ivory surfaces on a warm parchment field with muted rose accents",
     "backgroundTexture": "none — the teal field is flat; the star-field appears only o",
     "dataDisplay": "the aspect ring for the pair's answer, tinted 12×12 cells fo",
     "iconLanguage": "no icon set; meaning is carried by element dots and the ring",
@@ -249,23 +374,18 @@
     "contentMeasure": 72,
     "maxWidth": 1160,
     "colors": {
-      "background": "#0c2a2e",
-      "surface": "#faf6ed",
-      "text": "#f4efe4",
-      "accent": "#e9b44c",
+      "background": "#f5f0e8",
+      "surface": "#fffcf7",
+      "text": "#29221e",
+      "accent": "#b45b5d",
       "secondary": "#5e9bb0",
-      "gradient": {
-        "angle": 150,
-        "from": "#273b32",
-        "to": "#4e5337"
-      },
       "font": "'Instrument Sans', 'Segoe UI', sans-serif",
       "headingFont": "'Gloock', Georgia, serif"
     },
     "variantDefaults": {
-      "hero": "one display line in Gloock on the field, nothing between it"
+      "hero": "left aligned title, paired entry cards, and a concise explanation below"
     },
-    "aestheticDirection": "ephemeris bench — teal-ink night, gold-ink answer, warm pape",
+    "aestheticDirection": "celestial editorial — parchment, rose ink, and a hand plotted compatibility wheel",
     "customDialect": {
       "space": {
         "related": 1,
@@ -942,17 +1062,17 @@
       "title": "About the score",
       "links": [
         {
-          "label": "Contact",
-          "href": "/contact/"
+          "label": "Scoring method",
+          "href": "/methodology/"
         }
       ]
     },
     {
-      "title": "Plans",
+      "title": "Reports",
       "links": [
         {
-          "label": "Pricing",
-          "href": "/pricing/"
+          "label": "Report status",
+          "href": "/report/"
         },
         {
           "label": "Refunds",

@@ -33,6 +33,8 @@ export type PageCta = {
   label: string;
   href: string;
   primary?: boolean;
+  disabled?: boolean;
+  hint?: string;
   action?: "link" | "google_login" | "checkout";
   product?: string;
   provider?: "stripe" | "paypal" | "creem";

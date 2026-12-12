@@ -1,0 +1,12 @@
+{
+  "title": "Western Zodiac Signs and Compatibility",
+  "description": "Browse the twelve tropical Sun signs and a small set of original compatibility guides based on an attributed rule table.",
+  "h1": "Explore the twelve Sun signs",
+  "heroText": "Choose a pairing to see its published score and what the two scoring rules mean. The guides cover Sun signs only; they do not replace a full birth-chart comparison.",
+  "ctas": [
+    { "label": "Calculate a pairing", "href": "/" },
+    { "label": "See how scores are built", "href": "/methodology/" }
+  ],
+  "sections": [],
+  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+}

@@ -30,8 +30,6 @@ function RuleTable({ table }: { table: NonNullable<HomeSection["table"]> }) {
             {" "}Checked <time dateTime={table.lastCheckedAt}>{table.lastCheckedAt}</time>.
           </>
         ) : null}
-        {" "}The aspect rules behind the scores follow{" "}
-        <a href="https://www.astrology.com/love-compatibility-report">astrology.com</a>.
       </figcaption>
       <div className="ss-scroll">
         <table>

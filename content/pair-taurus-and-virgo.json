@@ -1,0 +1,14 @@
+{
+  "title": "Taurus and Virgo Compatibility: 85% Sun-sign Score",
+  "description": "See the rule-based Taurus and Virgo Sun-sign score, element breakdown, and what this simple model leaves out.",
+  "h1": "Taurus and Virgo compatibility",
+  "heroText": "This Sun-sign pairing scores 85 in the Fatesight rule table. Its component scores are 90 for a shared earth element and 80 for a fixed–mutable pace pairing.",
+  "ctas": [{ "label": "Calculate your pairing", "href": "/" }],
+  "sections": [
+    { "id": "shared-element", "title": "A shared earth element", "body": "Both signs are earth signs, so the model assigns 90 temperament points. In traditional astrology, earth is a symbolic vocabulary for practical and tangible priorities; it should not be read as a claim about either person's actual behavior." },
+    { "id": "different-pace", "title": "Fixed and mutable rhythms", "body": "Taurus is fixed and Virgo is mutable. The source table assigns this modality pair 80 pace points. Averaging 90 and 80 produces the overall 85 score." },
+    { "id": "wheel-context", "title": "A trine on the wheel", "body": "Taurus and Virgo sit four sign steps apart, a 120° trine. The wheel angle is shown separately and does not change the score." }
+  ],
+  "faq": [{ "question": "Does this use both complete birth charts?", "answer": "No. It compares only the two Sun signs. A full synastry report is a separate product and is not available yet." }],
+  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+}

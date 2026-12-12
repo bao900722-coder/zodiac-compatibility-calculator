@@ -1,8 +1,8 @@
 {
   "title": "Privacy policy",
-  "description": "What the Zodiac Compatibility Calculator stores and does not store: the free score runs on your device; cloud reports and payments are handled separately.",
+  "description": "What the Zodiac Compatibility Calculator stores and does not store: the free score runs on your device, and no paid reports are currently available.",
   "h1": "Privacy policy",
-  "heroText": "Last updated: December 2026. This page says what the site stores when you use the free score, buy a report, or contact us.",
+  "heroText": "Last updated: December 2026. This page explains the current data practices for the free score and messages sent through the contact form.",
   "ctas": [],
   "sections": [
     {
@@ -12,13 +12,13 @@
     },
     {
       "id": "paid-reports",
-      "title": "Paid reports",
-      "body": "A paid report is produced on our server, so it receives the two signs and the details you enter for it, plus your email and payment reference. We keep only what the plan needs to work and to settle billing."
+      "title": "Reports not yet available",
+      "body": "No paid synastry report or checkout is currently available. The report pages explain the information a future report may require. Do not send birth details by email; a secure, documented flow must be in place before any such information is collected."
     },
     {
       "id": "payments",
       "title": "Payments",
-      "body": "Payments are handled by Stripe. Your card details go to Stripe, not to us; we see only the payment reference Stripe returns."
+      "body": "This site is not currently accepting payments and does not collect card details. If a report becomes available, this policy will be updated to name the payment provider and explain what is shared before checkout opens."
     },
     {
       "id": "contact-data",

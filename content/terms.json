@@ -1,24 +1,24 @@
 {
   "title": "Terms of use",
-  "description": "The terms of use for the Zodiac Compatibility Calculator: entertainment purpose, acceptable use, subscriptions and liability.",
+  "description": "Terms for using the Zodiac Compatibility Calculator, including its entertainment purpose and current lack of paid reports.",
   "h1": "Terms of use",
-  "heroText": "Last updated: December 2026. By using this site you accept the terms below.",
+  "heroText": "Last updated: December 2026. The free Sun-sign score is available for entertainment and self-reflection. Paid reports are not currently available.",
   "ctas": [],
   "sections": [
     {
       "id": "entertainment",
       "title": "Entertainment purpose",
-      "body": "Astrology, including every score and report this site produces, is for entertainment purposes. It is not a scientific assessment, not relationship or financial advice, and not a substitute for either."
+      "body": "Astrology, including every score and any future report, is for entertainment and self-reflection. It is not a scientific assessment, relationship advice, or a prediction of what will happen."
     },
     {
       "id": "acceptable-use",
       "title": "Acceptable use",
-      "body": "Use the site as it is built to be used: enter real signs, run the score, buy reports. Do not scrape, resell or republish the site's content or reports, and do not interfere with how the site runs."
+      "body": "Use the site to explore Sun-sign pairings and their scoring rules. Do not scrape, resell, or republish the site's content, and do not interfere with how the site runs."
     },
     {
-      "id": "subscriptions",
-      "title": "Subscriptions",
-      "body": "Paid plans renew automatically at the price shown on the [pricing page](/pricing/) until you cancel. Cancelling stops the next renewal; you keep access until the period you paid for ends. Refunds follow the [refund policy](/refund/)."
+      "id": "paid-reports",
+      "title": "Paid reports",
+      "body": "The site is not currently accepting orders or payments. The price on the [report availability page](/pricing/) is a research assumption, not an offer. No subscription is available."
     },
     {
       "id": "liability",

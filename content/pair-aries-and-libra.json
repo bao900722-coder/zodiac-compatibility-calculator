@@ -1,0 +1,14 @@
+{
+  "title": "Aries and Libra Compatibility: 70% Sun-sign Score",
+  "description": "See the rule-based Aries and Libra Sun-sign score, element and pace components, and what this model leaves out.",
+  "h1": "Aries and Libra compatibility",
+  "heroText": "This Sun-sign pairing scores 70 in the Fatesight rule table. The score combines a supporting fire–air element pairing with two cardinal signs.",
+  "ctas": [{ "label": "Calculate your pairing", "href": "/" }],
+  "sections": [
+    { "id": "supporting-elements", "title": "Fire and air in the model", "body": "The source table treats fire and air as a supporting element pair and assigns 80 temperament points. This is a symbolic astrology convention, not an observed result about couples." },
+    { "id": "shared-modality", "title": "Two cardinal signs", "body": "Aries and Libra are both cardinal. The rule table assigns cardinal–cardinal pairings 60 pace points. Averaging 80 and 60 gives the overall score of 70." },
+    { "id": "wheel-context", "title": "An opposition on the wheel", "body": "Aries and Libra sit six sign steps apart, at 180°. That opposition appears in the wheel as context; it is not added to or subtracted from the score." }
+  ],
+  "faq": [{ "question": "Is 70 a compatibility probability?", "answer": "No. It is a deterministic score from the two rule components. It does not estimate the chance of a successful relationship." }],
+  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+}
