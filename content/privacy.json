@@ -1,0 +1,38 @@
+{
+  "title": "Privacy policy",
+  "description": "What the Zodiac Compatibility Calculator stores and does not store: the free score runs on your device; cloud reports and payments are handled separately.",
+  "h1": "Privacy policy",
+  "heroText": "Last updated: December 2026. This page says what the site stores when you use the free score, buy a report, or contact us.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "free-score",
+      "title": "The free score",
+      "body": "The compatibility score is calculated on your own device, in your browser. The signs you enter never leave your device, and no file is uploaded."
+    },
+    {
+      "id": "paid-reports",
+      "title": "Paid reports",
+      "body": "A paid report is produced on our server, so it receives the two signs and the details you enter for it, plus your email and payment reference. We keep only what the plan needs to work and to settle billing."
+    },
+    {
+      "id": "payments",
+      "title": "Payments",
+      "body": "Payments are handled by Stripe. Your card details go to Stripe, not to us; we see only the payment reference Stripe returns."
+    },
+    {
+      "id": "contact-data",
+      "title": "Messages you send",
+      "body": "We keep the messages you send through the contact form only as long as it takes to answer them and settle any follow-up."
+    },
+    {
+      "id": "choices",
+      "title": "Your choices",
+      "body": "You can ask us to delete data you have given us by writing through the [contact form](/contact/). We confirm by reply."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

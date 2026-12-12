@@ -1,0 +1,33 @@
+{
+  "title": "Refund policy",
+  "description": "Cancel anytime, keep access until the paid period ends; accidental charges are refunded within 14 days.",
+  "h1": "Refund policy",
+  "heroText": "Last updated: December 2026. This is the refund policy the pricing page and terms point to.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cancellation",
+      "title": "Cancelling",
+      "body": "Cancel any time, from the same account you bought the plan with. Cancelling stops the next charge and keeps your access and reports until the end of the period you already paid for. No cancellation fee."
+    },
+    {
+      "id": "refunds",
+      "title": "When we refund",
+      "body": "If a charge was a mistake — a double charge, a plan you did not mean to buy — write through the [contact form](/contact/) within 14 days of the charge and we refund it in full. Tell us the email you paid with and the date of the charge so we can find it."
+    },
+    {
+      "id": "not-refundable",
+      "title": "What we do not refund",
+      "body": "Used months are not refunded: a plan you kept for a month and then cancelled is the month you paid for. That is why we show every price on the [pricing page](/pricing/) before checkout and you never pay before seeing a plan."
+    },
+    {
+      "id": "how-paid",
+      "title": "How you get the money",
+      "body": "Refunds go back to the card you paid with, through Stripe, within the days your bank takes to show them. We confirm each refund by reply."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

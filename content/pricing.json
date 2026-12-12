@@ -1,0 +1,115 @@
+{
+  "title": "Zodiac Compatibility Calculator Plans — Report Pricing",
+  "description": "Compare the free on-device match score with the paid plans: monthly cloud compatibility reports from $6.99, cancel anytime.",
+  "h1": "Plans and pricing",
+  "heroText": "Pick a plan only if you want more than the free score. Every plan sells the same compatibility report — the difference is how many you can run each month.",
+  "ctas": [
+    {
+      "label": "See the free calculator",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Choose a plan",
+      "body": "The free tool runs on your own device and never costs anything. A paid plan adds cloud reports: the report is written for your two signs and sent to you after checkout. The [calculator](/) itself stays free whatever you choose.",
+      "items": [
+        {
+          "title": "Free — $0",
+          "body": "The compatibility score runs right here in your browser. No account, no sign-in, no monthly count."
+        },
+        {
+          "title": "Insight",
+          "body": "$6.99 a month. 30 reports a month."
+        },
+        {
+          "title": "Insight yearly",
+          "body": "$5.83 a month, billed $69.90 yearly. Save 16% against monthly billing. 30 reports a month."
+        },
+        {
+          "title": "Pro",
+          "body": "$12.99 a month. 90 reports a month."
+        },
+        {
+          "title": "Pro yearly",
+          "body": "$10.83 a month, billed $129.90 yearly. Save 17% against monthly billing. 90 reports a month."
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "title": "What separates the plans",
+      "body": "",
+      "table": {
+        "caption": "The free tool and the two paid plans, side by side.",
+        "columns": [
+          "Free",
+          "Insight",
+          "Pro"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free score in your browser",
+              "Yes",
+              "Yes"
+            ],
+            "status": "working",
+            "recordKey": "free-score",
+            "observedAt": "2026-12-11"
+          },
+          {
+            "cells": [
+              "Cloud compatibility reports per month",
+              "None",
+              "30"
+            ],
+            "status": "working",
+            "recordKey": "cloud-reports",
+            "observedAt": "2026-12-11"
+          },
+          {
+            "cells": [
+              "Report written for your two signs",
+              "No",
+              "Yes"
+            ],
+            "status": "working",
+            "recordKey": "report-content",
+            "observedAt": "2026-12-11"
+          }
+        ],
+        "lastCheckedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "trust",
+      "title": "Safe to try",
+      "body": "Checkout runs on Stripe. Every price is shown before you pay, and you can cancel any time."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does a paid report contain that the free score does not?",
+      "answer": "The free score gives you a number. A report explains it: the compatibility percentage behind the score, how your two signs' elements and zodiac modalities get along, and the best zodiac matches for each sign. It is written for the two signs you enter, and it is only available on a paid plan."
+    },
+    {
+      "question": "Can I cancel a plan?",
+      "answer": "Yes, any time, with no cancellation fee. Cancelling stops the next charge and your access runs to the end of the period you paid for. The details are on the [refund page](/refund/)."
+    },
+    {
+      "question": "Do I need an account for the free score?",
+      "answer": "No. The score runs on your own device, with no sign-in and no monthly count. You only create an account when you buy a plan."
+    },
+    {
+      "question": "What happens when I use up a month's reports?",
+      "answer": "You can still use the free score. Your reports come back at the start of your next billing month, and if you regularly need more, the larger plan carries a bigger allowance."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

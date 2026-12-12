@@ -1,0 +1,91 @@
+{
+ "collection": "sign-pairs",
+ "observedAt": "2026-12-12T04:46:55.887Z",
+ "recordCount": 12,
+ "records": [
+  {
+   "name": "Aries",
+   "fields": {
+    "date-range": "March 21 - April 19"
+   },
+   "sourceUrl": "https://www.zodiacsign.com/"
+  },
+  {
+   "name": "Taurus",
+   "fields": {
+    "date-range": "April 20 - May 20"
+   },
+   "sourceUrl": "https://www.zodiacsign.com/"
+  },
+  {
+   "name": "Gemini",
+   "fields": {
+    "date-range": "May 21 - June 20"
+   },
+   "sourceUrl": "https://www.zodiacsign.com/"
+  },
+  {
+   "name": "Cancer",
+   "fields": {
+    "date-range": "June 21 - July 22"
+   },
+   "sourceUrl": "https://www.zodiacsign.com/"
+  },
+  {
+   "name": "Leo",
+   "fields": {
+    "date-range": "July 23 - August 22"
+   },
+   "sourceUrl": "https://www.zodiacsign.com/"
+  },
+  {
+   "name": "Virgo",
+   "fields": {
+    "date-range": "Aug 23 - Sep 22"
+   },
+   "sourceUrl": "https://www.zodiacsign.com/"
+  },
+  {
+   "name": "Libra",
+   "fields": {
+    "date-range": "Sep 23 - October 22"
+   },
+   "sourceUrl": "https://www.zodiacsign.com/"
+  },
+  {
+   "name": "Scorpio",
+   "fields": {
+    "date-range": "Oct 23 - Nov 21"
+   },
+   "sourceUrl": "https://www.zodiacsign.com/"
+  },
+  {
+   "name": "Sagittarius",
+   "fields": {
+    "date-range": "Nov 22 - Dec 21"
+   },
+   "sourceUrl": "https://www.zodiacsign.com/"
+  },
+  {
+   "name": "Capricorn",
+   "fields": {
+    "date-range": "Dec 22 - Jan 19"
+   },
+   "sourceUrl": "https://www.zodiacsign.com/"
+  },
+  {
+   "name": "Aquarius",
+   "fields": {
+    "date-range": "Jan 20 - Feb 18"
+   },
+   "sourceUrl": "https://www.zodiacsign.com/"
+  },
+  {
+   "name": "Pisces",
+   "fields": {
+    "date-range": "Feb 19 - March 20"
+   },
+   "sourceUrl": "https://www.zodiacsign.com/"
+  }
+ ]
+}

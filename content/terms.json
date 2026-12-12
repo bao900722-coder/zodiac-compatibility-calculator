@@ -1,0 +1,38 @@
+{
+  "title": "Terms of use",
+  "description": "The terms of use for the Zodiac Compatibility Calculator: entertainment purpose, acceptable use, subscriptions and liability.",
+  "h1": "Terms of use",
+  "heroText": "Last updated: December 2026. By using this site you accept the terms below.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "entertainment",
+      "title": "Entertainment purpose",
+      "body": "Astrology, including every score and report this site produces, is for entertainment purposes. It is not a scientific assessment, not relationship or financial advice, and not a substitute for either."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the site as it is built to be used: enter real signs, run the score, buy reports. Do not scrape, resell or republish the site's content or reports, and do not interfere with how the site runs."
+    },
+    {
+      "id": "subscriptions",
+      "title": "Subscriptions",
+      "body": "Paid plans renew automatically at the price shown on the [pricing page](/pricing/) until you cancel. Cancelling stops the next renewal; you keep access until the period you paid for ends. Refunds follow the [refund policy](/refund/)."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "The site is provided as is. To the extent the law allows, we are not liable for decisions you make based on the scores or reports, or for losses that are not a direct result of our own fault."
+    },
+    {
+      "id": "changes",
+      "title": "Changes",
+      "body": "We may update these terms as the site changes. The date at the top shows the latest version."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

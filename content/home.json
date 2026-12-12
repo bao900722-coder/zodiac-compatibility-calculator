@@ -1,0 +1,175 @@
+{
+  "title": "Zodiac Compatibility Calculator — Free Love Match Score",
+  "description": "Free zodiac compatibility calculator: pick two zodiac signs and get an instant love compatibility score, a plain-English reading, and a shareable result card.",
+  "h1": "Zodiac Compatibility Calculator",
+  "heroText": "Pick two zodiac signs and this calculator scores your match in seconds — a percentage, what works between you, and what to watch for. It runs entirely on your own device: no sign-up, no cost, and nothing you enter leaves your browser.",
+  "ctas": [
+    {
+      "label": "Score a match now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Get a deep cloud report",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Your match, one tap away",
+      "body": "Choose both signs, press calculate, and your love compatibility score appears instantly with a short reading you can screenshot and share.",
+      "items": [
+        {
+          "title": "Instant score",
+          "body": "A 0–100% compatibility number, calculated the moment you pick the second sign."
+        },
+        {
+          "title": "A reading you can use",
+          "body": "Two or three sentences on the pairing's strengths and friction points, written in plain words."
+        },
+        {
+          "title": "Shareable result card",
+          "body": "A clean card with both signs, the score and the verdict, ready to screenshot for the group chat."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the score is built",
+      "body": "The calculator reads your two signs from a 12×12 compatibility table built from the classic rules of Western astrology: element matches, modality clashes and each sign's opposite. The same rules the big astrology portals publish for their love compatibility readings, applied instantly and locally.",
+      "steps": [
+        {
+          "title": "Find the elements",
+          "body": "Fire, earth, air and water signs pair smoothly with their own and their complement element; fire and water, or earth and air, take more work."
+        },
+        {
+          "title": "Check the modalities",
+          "body": "Cardinal, fixed and mutable signs interact in known patterns: two fixed signs lock horns, while cardinal plus mutable balances initiative with flexibility."
+        },
+        {
+          "title": "Read the opposite signs",
+          "body": "Each sign sits directly opposite its partner on the zodiac wheel. Opposite signs are the classic attraction pairing: different in temperament, magnetic in practice."
+        }
+      ],
+      "table": {
+        "caption": "Compatibility highlights from the rule table",
+        "columns": [
+          "Pair",
+          "Score",
+          "Why it works"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Aries & Leo",
+              "90%",
+              "Two fire signs: shared energy, mutual admiration"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-11",
+            "sourceUrl": "https://www.astrology.com/love-compatibility-report"
+          },
+          {
+            "cells": [
+              "Taurus & Virgo",
+              "90%",
+              "Two earth signs: steady, practical, dependable"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-11",
+            "sourceUrl": "https://www.astrology.com/love-compatibility-report"
+          },
+          {
+            "cells": [
+              "Aries & Libra",
+              "75%",
+              "Opposite signs on the wheel: tension that pulls both ways"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-11",
+            "sourceUrl": "https://www.astrology.com/love-compatibility-report"
+          },
+          {
+            "cells": [
+              "Gemini & Scorpio",
+              "45%",
+              "Air and water speak different languages"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-11",
+            "sourceUrl": "https://www.astrology.com/love-compatibility-report"
+          }
+        ],
+        "lastCheckedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Common questions",
+      "body": "Quick answers to what visitors ask most about love compatibility. The full rules behind the scores live in the [zodiac sign compatibility guide](/zodiac-sign-compatibility/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this zodiac compatibility calculator free?",
+      "answer": "Yes. The calculator runs in your browser at no cost, with no sign-up and no usage limit. Deep cloud-written compatibility reports are the only paid feature, sold on the pricing page starting at $6.99 a month."
+    },
+    {
+      "question": "How accurate are the scores?",
+      "answer": "The scores apply the standard element, modality and opposite-sign rules of Western astrology, the same framework published on [astrology.com's love compatibility guide](https://www.astrology.com/love-compatibility-report). They are for fun and self-reflection, not a scientific measure of a relationship."
+    },
+    {
+      "question": "What are opposite signs?",
+      "answer": "Each zodiac sign sits directly across the zodiac wheel from a partner sign: Aries–Libra, Taurus–Scorpio, Gemini–Sagittarius, Cancer–Capricorn, Leo–Aquarius and Virgo–Pisces. These pairs often feel an instant pull despite different temperaments."
+    },
+    {
+      "question": "Do you keep the signs I enter?",
+      "answer": "No. The free calculation happens entirely on your own device, and nothing you enter is sent anywhere. Only a paid cloud report sends your input to the site's server to generate the report."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Zodiac Compatibility Calculator",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Zodiac Compatibility Calculator",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this zodiac compatibility calculator free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The calculator runs in your browser at no cost, with no sign-up and no usage limit. Deep cloud-written compatibility reports are the only paid feature, sold on the pricing page starting at $6.99 a month."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate are the scores?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The scores apply the standard element, modality and opposite-sign rules of Western astrology. They are for fun and self-reflection, not a scientific measure of a relationship."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
