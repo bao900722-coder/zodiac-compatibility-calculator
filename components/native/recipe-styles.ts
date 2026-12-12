@@ -5,7 +5,7 @@
 // execute or cover the page are not allowed in it.
 export const recipeStyles: string = `
 :root{
-  --background:#0C2A2E;--surface:#FAF6ED;--surface-alt:#123C41;
+  --background:#0C2A2E;--paper:#FAF6ED;--surface:var(--paper);--surface-alt:#123C41;
   --text:#F4EFE4;--text-muted:#B7C9C7;
   --ink:#14262A;--ink-muted:#5C5443;
   --accent:#E9B44C;--accent-bright:#F2C463;--accent-deep:#B98F35;--on-accent:#14262A;
@@ -59,9 +59,10 @@ button.ss-secondary:focus-visible{outline:3px solid var(--accent);outline-offset
 a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 /* Paper grounds re-map the ink tokens: cream is the ink of the teal ground,
    the warm paper cards read in the site's dark ink. */
-.ss-tool,.zdc-table table,textarea,input[type='email'],input[type='text'],input[type='number'],select{
+.ss-tool,.ss-plan,.ss-band,.zdc-table table,textarea,input[type='email'],input[type='text'],input[type='number'],select{
   --text:var(--ink);--text-muted:var(--ink-muted);
 }
+.ss-plan{color:var(--ink)}
 select,input[type='text'],input[type='number']{background:var(--surface);color:var(--ink);border:2px solid #6E6552;border-radius:var(--radius-small);min-height:48px;padding:0 14px;font-family:var(--font-body);font-size:16px}
 select:hover,input[type='text']:hover,input[type='number']:hover{border-color:var(--ink)}
 .ss-tool select:focus-visible,.ss-tool input:focus-visible{outline-color:var(--error-ink)}
@@ -112,7 +113,7 @@ select:hover,input[type='text']:hover,input[type='number']:hover{border-color:va
 .zdc-table thead th{background:#EFE7D2;color:#4A4335;font-size:13px;font-weight:600}
 .zdc-table tbody th{font-weight:600}
 .zdc-table tbody tr:last-child th,.zdc-table tbody tr:last-child td{border-bottom:0}
-.zdc-table td a,.zdc-table figcaption a{color:var(--error-ink)}
+.zdc-table td a,.zdc-table figcaption a{color:var(--accent-bright);text-decoration:underline;text-underline-offset:3px}
 .home-ctas{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;margin:20px 0 0;padding:0 24px}
 .home-ctas a{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:8px 2px}
 .home-ctas a:hover{color:var(--accent-bright)}

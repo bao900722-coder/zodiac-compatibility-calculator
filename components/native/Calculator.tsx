@@ -350,7 +350,8 @@ export default function Calculator({ strings, brand }: { strings: UiStrings; bra
   );
 
   return (
-    <ToolFrame
+    <div data-capability="zodiac-compat-score" data-operation="score">
+      <ToolFrame
       label={strings.toolLabel}
       state={busy ? "working" : result ? "success" : "idle"}
       input={
@@ -409,5 +410,6 @@ export default function Calculator({ strings, brand }: { strings: UiStrings; bra
         </div>
       }
     />
+    </div>
   );
 }

@@ -12,10 +12,6 @@ type CompareTable = {
   lastCheckedAt?: string;
 };
 
-function checkoutHref(plan: string) {
-  return `/api/pay/checkout?plan=${plan}`;
-}
-
 /** The pricing page: free beside the two paid plans, monthly/yearly switch, the comparison, the FAQ. */
 export default function PricingPage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language || "en");
@@ -50,11 +46,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
                 "Report written for your two signs",
                 "Cancel any time",
               ]}
-              action={
-                <a className="ss-primary" href={checkoutHref("insight")} data-shipsite-checkout data-product="insight">
-                  {t.checkoutInsight}
-                </a>
-              }
+              action={<span className="ss-primary" aria-disabled="true">Coming soon</span>}
             />
             <PlanCard
               name="Pro"
@@ -67,11 +59,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
                 "Report written for your two signs",
                 "Cancel any time",
               ]}
-              action={
-                <a className="ss-primary" href={checkoutHref("pro")} data-shipsite-checkout data-product="pro">
-                  {t.checkoutPro}
-                </a>
-              }
+              action={<span className="ss-primary" aria-disabled="true">Coming soon</span>}
             />
             <PlanCard
               name="Insight yearly"
@@ -84,11 +72,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
                 "Save 16% against monthly billing",
                 "Cancel any time",
               ]}
-              action={
-                <a className="ss-primary" href={checkoutHref("insight-annual")} data-shipsite-checkout data-product="insight-annual">
-                  {t.checkoutInsight}
-                </a>
-              }
+              action={<span className="ss-primary" aria-disabled="true">Coming soon</span>}
             />
             <PlanCard
               name="Pro yearly"
@@ -101,11 +85,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
                 "Save 17% against monthly billing",
                 "Cancel any time",
               ]}
-              action={
-                <a className="ss-primary" href={checkoutHref("pro-annual")} data-shipsite-checkout data-product="pro-annual">
-                  {t.checkoutPro}
-                </a>
-              }
+              action={<span className="ss-primary" aria-disabled="true">Coming soon</span>}
             />
           </Plans>
         </Section>

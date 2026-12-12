@@ -1,13 +1,19 @@
+"use client";
+
 import { Header, Footer } from "../Layout";
-import { AccountArea } from "../AccountArea";
+import { usePathname } from "next/navigation";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { SiteConfig } from "@/lib/site-config";
 
-/** The site's header: the brand on the left, the nav grouped close together,
- * the account at the right end of the same row. The kit's Header folds the
- * links into one drawer on a phone. */
-export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath: string }) {
+/** The site's header: the brand on the left, the nav grouped close together.
+ * The kit's Header folds the links into one drawer on a phone.
+ * This site launches free first, so there is no account area: no sign-in
+ * control while Google sign-in is not connected (free-first rule). */
+export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
   const strings = uiStringsFor(config.language || "en");
+  const pathname = usePathname();
+  // Static pages end in "/" while usePathname does not include it.
+  const here = pathname ? (pathname.length > 1 && !pathname.endsWith("/") ? `${pathname}/` : pathname) : currentPath;
   return (
     <>
       <a className="skip-link" href="#main">{strings.skipToContent}</a>
@@ -19,11 +25,10 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
           </a>
         }
         links={config.nav.map((l) => (
-          <a key={l.href} href={l.href} aria-current={currentPath === l.href ? "page" : undefined}>
+          <a key={l.href} href={l.href} aria-current={here === l.href ? "page" : undefined}>
             {l.label}
           </a>
         ))}
-        actions={<AccountArea />}
         menuLabel={strings.menu}
       />
     </>
