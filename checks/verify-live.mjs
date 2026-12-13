@@ -14,7 +14,9 @@ const SIGNS = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio
 async function drive(page, viewport, isPhone) {
   const errors = [];
   page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
-  page.on("requestfailed", (r) => { if (r.url().includes(new URL(BASE).host)) results.failedRequests.push(r.url()); });
+  let closing = false;
+  page.once("close", () => { closing = true; });
+  page.on("requestfailed", (r) => { if (r.url().includes(new URL(BASE).host) && !closing) results.failedRequests.push(r.url()); });
   page.on("response", (r) => { if (r.url().includes(new URL(BASE).host) && r.status() >= 400 && !(r.status() === 501 && r.url().includes("/api/_site/events") && new URL(BASE).port)) results.failedRequests.push(`${r.status()} ${r.url()}`); });
 
   await page.goto(BASE, { waitUntil: "load" });
