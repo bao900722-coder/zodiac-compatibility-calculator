@@ -18,7 +18,8 @@ _(none yet)_
 - 2026-12-12 · 竞品 mycompatibility.org 的配对结果页结构（主人已贴全文）：标题含双方星座、整体匹配百分比、六维度分数（爱情/沟通/信任/情感/价值观/性与亲密）、概述（相位角度开头）、每维度两段分析、优势/挑战/恋爱建议、Deep Dive $16.99 一次性付费报告入口（9章、邮件送达）、相关配对卡片（带百分比）、FAQ。写我们的结果页时可对标此结构，并加生肖差异化。 — why: 主人主动贴出竞品结果页全文，明显是希望我们的结果页参考这个信息结构。 (from dijiang:turn_4ad75bcf2c4b4a15bd50)
 
 ## Open issues
+- 2026-12-13 · 首页首屏草稿已完成并通过人工 anti-slop 自查（修复了 select 伪元素箭头不渲染、补齐 focus-visible），但 render_draft 因 owner_browser_unavailable:daily_allowance_spent 连续三次无法运行；设计契约 check_design 已 passes:true。 — why: 浏览器额度日清零前一直耗尽，渲染未验证；下次运行应先重试 render_draft("/", states "ready, answered")，通过后即可交付，不要重写草稿或契约。 (from run_2e418d65-f0a-design)
 - 2026-12-12 · Design-stage render gate rejected route "/" ("not a route of this site") while the design brief requires drawing the home's first screen; the owner's browser daily allowance was also spent, so no render could run anyway. — why: render_draft returned "pages: / is not a route of this site" then "owner_browser_unavailable:daily_allowance_spent"; next run should retry the home render when the browser allowance resets, and check whether the route whitelist bug persists. (from run_e36a735c-207-design)
 
 ## Lessons
-_(none yet)_
+- 2026-12-12 · 这个项目是生成式站点：代码由 Shipsite 生成，构建来源始终是平台保存的生成版本；GitHub 仓库只是「网站 → 仓库」的单向镜像，不能把仓库分支拉取下来作为构建来源。不要向主人承诺「从 GitHub 拉取最新代码并构建」——这条已经拒绝过一次（orq 那条拉取请求被拒绝），再次反复会让主人更不满。主人自己在仓库提交的代码，正确做法是让他说明改动内容，由帝江直接在站点上做出同样的改动。 — why: 2026-12-13 主人连续追问"能提交为什么不能拉取"，此前多次先承诺后收回，需要固定事实避免再翻烧饼。 (from dijiang:turn_c2c4bec2c65548b9b717)

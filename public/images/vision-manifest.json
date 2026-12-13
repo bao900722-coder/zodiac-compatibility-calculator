@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13T01:22:04.452Z",
+  "assets": {
+    "/images/entity/zodiac-signs/aquarius.png": {
+      "path": "/images/entity/zodiac-signs/aquarius.png",
+      "width": 946,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "Bronze statue of a nude youth pouring water from an urn, representing the Water Bearer, set against a leafy green garden wall with tropical plants.",
+      "subjectTags": [
+        "aquarius",
+        "statue",
+        "water bearer",
+        "fountain",
+        "garden",
+        "mythology"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "sourceEtag": "b779c6907e855375ef7cab0875e10d58"
+    },
+    "/images/entity/zodiac-signs/aries.png": {
+      "path": "/images/entity/zodiac-signs/aries.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "",
+      "subjectTags": [],
+      "composition": null,
+      "textDensity": null,
+      "qualityScore": null,
+      "suitableRoles": [],
+      "usage": "page",
+      "annotator": "deterministic-only",
+      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "sourceEtag": "2c23d7f5aa401ccd30faae5120a1a318"
+    },
+    "/images/entity/zodiac-signs/cancer.png": {
+      "path": "/images/entity/zodiac-signs/cancer.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "",
+      "subjectTags": [],
+      "composition": null,
+      "textDensity": null,
+      "qualityScore": null,
+      "suitableRoles": [],
+      "usage": "page",
+      "annotator": "deterministic-only",
+      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "sourceEtag": "cb0d94ab90f7e33f0b1c81fb361c27dc"
+    },
+    "/images/entity/zodiac-signs/capricorn.png": {
+      "path": "/images/entity/zodiac-signs/capricorn.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "",
+      "subjectTags": [],
+      "composition": null,
+      "textDensity": null,
+      "qualityScore": null,
+      "suitableRoles": [],
+      "usage": "page",
+      "annotator": "deterministic-only",
+      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "sourceEtag": "066555e1133cdceef0e0c352a5f56b01"
+    },
+    "/images/entity/zodiac-signs/gemini.png": {
+      "path": "/images/entity/zodiac-signs/gemini.png",
+      "width": 868,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "Two women with long brown hair wearing matching blue outfits standing close together against a brown backdrop, representing the Gemini twins motif.",
+      "subjectTags": [
+        "gemini",
+        "twins",
+        "zodiac",
+        "portrait",
+        "blue clothing"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "sourceEtag": "bc067548adbb60e6fbf56a97a6d7e5f5"
+    },
+    "/images/entity/zodiac-signs/leo.png": {
+      "path": "/images/entity/zodiac-signs/leo.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "",
+      "subjectTags": [],
+      "composition": null,
+      "textDensity": null,
+      "qualityScore": null,
+      "suitableRoles": [],
+      "usage": "page",
+      "annotator": "deterministic-only",
+      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "sourceEtag": "e8eecd5c1ee10549f6000eab0774012a"
+    },
+    "/images/entity/zodiac-signs/libra.png": {
+      "path": "/images/entity/zodiac-signs/libra.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "",
+      "subjectTags": [],
+      "composition": null,
+      "textDensity": null,
+      "qualityScore": null,
+      "suitableRoles": [],
+      "usage": "page",
+      "annotator": "deterministic-only",
+      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "sourceEtag": "4333b45b304776fcbe7818539157ec66"
+    },
+    "/images/entity/zodiac-signs/pisces.png": {
+      "path": "/images/entity/zodiac-signs/pisces.png",
+      "width": 731,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "",
+      "subjectTags": [],
+      "composition": null,
+      "textDensity": null,
+      "qualityScore": null,
+      "suitableRoles": [],
+      "usage": "page",
+      "annotator": "deterministic-only",
+      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "sourceEtag": "76e3829fe606e687cfeab9d82fa943d8"
+    },
+    "/images/entity/zodiac-signs/sagittarius.png": {
+      "path": "/images/entity/zodiac-signs/sagittarius.png",
+      "width": 975,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "Astronomical clock facade with zodiac relief figures including archer imagery, Roman numerals, blue starry center, and marble stone ring.",
+      "subjectTags": [
+        "zodiac",
+        "sagittarius",
+        "clock",
+        "astronomy",
+        "stone-carving"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "sourceEtag": "78773d5e22383807c28b3003cfadd39f"
+    },
+    "/images/entity/zodiac-signs/taurus.png": {
+      "path": "/images/entity/zodiac-signs/taurus.png",
+      "width": 1624,
+      "height": 1300,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Close-up portrait of a long-haired horned bull facing forward, dark blurred background, sharp fur detail.",
+      "subjectTags": [
+        "bull",
+        "taurus",
+        "animal",
+        "portrait",
+        "horns"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 92,
+      "suitableRoles": [
+        "hero-subject",
+        "entity-icon",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "sourceEtag": "61bf9f1c039227f16e1b138e152bd579"
+    },
+    "/images/entity/zodiac-signs/virgo.png": {
+      "path": "/images/entity/zodiac-signs/virgo.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "Woman with red-dyed hair wearing a face mask and a white t-shirt printed with a Virgo zodiac graphic, standing against a sunlit stone wall.",
+      "subjectTags": [
+        "virgo",
+        "zodiac",
+        "tshirt",
+        "woman",
+        "portrait"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "sourceEtag": "19b7da2f142378c18e460971132e4119"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-13T01:22:04.452Z"
+  }
+}

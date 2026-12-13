@@ -1,12 +1,24 @@
 {
   "available": [
-    "/images/entities/aries-leo.svg",
-    "/images/entities/taurus-virgo.svg",
-    "/images/entities/aries-libra.svg",
-    "/images/entities/gemini-scorpio.svg",
-    "/images/entities/free-score.svg",
-    "/images/entities/cloud-reports.svg",
-    "/images/entities/report-content.svg"
+    "/images/entity/zodiac-signs/aquarius.png",
+    "/images/entity/zodiac-signs/aries.png",
+    "/images/entity/zodiac-signs/cancer.png",
+    "/images/entity/zodiac-signs/capricorn.png",
+    "/images/entity/zodiac-signs/gemini.png",
+    "/images/entity/zodiac-signs/leo.png",
+    "/images/entity/zodiac-signs/libra.png",
+    "/images/entity/zodiac-signs/pisces.png",
+    "/images/entity/zodiac-signs/sagittarius.png",
+    "/images/entity/zodiac-signs/taurus.png",
+    "/images/entity/zodiac-signs/virgo.png",
+    "/images/vision-manifest.json",
+    "/images/entities/privacy-input.svg",
+    "/images/entities/privacy-email.svg",
+    "/images/entities/privacy-payment.svg",
+    "/images/entities/plan-core.svg",
+    "/images/entities/plan-reports.svg",
+    "/images/entities/plan-interpret.svg",
+    "/images/entities/plan-share.svg"
   ],
   "missing": []
 }

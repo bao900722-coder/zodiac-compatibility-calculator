@@ -1,37 +1,43 @@
 {
   "title": "Contact Zodiac Compatibility Calculator",
-  "description": "Write to the team behind the free zodiac compatibility score: wrong results, billing, privacy or feature requests.",
-  "h1": "Contact",
-  "heroText": "We read every message sent through the form below. Tell us what you need and what happened, and we reply within a few days.",
+  "description": "Questions about a score, a report you bought or your data? Write through the message form on this page and the site's owner reads it.",
+  "h1": "Contact Zodiac Compatibility Calculator",
+  "heroText": "This site is run independently by its owner. Whatever brought you here, the message form below is the way to reach the person behind it, and each message is read and answered in email — include the address you want the reply at.",
   "ctas": [],
   "sections": [
     {
       "id": "what-to-write",
       "title": "What to write about",
-      "body": "Each kind of message is easiest to answer when it carries the details below.",
+      "body": "Most messages fall into one of these, and each needs a little different detail so it can be acted on.",
       "items": [
         {
-          "title": "A billing or plan question",
-          "body": "Include the email you paid with and the date of the charge. For refunds, the [refund terms](/refund/) tell you what we need."
+          "title": "A score that looks wrong",
+          "body": "Say which two signs or birthdays you entered, what score came back, and what you expected — the pair is checked against the published ranges and the classical rules."
         },
         {
-          "title": "A privacy request",
-          "body": "Ask us to delete your data in the message. The [privacy policy](/privacy/) says what we hold and we confirm deletion by reply."
+          "title": "A report you bought",
+          "body": "Include the email used at checkout and roughly when you paid, so the purchase can be found in the payment provider's records."
         },
         {
-          "title": "A missing feature or idea",
-          "body": "Tell us the job you were trying to do. Ideas that come up again and again go on the plan."
+          "title": "A missing feature or a bug",
+          "body": "Describe what you tried to do and what happened, including the browser you were using."
+        },
+        {
+          "title": "Privacy or deletion requests",
+          "body": "Say what data concerns you; requests about purchase records are handled through the payment provider, and account deletion is honoured on request."
         }
       ]
     },
     {
-      "id": "cannot-help",
-      "title": "What we cannot help with",
-      "body": "We cannot give personal astrological readings, relationship advice, or guesses about a real person's sign. The [calculator](/) gives a score based on the signs you enter; nothing more. If your card was charged twice, contact us here before your bank, so we can refund the faster way."
+      "id": "limits",
+      "title": "What this site cannot help with",
+      "body": "No personal horoscope readings, birth-chart interpretation or relationship advice by email, and no dispute about what astrology itself predicts — the calculator is entertainment built on classical sun-sign rules, and the [refund policy](/refund/) explains what a paid report can be refunded for. Anything about payment that the form cannot resolve goes through Stripe's own support."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@type": "WebPage",
+    "name": "Contact Zodiac Compatibility Calculator",
+    "url": "https://site.example/contact/"
   }
 }
