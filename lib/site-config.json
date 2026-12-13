@@ -210,6 +210,66 @@
       "navLabel": "Compatibility Chart",
       "lastModified": "2026-12-13",
       "canonical": "/compatibility/"
+    },
+    {
+      "path": "/zodiac/",
+      "contentKey": "zodiac",
+      "role": "guide",
+      "title": "Western Zodiac Signs and Compatibility",
+      "description": "Browse the twelve tropical Sun signs and a small set of original compatibility guides based on an attributed rule table.",
+      "index": true,
+      "lastModified": "2026-12-13",
+      "canonical": "/zodiac/"
+    },
+    {
+      "path": "/zodiac/aries-and-leo/",
+      "contentKey": "pair-aries-and-leo",
+      "role": "guide",
+      "title": "Aries and Leo Compatibility: 80% Sun-sign Score",
+      "description": "See the rule-based Aries and Leo Sun-sign score, element breakdown, and what this simple model leaves out.",
+      "index": true,
+      "lastModified": "2026-12-13",
+      "canonical": "/zodiac/aries-and-leo/"
+    },
+    {
+      "path": "/zodiac/taurus-and-virgo/",
+      "contentKey": "pair-taurus-and-virgo",
+      "role": "guide",
+      "title": "Taurus and Virgo Compatibility: 85% Sun-sign Score",
+      "description": "See the rule-based Taurus and Virgo Sun-sign score, element breakdown, and what this simple model leaves out.",
+      "index": true,
+      "lastModified": "2026-12-13",
+      "canonical": "/zodiac/taurus-and-virgo/"
+    },
+    {
+      "path": "/zodiac/aries-and-libra/",
+      "contentKey": "pair-aries-and-libra",
+      "role": "guide",
+      "title": "Aries and Libra Compatibility: 70% Sun-sign Score",
+      "description": "See the rule-based Aries and Libra Sun-sign score, element and pace components, and what this model leaves out.",
+      "index": true,
+      "lastModified": "2026-12-13",
+      "canonical": "/zodiac/aries-and-libra/"
+    },
+    {
+      "path": "/zodiac/gemini-and-scorpio/",
+      "contentKey": "pair-gemini-and-scorpio",
+      "role": "guide",
+      "title": "Gemini and Scorpio Compatibility: 68% Sun-sign Score",
+      "description": "See the rule-based Gemini and Scorpio Sun-sign score, element and pace components, and what this model leaves out.",
+      "index": true,
+      "lastModified": "2026-12-13",
+      "canonical": "/zodiac/gemini-and-scorpio/"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "role": "guide",
+      "title": "How the Zodiac Compatibility Score Works",
+      "description": "The source, formula, and limits behind our free Western Sun-sign compatibility score.",
+      "index": true,
+      "lastModified": "2026-12-13",
+      "canonical": "/methodology/"
     }
   ],
   "nav": [
@@ -220,6 +280,14 @@
     {
       "label": "Compatibility Chart",
       "href": "/compatibility/"
+    },
+    {
+      "label": "Zodiac Sign Directory",
+      "href": "/zodiac/"
+    },
+    {
+      "label": "How the Score Works",
+      "href": "/methodology/"
     },
     {
       "label": "Pricing",

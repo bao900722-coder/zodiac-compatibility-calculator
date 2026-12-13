@@ -33,7 +33,45 @@
           "title": "The pace (modality) sub-score",
           "body": "How the three modalities pair up: cardinal signs start things, fixed signs hold course, mutable signs adapt. Two signs of the same modality move at a matching rhythm; mixed modalities pull at different speeds, and the sub-score reflects that."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Score bands: what each overall range means in this model.",
+        "columns": [
+          "Band",
+          "Overall score",
+          "What it describes"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Strong match",
+              "75–100",
+              "The pair lands in the top band of the model; the three-point reading explains why."
+            ]
+          },
+          {
+            "cells": [
+              "Workable match",
+              "55–74",
+              "Real give-and-take: some rhythms align, others need effort."
+            ]
+          },
+          {
+            "cells": [
+              "Mixed match",
+              "45–54",
+              "Element and pace pull in different directions; expect uneven chemistry."
+            ]
+          },
+          {
+            "cells": [
+              "Demanding match",
+              "below 45",
+              "The largest gaps in the model; the reading names where the work is."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "strongest",
@@ -62,12 +100,46 @@
     {
       "id": "why-elements",
       "title": "Why element pairs score differently",
-      "body": "The element sub-score follows one plain-language rule set. Signs of the same element share a temperament, so they score highest. Fire and air feed each other — spark and oxygen — so they score well together. Earth and water likewise support one another: ground for feeling, feeling for the ground. The remaining crossings (fire–earth, fire–water, air–earth, air–water) have no such natural exchange, so they score lower. That is the whole logic; every element number in the chart above comes from it."
+      "items": [
+        {
+          "title": "What element says",
+          "body": "Element says *what* two people are: fire acts, earth keeps, air talks, water feels."
+        },
+        {
+          "title": "Same element",
+          "body": "Two signs of the same element share a temperament, so the model reads their element sub-score high."
+        },
+        {
+          "title": "Supporting elements",
+          "body": "Fire feeds air and earth steadies water: supporting pairs sit in the middle of the sub-score."
+        },
+        {
+          "title": "Different elements",
+          "body": "Pairs with no classical support score lowest on element, and the reading names the friction."
+        }
+      ]
     },
     {
       "id": "pace-score",
       "title": "What the pace (modality) score adds",
-      "body": "Element says *what* two people are like; pace says *how they run their days*. Cardinal signs (Aries, Cancer, Libra, Capricorn) initiate; fixed signs (Taurus, Leo, Scorpio, Aquarius) hold steady; mutable signs (Gemini, Virgo, Sagittarius, Pisces) flex. Two signs of the same modality score 85 on pace because they keep the same tempo — two initiators, or two steady-keepers, or two adapters. Mixed-modality pairs score 60: not a conflict, but a rhythm gap, which is why a high element score can be dragged down (or a low one lifted) by this column."
+      "items": [
+        {
+          "title": "Cardinal, fixed, mutable",
+          "body": "Pace (modality) says *how* each sign starts and holds: cardinal signs open, fixed signs keep, mutable signs bend."
+        },
+        {
+          "title": "Same modality",
+          "body": "Two cardinal signs both want to lead; the reading names that as the pair's rhythm, not as a fault."
+        },
+        {
+          "title": "Mixed modality",
+          "body": "A cardinal and a mutable sign divide starting and adapting between them, which the pace score rewards."
+        },
+        {
+          "title": "Where it lands",
+          "body": "The pace sub-score is printed next to the element sub-score for every row of the chart above."
+        }
+      ]
     },
     {
       "id": "your-match",

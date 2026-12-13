@@ -241,4 +241,17 @@ textarea:focus-visible,input[type='email']:focus-visible{outline:3px solid var(-
 @media(max-width:640px){.zdc-people{grid-template-columns:1fr!important}.ss-hero-head>:is(h1,:has(h1)){justify-self:center;text-align:center}}
 @media(max-width:640px){.zdc-result-main{padding-block:32px}.zdc-result-page{padding-inline:14px}.zdc-result-heading{margin-bottom:22px;padding-inline:18px}.zdc-result-heading>p:last-child{font-size:15px}}
 @media(min-width:760px){.zdc-takeaways{grid-template-columns:repeat(3,minmax(0,1fr))}.zdc-takeaway{padding:16px}}
+
+/* shared reading measure: cap every section paragraph */
+:where(.ss-section) p{max-inline-size:68ch}
+
+/* score band scale: fill-toned chips, no outlines */
+.zdc-band-scale{display:grid;gap:10px;margin:26px 0 0;max-inline-size:68ch}
+.zdc-band-scale figcaption{font-size:15px;color:var(--text-muted);margin-bottom:2px}
+.zdc-band{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:var(--radius-small);background:var(--surface);color:var(--text);font-size:15px}
+.zdc-band-chip{flex:0 0 auto;min-width:74px;text-align:center;padding:4px 10px;border-radius:999px;font-weight:600;color:var(--on-accent)}
+.zdc-band-mixed{background:#4E6B6E}
+.zdc-band-workable{background:#8A8A4A}
+.zdc-band-strong{background:var(--accent)}
+@media(max-width:640px){.zdc-band{flex-wrap:wrap}}
 `;

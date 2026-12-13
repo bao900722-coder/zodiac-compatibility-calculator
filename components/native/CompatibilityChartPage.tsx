@@ -9,7 +9,25 @@ type ChartSection = {
   title: string;
   body?: string;
   items?: { title: string; body: string }[];
+  table?: { caption?: string; columns: string[]; rows: { cells: string[] }[] };
 };
+
+function SectionTable({ table }: { table: NonNullable<ChartSection["table"]> }) {
+  return (
+    <div className="ss-scroll zdc-editorial-table">
+      <table>
+        {table.caption ? <caption>{table.caption}</caption> : null}
+        <thead><tr>{table.columns.map((column) => <th key={column} scope="col">{column}</th>)}</tr></thead>
+        <tbody>{table.rows.map((row, index) => (
+          <tr key={index}>
+            <th scope="row">{row.cells[0]}</th>
+            {row.cells.slice(1).map((cell, cellIndex) => <td key={cellIndex}>{cell}</td>)}
+          </tr>
+        ))}</tbody>
+      </table>
+    </div>
+  );
+}
 
 /** The frozen "full-chart" body: one lede paragraph, then the 78-row markdown table. */
 function FullChart({ body }: { body: string }) {
@@ -81,6 +99,7 @@ export default function CompatibilityChartPage({ route, content, config }: Nativ
             {section.items?.length ? (
               <Points items={section.items.map((item) => ({ title: item.title, text: item.body }))} />
             ) : null}
+            {section.table ? <SectionTable table={section.table} /> : null}
           </Section>
         ))}
         {faq.length ? (

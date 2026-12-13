@@ -83,6 +83,12 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
             ))}
           </p>
         ) : null}
+        <figure className="zdc-band-scale">
+          <figcaption>How the calculator reads its scores</figcaption>
+          <div className="zdc-band"><span className="zdc-band-chip zdc-band-mixed">Below 55</span><span>Mixed: different rhythms, work at it together</span></div>
+          <div className="zdc-band"><span className="zdc-band-chip zdc-band-workable">55–74</span><span>Workable: real effort pays off</span></div>
+          <div className="zdc-band"><span className="zdc-band-chip zdc-band-strong">75+</span><span>Strong: a natural shared rhythm</span></div>
+        </figure>
         {sections.map((section) => {
           if (section.id === "faq") {
             return (
