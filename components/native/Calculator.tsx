@@ -384,7 +384,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
   );
 
   return (
-    <div data-capability="zodiac-compat-score" data-operation="score">
+    <div data-capability="pair-score" data-operation="score">
       <ToolFrame
       label={strings.toolLabel}
       state={busy ? "working" : result ? "success" : "idle"}
