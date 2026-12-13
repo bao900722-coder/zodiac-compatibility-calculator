@@ -73,6 +73,18 @@ const primary = {
   useSigns: "Use zodiac signs instead",
   modeHint: "Enter birth dates if you don't know the sign",
 
+  // Sign lookup (birthday to sign)
+  lookupTitle: "Birthday to sign",
+  lookupHint: "Not sure of your sign? Enter your birthday.",
+  lookupBirthdayLabel: "Your birthday",
+  lookupCta: "Find my sign",
+  lookupNeed: "Enter a birthday",
+  lookupYourSign: "Your sign",
+  lookupDates: "Dates",
+  lookupElement: "Element",
+  lookupBest: "Best matches",
+  lookupBad: "Couldn't read that date — try a month and day, like August 1 or 08/01/1995.",
+
   // Pricing
   billingMonthly: "Monthly",
   billingYearly: "Yearly",

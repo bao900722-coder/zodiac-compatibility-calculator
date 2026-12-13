@@ -866,3 +866,102 @@ main .ss-secondary {
     animation: none;
   }
 }
+
+/* ---------- Birthday-to-sign lookup: the compact second tool ---------- */
+.zdc-lookup {
+  margin-top: var(--space-6, 24px);
+  padding: 20px 22px;
+  border-radius: var(--radius-lg, 14px);
+  background: var(--surface-alt, #f6f8f7);
+}
+.zdc-lookup-title {
+  font-size: 1.05rem;
+  margin: 0 0 4px;
+}
+.zdc-lookup-hint {
+  margin: 0 0 14px;
+  color: var(--text-muted, #5b6b6e);
+  font-size: 0.92rem;
+}
+.zdc-lookup-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: stretch;
+}
+.zdc-lookup-label {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.zdc-lookup-form input {
+  flex: 1 1 220px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1.5px solid var(--border-strong, #c9d2d3);
+  border-radius: var(--radius-md, 10px);
+  background: var(--surface, #fff);
+  color: var(--text, #14302f);
+  font-size: 1rem;
+}
+.zdc-lookup-form input:hover { border-color: var(--accent-deep, #a97b1f); }
+.zdc-lookup-form input:focus-visible {
+  outline: 2px solid var(--accent, #e7b04a);
+  outline-offset: 1px;
+}
+.zdc-lookup-btn {
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1.5px solid var(--border-strong, #c9d2d3);
+  border-radius: var(--radius-md, 10px);
+  background: var(--surface, #fff);
+  color: var(--text, #14302f);
+  font-weight: 600;
+  cursor: pointer;
+}
+.zdc-lookup-btn:hover {
+  border-color: var(--accent-deep, #a97b1f);
+  background: var(--surface-alt-2, #eef3f2);
+}
+.zdc-lookup-btn:active { background: var(--surface-alt-2, #eef3f2); }
+.zdc-lookup-btn:focus-visible {
+  outline: 2px solid var(--accent, #e7b04a);
+  outline-offset: 1px;
+}
+.zdc-lookup-error {
+  margin: 14px 0 0;
+  color: var(--danger, #8a2f23);
+  font-weight: 500;
+}
+.zdc-lookup-result {
+  margin: 16px 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 18px;
+}
+.zdc-lookup-result > div {
+  padding: 10px 14px;
+  border-radius: var(--radius-md, 10px);
+  background: var(--surface, #fff);
+}
+.zdc-lookup-result dt {
+  font-size: 0.78rem;
+  text-transform: none;
+  color: var(--text-muted, #5b6b6e);
+}
+.zdc-lookup-result dd {
+  margin: 2px 0 0;
+  font-weight: 600;
+  color: var(--text, #14302f);
+}
+.zdc-lookup-cusp {
+  margin: 12px 0 0;
+  font-size: 0.9rem;
+  color: var(--text-muted, #5b6b6e);
+}
+@media (max-width: 640px) {
+  .zdc-lookup-result { grid-template-columns: 1fr; }
+}

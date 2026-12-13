@@ -1,6 +1,7 @@
 import { HeroTool, Section, Faq, Points } from "../Layout";
 import { SiteHeader, SiteFooter } from "../site/SiteChrome";
 import Calculator from "./Calculator";
+import SignLookup from "./SignLookup";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { renderCopy } from "@/lib/render-copy";
 import type { NativeRouteProps } from "./registry";
@@ -75,6 +76,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
       <main id="main">
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <Calculator strings={strings} brand={config.brandName} />
+          <SignLookup strings={strings} />
         </HeroTool>
         {ctas.length ? (
           <p className="home-ctas">
