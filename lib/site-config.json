@@ -805,15 +805,7 @@
     "requiresAuth": false,
     "requiresBilling": false
   },
-  "publicSalesAllowed": true,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "payment_platform"
-    ]
-  },
+  "publicSalesAllowed": false,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1003,5 +995,13 @@
       ]
     }
   ],
-  "footerNote": "Zodiac Compatibility Calculator is an independent entertainment site and is not affiliated with any astrology publisher. Scores are for entertainment purposes only and are not relationship advice."
+  "footerNote": "Zodiac Compatibility Calculator is an independent entertainment site and is not affiliated with any astrology publisher. Scores are for entertainment purposes only and are not relationship advice.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  }
 }

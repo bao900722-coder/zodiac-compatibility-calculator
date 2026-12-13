@@ -30,8 +30,7 @@
           { "cells": ["Full written reports", "0", "1", "5"] },
           { "cells": ["Long per-dimension interpretations", "—", "Included", "Included"] },
           { "cells": ["Shareable report page", "—", "Included", "Included"] }
-        ],
-        "lastCheckedAt": "2026-12-12"
+        ]
       }
     },
     {
@@ -44,7 +43,7 @@
     { "question": "Is it a subscription?", "answer": "No. Both paid plans are one-time payments. There is nothing to cancel and nothing renews — once the payment goes through, the reports are yours." },
     { "question": "How will I pay when reports go on sale?", "answer": "Through the payment provider's hosted checkout, which takes the usual cards. Payment details are held by the provider, never by this site, and any tax is stated at checkout. Buying is not open yet." },
     { "question": "Can I get a refund?", "answer": "Yes, under the terms of the [refund policy](/refund/): a report that did not generate correctly is refunded. Write through the [contact page](/contact/) with the email used at checkout." },
-    { "question": "What is the difference between one report and the pack?", "answer": "Price per report only: the pack works out cheaper per pair. Every report contains the same thing — long interpretations of the three dimensions, three relationship tips and a shareable page — for whichever pair it covers." },
+    { "question": "What is the difference between one report and the pack?", "answer": "Price per report only: the pack works out cheaper per pair, and each report covers whichever pair you choose." },
     { "question": "Do the reports expire?", "answer": "No. A bought report is yours to keep and share, with no time limit." }
   ],
   "schema": {

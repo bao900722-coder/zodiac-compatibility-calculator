@@ -81,6 +81,7 @@ const primary = {
   checkedLabel: "Checked",
 
   // Contact form
+  contactNameLabel: "Your name (optional)",
   contactEmailLabel: "Your email (for the reply)",
   contactMessageLabel: "Your message",
   contactSend: "Send message",

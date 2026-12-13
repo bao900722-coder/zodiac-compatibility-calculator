@@ -221,7 +221,7 @@ textarea:focus-visible,input[type='email']:focus-visible{outline:3px solid var(-
 .zdc-people .ss-field-label{font-weight:600;color:var(--text)!important}
 .zdc-people .ss-field-control{width:100%}
 .zdc-people .ss-field-value{align-self:flex-start}
-.ss-hero-tool .ss-primary{width:100%;border-radius:999px}
+.ss-hero-tool .ss-primary{border-radius:999px}
 .zdc-well{background:var(--surface-alt);color:var(--text)}
 .zdc-score-word{fill:var(--text)}
 .zdc-ring-track{stroke:#2A5158}

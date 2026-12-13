@@ -20,8 +20,10 @@ export default function ContactForm({ language }: { language: string }) {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({
+          name: String(data.get("name") ?? ""),
           email: String(data.get("email") ?? ""),
           message: String(data.get("message") ?? ""),
+          path: window.location.pathname,
         }),
       });
       const out = (await res.json().catch(() => ({}))) as { ok?: boolean };
@@ -40,6 +42,10 @@ export default function ContactForm({ language }: { language: string }) {
 
   return (
     <form data-shipsite-contact className="zdc-contact-form" onSubmit={send}>
+      <div className="zdc-form-row">
+        <label htmlFor="contact-name">{t.contactNameLabel}</label>
+        <input id="contact-name" name="name" type="text" autoComplete="name" />
+      </div>
       <div className="zdc-form-row">
         <label htmlFor="contact-email">{t.contactEmailLabel}</label>
         <input id="contact-email" name="email" type="email" required autoComplete="email" />

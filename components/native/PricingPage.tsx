@@ -95,9 +95,8 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
           </Section>
         ) : null}
         {rest.map((section) => (
-          <Section key={section.id} id={section.id} title={section.title} lead={section.body || undefined}>
+          <Section key={section.id} id={section.id} title={section.title} lead={section.table ? undefined : section.body || undefined}>
             {section.table ? <ComparisonTable table={section.table} /> : null}
-            {section.body && section.table ? <p>{renderCopy(section.body)}</p> : null}
           </Section>
         ))}
         {content.faq?.length ? (
