@@ -1,0 +1,153 @@
+:root {
+  --background: #0C1626;       
+  --surface: #14213A;          
+  --surface-alt: #1B2A45;      
+  --text: #F2F5F9;             
+  --text-on-surface: #F2F5F9;  
+  --muted: #A7B4C4;            
+  --muted-on-surface: #A7B4C4; 
+  --accent: #D9A43F;           
+  --accent-strong: #C89434;    
+  --accent-hover: #E3B154;
+  --on-accent: #1A1206;        
+  --line: #2E3E5C;             
+  --error: #E08A7E;
+  --radius: 9px;
+  --radius-lg: 14px;
+}
+
+html { background: var(--background); }
+body {
+  font-family: 'Hanken Grotesk', 'Segoe UI', sans-serif;
+  color: var(--text);
+  line-height: 1.6;
+}
+h1, h2, h3 {
+  font-family: 'Gloock', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+:where(h1,h2,h3,a,p,button,input,select,textarea):focus-visible {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 2px;
+}
+
+ 
+button.ss-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+  border: none;
+  border-radius: var(--radius);
+  min-height: 48px;
+  padding: 12px 24px;
+  font-weight: 600;
+  cursor: pointer;
+}
+button.ss-primary:hover { background: var(--accent-hover); }
+button.ss-primary:active { background: var(--accent-strong); }
+button.ss-primary[aria-disabled="true"],
+button.ss-primary:disabled,
+button:disabled.ss-primary {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+ 
+button.ss-secondary {
+  background: var(--surface);
+  color: var(--text-on-surface);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  min-height: 44px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+button.ss-secondary:hover { border-color: #8FA0B4; }
+button.ss-secondary:active { border-color: var(--accent); background: var(--surface-alt); }
+button.ss-secondary:disabled { opacity: 0.45; cursor: not-allowed; }
+ 
+.ss-quiet-link { color: var(--text-on-surface); text-decoration: underline; text-underline-offset: 3px; }
+
+ 
+.ss-field input[type="text"],
+.ss-field input[type="date"],
+.ss-field input[type="email"],
+.ss-field textarea,
+.ss-field select {
+  appearance: none;
+  background: var(--surface);
+  color: var(--text-on-surface);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  min-height: 48px;
+  font-size: 17px;
+  padding: 10px 14px;
+}
+.ss-field select { min-height: 56px; }
+.ss-select-wrap { position: relative; display: block; }
+.ss-select-wrap::after {
+  content: "";
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid var(--text-on-surface);
+  border-bottom: 2px solid var(--text-on-surface);
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+}
+.ss-select-wrap.is-open::after { transform: translateY(-30%) rotate(225deg); }
+.ss-field select:hover, .ss-field input:hover { border-color: #8FA0B4; }
+.ss-field select option { background: var(--surface-alt); color: var(--text); }
+.ss-field select:focus-visible, .ss-field input:focus-visible, .ss-field textarea:focus-visible {
+  outline: 2.5px solid var(--accent);
+}
+.ss-field [aria-invalid="true"], .ss-field .is-error { border-color: var(--error); }
+
+ 
+input[type="range"] {
+  accent-color: var(--accent);
+  appearance: none;
+  height: 6px;
+  background: var(--line);
+  border-radius: 3px;
+}
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--surface);
+}
+input[type="range"]:disabled { opacity: 0.45; }
+
+ 
+.ss-drop {
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.ss-drop:hover { border-color: #8FA0B4; }
+.ss-drop.is-over { border-style: dashed; border-color: var(--accent); }
+.ss-drop:focus-visible { outline: 2.5px solid var(--accent); outline-offset: 2px; }
+
+ 
+.ss-tool {
+  background: var(--surface);
+  color: var(--text-on-surface);
+  border-radius: var(--radius-lg);
+}
+.ss-aspect-arc {
+  stroke: var(--accent);
+  stroke-width: 2;
+  fill: none;
+}
+.ss-score-well {
+  font-family: 'Gloock', Georgia, serif;
+  color: var(--text-on-surface);
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

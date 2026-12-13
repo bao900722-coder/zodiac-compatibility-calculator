@@ -89,6 +89,7 @@ const primary = {
   contactSent: "Message stored — we reply within a few days.",
   contactFailed: "The message could not be stored — please try again.",
   calculateNeed: "Pick both signs",
+  calculateNeedBirthday: "Enter both birthdays",
   working: "Reading the wheel…",
   startOver: "Start over",
   downloadCard: "Download card",

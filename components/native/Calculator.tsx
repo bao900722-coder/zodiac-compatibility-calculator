@@ -428,11 +428,11 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
             aria-disabled={notReady || undefined}
             aria-busy={busy || undefined}
           >
-            {busy ? strings.working : notReady ? strings.calculateNeed : strings.calculate}
+            {busy ? strings.working : notReady ? (entryMode === "birthday" ? strings.calculateNeedBirthday : strings.calculateNeed) : strings.calculate}
           </PrimaryAction>
         </div>
       ) : undefined}
-      result={
+      result={result || (resultOnly && resultLoaded) ? (
         <div className="zdc-result" aria-live="polite">
           {result ? (
             <div className="zdc-well" data-tool-output>
@@ -528,7 +528,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
             </div>
           ) : null}
         </div>
-      }
+      ) : undefined}
     />
     </div>
   );

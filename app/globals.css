@@ -5,9 +5,9 @@
    does not define resolves to the literal here, so no rule paints nothing. */
 :root {
   --text-muted: var(--muted, #A7B4C4);
-  --muted-on-surface: #5B6B7E;
+  --muted-on-surface: #A7B4C4;
   --line: #22304A;
-  --line-on-surface: #D9DFE7;
+  --line-on-surface: #2A3854;
   --accent-soft: rgba(217, 164, 63, 0.14);
   --accent-line: rgba(217, 164, 63, 0.45);
   --accent-ink: var(--on-accent, #1A1206);
@@ -42,11 +42,35 @@
   --radius-control: var(--radius);
 }
 
+/* Ink follows the ground: the recipe paints every heading with the night
+   field's ink, so headings inside the white working surfaces read 1.09:1.
+   Headings inherit their container's ink instead; the body keeps the night
+   field's own, and every container painted with a light surface names the
+   surface ink it wants. */
+:root :is(h1, h2, h3, h4, h5, h6) {
+  color: inherit;
+}
+.ss-plan,
+.ss-header-drop,
+.ss-header-drawer,
+.ss-tool {
+  color: var(--text-on-surface);
+  --text-muted: var(--muted-on-surface);
+}
+/* Headings carry the recipe's dark-ground ink everywhere; on the light
+   working surfaces they must follow the surface ink instead. */
+.ss-plan :where(h1, h2, h3, h4),
+.ss-header-drop :where(h1, h2, h3, h4),
+.ss-header-drawer :where(h1, h2, h3, h4),
+.ss-tool :where(h1, h2, h3, h4) {
+  color: var(--text-on-surface);
+}
+
 :root {
   /* aliases the theme block and pages refer to */
   --muted: #A7B4C4;
-  --muted-on-surface: #5B6B7E;
-  --line-soft: #E4E9EF;
+  --muted-on-surface: #A7B4C4;
+  --line-soft: #2A3854;
   --ground-deep: #0A111E;
   --error: #B3473D;
 }
@@ -163,7 +187,7 @@
 }
 .zdc-table thead th,
 .zdc-editorial-table thead th {
-  background: #1B2A45;
+  background: #24355A;
   font-weight: 600;
   color: var(--text);
 }
@@ -269,8 +293,46 @@
   border: 1.5px solid var(--line);
   border-radius: var(--radius);
 }
-.zdc-person > input:hover {
+.zdc-person > input:hover,
+.zdc-form select:hover {
   border-color: #8FA0B4;
+}
+/* Styled select: no browser chrome, one self-drawn arrow */
+.zdc-form select {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  min-height: 48px;
+  font: inherit;
+  font-size: 17px;
+  padding: 10px 44px 10px 14px;
+  background-color: var(--surface);
+  color: var(--text-on-surface);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.zdc-form select:invalid,
+.zdc-form select[data-empty] {
+  color: var(--muted-on-surface);
+}
+.zdc-form select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.zdc-form select:hover {
+  cursor: pointer;
+}
+.zdc-form .zdc-person,
+.zdc-form .zdc-person select,
+.zdc-form .zdc-person input {
+  min-width: 0;
+}
+.zdc-form .ss-field-select,
+.zdc-form select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23A7B4C4' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
 }
 .zdc-element {
   display: inline-flex;
@@ -347,7 +409,7 @@
   max-width: 380px;
 }
 .zdc-score-breakdown > div {
-  background: #F4F6F8;
+  background: #24355A;
   border-radius: var(--radius);
   padding: 12px 16px;
 }
@@ -476,7 +538,7 @@
   gap: 18px;
 }
 .zdc-dimension-reading {
-  background: #F4F6F8;
+  background: #24355A;
   border-radius: var(--radius-lg);
   padding: 18px 22px;
   max-width: 68ch;
@@ -511,13 +573,13 @@
 .zdc-takeaway {
   border-radius: var(--radius-lg);
   padding: 16px 20px;
-  background: #F4F6F8;
+  background: #24355A;
 }
 .zdc-takeaway.is-challenge {
-  background: #FBF1EA;
+  background: #2E2438;
 }
 .zdc-takeaway.is-tip {
-  background: #F6F1E3;
+  background: #2E2A1C;
 }
 .zdc-takeaway h3 {
   margin: 0 0 8px;
@@ -614,17 +676,52 @@
 
 .zdc-form-row {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  gap: 6px;
+}
+.zdc-form-row label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
 }
 .zdc-contact-form {
   display: grid;
-  gap: 16px;
+  gap: 18px;
   max-width: 620px;
+}
+.zdc-contact-form input,
+.zdc-contact-form textarea {
+  appearance: none;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  background: color-mix(in srgb, var(--text) 6%, transparent);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--text);
+  font: inherit;
+}
+.zdc-contact-form textarea {
+  resize: vertical;
+}
+.zdc-contact-form input:hover,
+.zdc-contact-form textarea:hover {
+  border-color: var(--muted);
+}
+.zdc-contact-form input:focus-visible,
+.zdc-contact-form textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-color: var(--accent);
 }
 .zdc-contact-status {
   min-height: 1.4em;
   font-weight: 600;
+}
+.zdc-pricing-cta {
+  display: inline-flex;
+  max-width: 360px;
+  min-width: 260px;
+  justify-content: center;
 }
 .zdc-note {
   background: var(--surface-alt);
@@ -684,6 +781,43 @@
 .price-cta-quiet {
   border: 1.5px solid var(--line);
   color: var(--text-on-surface);
+}
+.price-card-single {
+  max-width: 560px;
+}
+.price-amount {
+  font-family: "Gloock", Georgia, serif;
+  font-size: 2.6rem;
+  line-height: 1.1;
+  margin: 0;
+  color: var(--text-on-surface);
+  font-variant-numeric: tabular-nums;
+}
+.price-cta {
+  margin-top: 6px;
+  display: inline-block;
+  min-height: 48px;
+  padding: 12px 22px;
+  border-radius: var(--radius);
+  text-align: center;
+}
+.zdc-pricing-cta {
+  display: inline-block;
+  min-height: 48px;
+  padding: 12px 24px;
+  border-radius: var(--radius);
+  text-align: center;
+  margin-top: 14px;
+}
+.zdc-plain-list {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 10px;
+  max-width: 68ch;
+}
+.zdc-plain-list li {
+  margin: 0;
 }
 
 /* Quiet text links on the night field (kit's ss-link is tuned for light) */
