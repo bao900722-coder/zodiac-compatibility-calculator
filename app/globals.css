@@ -144,13 +144,6 @@ main :where(tbody tr:nth-child(even)) { background: rgba(255, 255, 255, .03); }
 @media (max-width: 720px) {
   .ss-fields.zdc-people { grid-template-columns: 1fr; }
 }
-/* Prose sections with nothing beside them read as a centred column, not a left rail. */
-@media (min-width: 76rem) {
-  .ss-section:not([data-reading]):not(:has(.ss-scroll)) > .ss-container {
-    max-inline-size: calc(var(--ss-measure) + 4ch);
-    margin-inline: auto;
-  }
-}
 .zdc-person { background: var(--surface-alt); border-radius: 10px; padding: var(--space-4, 18px); display: grid; gap: 12px; }
 .zdc-person > .ss-field-label { margin-bottom: 0; }
 .zdc-result { margin-top: var(--ss-group, 22px); display: grid; gap: var(--ss-related, 14px); }
