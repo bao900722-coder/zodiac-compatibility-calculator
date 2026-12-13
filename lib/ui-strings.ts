@@ -69,6 +69,9 @@ const primary = {
   derivedSign: "→ {sign}",
   moreOptions: "More options",
   signPlaceholder: "Choose a sign",
+  useBirthdates: "Use birth dates instead",
+  useSigns: "Use zodiac signs instead",
+  modeHint: "Enter birth dates if you don't know the sign",
 
   // Pricing
   billingMonthly: "Monthly",

@@ -149,6 +149,7 @@ select:hover,input[type='text']:hover,input[type='number']:hover,input[type='dat
 .zdc-table thead th{background:var(--surface-alt);color:var(--ink);font-size:13px;font-weight:600}
 .zdc-table tbody th{font-weight:600}
 .zdc-table tbody tr:last-child th,.zdc-table tbody tr:last-child td{border-bottom:0}
+@media (max-width:47.99rem){.zdc-table th,.zdc-table td{padding:10px 8px}.zdc-table table{font-size:14px}}
 .zdc-table td a,.zdc-table figcaption a{color:var(--accent-bright);text-decoration:underline;text-underline-offset:3px}
 .home-ctas{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;margin:20px 0 0;padding:0 24px}
 .home-ctas a{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:8px 2px}
@@ -209,10 +210,9 @@ textarea:focus-visible,input[type='email']:focus-visible{outline:3px solid var(-
 .zdc-result-empty p{margin:0;color:var(--text-muted);line-height:1.6}
 .ss-hero-intro{margin-block-start:var(--space-s)}
 .ss-hero-intro p{color:var(--text-muted)}
-.zdc-mode{display:flex;width:fit-content;gap:4px;margin-inline:auto;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--background)}
-.zdc-mode button{border:0;background:transparent;color:var(--text-muted);border-radius:999px;padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}
-.zdc-mode button.is-active{background:var(--accent);color:var(--on-accent)}
-.zdc-mode button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.zdc-mode-toggle{display:block;width:fit-content;margin-inline:auto;border:1px solid var(--line);border-radius:999px;background:var(--background);color:var(--text-muted);padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}
+.zdc-mode-toggle.is-active{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.zdc-mode-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .zdc-people{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important}
 .zdc-person{grid-column:auto!important;display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
 .zdc-person>label{font-weight:600;color:var(--text);font-size:14px}

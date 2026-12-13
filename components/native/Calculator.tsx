@@ -106,14 +106,14 @@ async function drawCard(pair: PairResult, strings: UiStrings, brand: string | un
     const rad = ((index * 30 - 90) * Math.PI) / 180;
     return { x: cx + radius * Math.cos(rad), y: cy + radius * Math.sin(rad) };
   };
-  ctx.fillStyle = "#F5F0E8";
+  ctx.fillStyle = "#0E262B";
   ctx.fillRect(0, 0, W, H);
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
-  ctx.fillStyle = "#29221E";
+  ctx.fillStyle = "#EFE9DB";
   ctx.font = "64px Gloock, Georgia, serif";
   ctx.fillText(`${nameA || pair.a.name} & ${nameB || pair.b.name}`, cx, 106);
-  ctx.strokeStyle = "#D9C8B8";
+  ctx.strokeStyle = "#3C6A6E";
   ctx.lineWidth = 2;
   ctx.beginPath();
   ctx.arc(cx, cy, r, 0, Math.PI * 2);
@@ -127,7 +127,7 @@ async function drawCard(pair: PairResult, strings: UiStrings, brand: string | un
     ctx.moveTo(inner.x, inner.y);
     ctx.lineTo(outer.x, outer.y);
     ctx.stroke();
-    ctx.fillStyle = "#75675E";
+    ctx.fillStyle = "#9FC9C4";
     ctx.fillText(sign.name.slice(0, 3), label.x, label.y);
   });
   const ia = SIGNS.findIndex((sign) => sign.id === pair.a.id);
@@ -142,7 +142,7 @@ async function drawCard(pair: PairResult, strings: UiStrings, brand: string | un
   } else {
     const pa = at(ia, r);
     const pb = at(ib, r);
-    ctx.strokeStyle = "#B45B5D";
+    ctx.strokeStyle = "#E7B04A";
     ctx.lineWidth = 6;
     ctx.beginPath();
     ctx.moveTo(pa.x, pa.y);
@@ -157,20 +157,20 @@ async function drawCard(pair: PairResult, strings: UiStrings, brand: string | un
     ctx.arc(pb.x, pb.y, 13, 0, Math.PI * 2);
     ctx.fill();
   }
-  ctx.fillStyle = "#B45B5D";
+  ctx.fillStyle = "#E7B04A";
   ctx.font = "150px Gloock, Georgia, serif";
   ctx.fillText(`${pair.score}%`, cx, cy + 8);
-  ctx.fillStyle = "#29221E";
+  ctx.fillStyle = "#EFE9DB";
   ctx.font = "500 34px 'Instrument Sans', Arial, sans-serif";
   ctx.fillText(strings.matchWord, cx, cy + 112);
   const base = cy + r + 92;
-  ctx.fillStyle = "#29221E";
+  ctx.fillStyle = "#EFE9DB";
   ctx.font = "600 44px 'Instrument Sans', Arial, sans-serif";
   ctx.fillText(String(strings[verdictKey(pair.score)]), cx, base);
-  ctx.fillStyle = "#75675E";
+  ctx.fillStyle = "#9FC9C4";
   ctx.font = "30px 'Instrument Sans', Arial, sans-serif";
   ctx.fillText(`${pair.aspect.name} (${pair.aspect.degrees}\u00B0)`, cx, base + 58);
-  ctx.fillStyle = "#75675E";
+  ctx.fillStyle = "#9FC9C4";
   ctx.font = "28px 'Instrument Sans', Arial, sans-serif";
   ctx.fillText(brand || "Zodiac Compatibility Calculator", cx, H - 72);
   return new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png"));
@@ -394,10 +394,8 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
             if (event.key === "Enter") run();
           }}
         >
-          <div className="zdc-mode" role="group" aria-label="Choose how to enter your signs">
-            <button type="button" className={entryMode === "birthday" ? "" : "is-active"} aria-pressed={entryMode === "sign"} onClick={() => setEntryMode("sign")}>By zodiac sign</button>
-            <button type="button" className={entryMode === "birthday" ? "is-active" : ""} aria-pressed={entryMode === "birthday"} onClick={() => setEntryMode("birthday")}>By birth date</button>
-          </div>
+          <button type="button" className={"zdc-mode-toggle" + (entryMode === "birthday" ? " is-active" : "")} aria-pressed={entryMode === "birthday"} onClick={() => setEntryMode((m) => (m === "sign" ? "birthday" : "sign"))}>{entryMode === "sign" ? strings.useBirthdates : strings.useSigns}</button>
+
           <Fields className="zdc-people">
             {entryMode === "sign" ? <>
               <div className="zdc-person">
