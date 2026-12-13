@@ -183,9 +183,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
   const [nameB, setNameB] = useState("");
   const [birthA, setBirthA] = useState("");
   const [birthB, setBirthB] = useState("");
-  const [mode, setMode] = useState<"two-signs" | "two-birthdays" | "own-sign">("two-signs");
-  const [own, setOwn] = useState("");
-  const [single, setSingle] = useState<{ sign: string; best: { id: string; name: string; score: number }[] } | null>(null);
+  const [entryMode, setEntryMode] = useState<"sign" | "birthday">("sign");
   const [badA, setBadA] = useState(false);
   const [badB, setBadB] = useState(false);
   const [result, setResult] = useState<PairResult | null>(null);
@@ -222,36 +220,18 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
     }
   }, [resultOnly]);
 
-  const topFor = (id: string) =>
-    SIGNS.filter((s) => s.id !== id)
-      .map((s) => ({ id: s.id, name: s.name, score: computePair(id, s.id)?.score ?? 0 }))
-      .sort((x, y) => y.score - x.score)
-      .slice(0, 3);
-
   const run = () => {
-    if (mode === "own-sign") {
-      if (!own) return;
-      setSingle({ sign: own, best: topFor(own) });
-      setResult(null);
-      setNotice(null);
-      return;
-    }
-    if (!latest.current.a || !latest.current.b) {
-      const only =
-        mode === "two-birthdays" && derivedA && !derivedB ? derivedA
-        : mode === "two-birthdays" && derivedB && !derivedA ? derivedB
-        : null;
-      if (!only) return;
-      setSingle({ sign: only.id, best: topFor(only.id) });
-      setResult(null);
-      setNotice(null);
-      return;
-    }
-    const pair = computePair(latest.current.a, latest.current.b);
+    if (latest.current.busy) return;
+    if (!latest.current.a || !latest.current.b) return;
+    if (entryMode === "birthday" && (!derivedA || !derivedB)) return;
+    setBusy(true);
     setNotice(null);
-    if (!pair) { setResult(null); return; }
-    setSingle(null);
-    setResult(pair);
+    timer.current = window.setTimeout(() => {
+      const pair = computePair(latest.current.a, latest.current.b);
+      if (!pair) { setResult(null); setBusy(false); return; }
+      setBusy(false);
+      setResult(pair);
+    }, 420);
   };
 
   // After the first result the tool re-scores in place as either input changes.
@@ -326,8 +306,6 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
     if (timer.current) window.clearTimeout(timer.current);
     setBusy(false);
     setResult(null);
-    setSingle(null);
-    setOwn("");
     setA("");
     setB("");
     setBirthA("");
@@ -338,14 +316,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
     setNotice(null);
   };
 
-  const notReady =
-    mode === "own-sign" ? !own
-    : mode === "two-birthdays" ? !derivedA && !derivedB
-    : !a || !b;
-  const needLabel =
-    mode === "own-sign" ? strings.calculateNeedOwn
-    : mode === "two-birthdays" ? strings.calculateNeedBirthday
-    : strings.calculateNeed;
+  const notReady = entryMode === "birthday" ? !derivedA || !derivedB : !a || !b;
 
   const signField = (
     side: "a" | "b",
@@ -413,10 +384,10 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
   );
 
   return (
-    <div data-capability="pair-score" data-operation="score">
+    <div data-capability="zodiac-compat-score" data-operation="score">
       <ToolFrame
       label={strings.toolLabel}
-            state={busy ? "working" : (result || single) ? "success" : "idle"}
+      state={busy ? "working" : result ? "success" : "idle"}
       input={!resultOnly ? (
         <div
           className="zdc-form"
@@ -424,49 +395,32 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
             if (event.key === "Enter") run();
           }}
         >
-          <Field label={strings.modeLabel} htmlFor="zdc-mode">
-            <select
-              id="zdc-mode"
-              data-tool-input="mode"
-              value={mode}
-              onChange={(event) => setMode(event.target.value as "two-signs" | "two-birthdays" | "own-sign")}
-            >
-              <option value="two-signs">{strings.modeTwoSigns}</option>
-              <option value="two-birthdays">{strings.modeTwoBirthdays}</option>
-              <option value="own-sign">{strings.modeOwnSign}</option>
-            </select>
-          </Field>
+          <button type="button" className={"zdc-mode-toggle" + (entryMode === "birthday" ? " is-active" : "")} aria-pressed={entryMode === "birthday"} onClick={() => setEntryMode((m) => (m === "sign" ? "birthday" : "sign"))}>{entryMode === "sign" ? strings.useBirthdates : strings.useSigns}</button>
 
           <Fields className="zdc-people">
-            <div className={"zdc-group zdc-group-signs" + (mode === "two-signs" ? "" : " zdc-off")} hidden={mode !== "two-signs"}>
+            {entryMode === "sign" ? <>
               <div className="zdc-person">
                 <label htmlFor="zdc-name-a">{strings.yourName}</label>
                 <input id="zdc-name-a" className="ss-field" type="text" autoComplete="given-name" value={nameA} onChange={(event) => setNameA(event.target.value)} />
-                {signField("a", "zdc-sign-a", "sign1", strings.yourSign, a, (event) => setA(event.target.value))}
+                {signField("a", "zdc-sign-a", "person-a", strings.yourSign, a, (event) => setA(event.target.value))}
               </div>
               <div className="zdc-person">
                 <label htmlFor="zdc-name-b">{strings.theirName}</label>
                 <input id="zdc-name-b" className="ss-field" type="text" autoComplete="off" value={nameB} onChange={(event) => setNameB(event.target.value)} />
-                {signField("b", "zdc-sign-b", "sign2", strings.theirSign, b, (event) => setB(event.target.value))}
+                {signField("b", "zdc-sign-b", "person-b", strings.theirSign, b, (event) => setB(event.target.value))}
               </div>
-            </div>
-            <div className={"zdc-group zdc-group-births" + (mode === "two-birthdays" ? "" : " zdc-off")} hidden={mode !== "two-birthdays"}>
+            </> : <>
               <div className="zdc-person">
                 <label htmlFor="zdc-name-a">{strings.yourName}</label>
                 <input id="zdc-name-a" className="ss-field" type="text" autoComplete="given-name" value={nameA} onChange={(event) => setNameA(event.target.value)} />
-                {birthField("a", "zdc-birth-a", "birth1", strings.orYourBirthday, birthA, badA, derivedA, (raw) => setBirth("a", raw))}
+                {birthField("a", "zdc-birth-a", "birthday-a", strings.orYourBirthday, birthA, badA, derivedA, (raw) => setBirth("a", raw))}
               </div>
               <div className="zdc-person">
                 <label htmlFor="zdc-name-b">{strings.theirName}</label>
                 <input id="zdc-name-b" className="ss-field" type="text" autoComplete="off" value={nameB} onChange={(event) => setNameB(event.target.value)} />
-                {birthField("b", "zdc-birth-b", "birth2", strings.orTheirBirthday, birthB, badB, derivedB, (raw) => setBirth("b", raw))}
+                {birthField("b", "zdc-birth-b", "birthday-b", strings.orTheirBirthday, birthB, badB, derivedB, (raw) => setBirth("b", raw))}
               </div>
-            </div>
-            <div className={"zdc-group zdc-group-own" + (mode === "own-sign" ? "" : " zdc-off")} hidden={mode !== "own-sign"}>
-              <div className="zdc-person">
-                {signField("a", "zdc-own-sign", "ownsign", strings.ownSignLabel, own, (event) => setOwn(event.target.value))}
-              </div>
-            </div>
+            </>}
           </Fields>
           <PrimaryAction
             type="button"
@@ -475,18 +429,15 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
             aria-disabled={notReady || undefined}
             aria-busy={busy || undefined}
           >
-            {busy ? strings.working : notReady ? needLabel : strings.calculate}
+            {busy ? strings.working : notReady ? strings.calculateNeed : strings.calculate}
           </PrimaryAction>
         </div>
       ) : undefined}
       result={
-        (result || single || (resultOnly && resultLoaded)) ? (
+        (result || (resultOnly && resultLoaded)) ? (
         <div className="zdc-result" aria-live="polite">
           {result ? (
-            <div className="zdc-well" data-tool-output
-              data-score={result.score}
-              data-verdict={String(strings[verdictKey(result.score)])}
-              data-aspect={result.aspect.name.toLowerCase()}>
+            <div className="zdc-well" data-tool-output>
               <div className="zdc-ring-wrap" key={`${result.a.id}-${result.b.id}`}>
                 <Ring result={result} strings={strings} />
               </div>
