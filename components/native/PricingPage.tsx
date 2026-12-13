@@ -5,22 +5,14 @@ import { renderCopy } from "@/lib/render-copy";
 import type { PageContent, PageSection } from "@/lib/content";
 import type { NativeRouteProps } from "./registry";
 
-type Cta = { label: string; href: string; primary?: boolean; product?: string };
-
-function checkoutHref(cta: Cta) {
-  return cta.href;
-}
+type Cta = { label: string; href?: string; primary?: boolean; product?: string; comingSoon?: boolean };
 
 function CheckoutButton({ cta }: { cta: Cta }) {
+  if (cta.comingSoon || !cta.href) {
+    return <p className="price-cta price-cta-soon">{cta.label}</p>;
+  }
   return (
-    <a
-      className="ss-primary price-cta"
-      href={checkoutHref(cta)}
-      data-shipsite-checkout
-      data-product={cta.product}
-      data-shipsite-cta
-      data-shipsite-moment="page"
-    >
+    <a className="ss-primary price-cta" href={cta.href}>
       {cta.label}
     </a>
   );

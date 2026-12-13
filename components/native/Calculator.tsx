@@ -478,13 +478,8 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
                   <p>{strings.nextStepCopy}</p>
                   <div className="zdc-next-offer">
                     <a
-                      className="ss-primary"
-                      href="/api/pay/checkout?plan=full-report&period=once"
-                      data-shipsite-checkout
-                      data-product="full-report"
-                      data-shipsite-cta
-                      data-shipsite-moment="result"
-                      data-shipsite-offer="full-report"
+                      className="ss-link"
+                      href="/pricing/"
                     >{strings.deepDiveCta}</a>
                     <p>{strings.deepDiveHint}</p>
                   </div>
