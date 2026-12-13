@@ -96,7 +96,7 @@ export default function SignLookup({ strings }: { strings: UiStrings }) {
             {strings.tryExample}
           </button>
           <span className="zdc-example-credit" data-shipsite-example-credit>
-            {strings.exampleCredit}
+            {strings.lookupExampleCredit}
           </span>
         </div>
       </form>

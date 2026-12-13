@@ -199,6 +199,15 @@
 .zdc-editorial-table a {
   color: var(--accent);
 }
+@media (max-width: 480px) {
+  .zdc-table th,
+  .zdc-editorial-table th,
+  .zdc-table td,
+  .zdc-editorial-table td {
+    padding: 10px 8px;
+    white-space: normal;
+  }
+}
 
 /* Numbered step lists (how-it-works, guides). */
 .zdc-steps {
