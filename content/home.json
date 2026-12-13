@@ -42,15 +42,23 @@
       "steps": [
         {
           "title": "Score the element pairing",
-          "body": "Same elements receive 90 points; supporting pairs (fire with air, earth with water) receive 80; other element pairs receive 55."
+          "body": "Same elements receive 90 points; supporting pairs (fire with air, earth with water) receive 80; other element pairs receive 55. The [zodiac sign guides](/zodiac/) explain what fire, earth, air, and water stand for in this model, sign by sign."
         },
         {
           "title": "Score the everyday pace",
           "body": "The source table assigns 60, 70, 80, or 85 points to each cardinal, fixed, and mutable pairing."
         },
         {
+          "title": "Check opposites and complementary signs",
+          "body": "Six steps apart on the zodiac wheel sit the opposite signs, such as [Aries and Libra](/zodiac/aries-and-libra/), and adjacent complementary elements often pair well. The wheel angle is shown as context only: Aries and Libra score 70 from their supporting air element and cardinal pace, not from their 180° opposition."
+        },
+        {
+          "title": "Read the modality rhythm",
+          "body": "Each sign is cardinal (initiates), fixed (sustains), or mutable (adapts), so every pairing mixes two rhythms. The pace score rewards rhythms that work together, as in the earth pairing of [Taurus and Virgo](/zodiac/taurus-and-virgo/), which scores 85."
+        },
+        {
           "title": "Average the two values",
-          "body": "The element and pace scores are averaged and rounded, with halves rounded up. The wheel angle is not part of the score. These hand-set rules have not been validated against relationship outcomes."
+          "body": "The element and pace scores are averaged and rounded, with halves rounded up. The wheel angle is not part of the score. These hand-set rules have not been validated against relationship outcomes. See the [full scoring method](/methodology/) for the complete rule table."
         }
       ],
       "table": {

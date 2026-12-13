@@ -199,6 +199,84 @@
       "copyContractRef": "copy:d16c1411ae029a74dacf1ad894e3d423c46f1ae2d8892b228593eec7258fe8fd",
       "verdict": "not_applicable",
       "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "title": "How the Compatibility Score Is Calculated",
+      "description": "The full scoring method behind the free zodiac compatibility calculator: element pairing, opposites and complementary signs, modality rhythm and the averaging step.",
+      "index": true,
+      "canonical": "/methodology/",
+      "navLabel": "Methodology",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/zodiac/",
+      "contentKey": "zodiac",
+      "title": "Western Zodiac Signs and Compatibility",
+      "description": "Browse the twelve tropical Sun signs and a small set of original compatibility guides based on an attributed rule table.",
+      "index": true,
+      "canonical": "/zodiac/",
+      "navLabel": "Zodiac signs",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/zodiac/aries-and-leo/",
+      "contentKey": "pair-aries-and-leo",
+      "title": "Aries and Leo Compatibility",
+      "description": "Aries and Leo: two fire signs on the same element pairing, scored 90 by the published rule table.",
+      "index": true,
+      "canonical": "/zodiac/aries-and-leo/",
+      "navLabel": "Aries & Leo",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/zodiac/taurus-and-virgo/",
+      "contentKey": "pair-taurus-and-virgo",
+      "title": "Taurus and Virgo Compatibility",
+      "description": "Taurus and Virgo: two earth signs on the same element pairing, scored 90 by the published rule table.",
+      "index": true,
+      "canonical": "/zodiac/taurus-and-virgo/",
+      "navLabel": "Taurus & Virgo",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/zodiac/aries-and-libra/",
+      "contentKey": "pair-aries-and-libra",
+      "title": "Aries and Libra Compatibility",
+      "description": "Aries and Libra: opposite signs six steps apart on the zodiac wheel, fire meeting air.",
+      "index": true,
+      "canonical": "/zodiac/aries-and-libra/",
+      "navLabel": "Aries & Libra",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/zodiac/gemini-and-scorpio/",
+      "contentKey": "pair-gemini-and-scorpio",
+      "title": "Gemini and Scorpio Compatibility",
+      "description": "Gemini and Scorpio: mutable air against fixed water, a mixed-element pairing scored 55 by the published rule table.",
+      "index": true,
+      "canonical": "/zodiac/gemini-and-scorpio/",
+      "navLabel": "Gemini & Scorpio",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "lastModified": "2026-12-13"
     }
   ],
   "nav": [
@@ -970,6 +1048,19 @@
         {
           "label": "Contact",
           "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Guides",
+      "links": [
+        {
+          "label": "How the score is built",
+          "href": "/methodology/"
+        },
+        {
+          "label": "Zodiac signs",
+          "href": "/zodiac/"
         }
       ]
     },

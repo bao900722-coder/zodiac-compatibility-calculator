@@ -11,6 +11,9 @@ import PricingPage from "./PricingPage";
 import PrivacyPage from "./PrivacyPage";
 import RefundPage from "./RefundPage";
 import TermsPage from "./TermsPage";
+import EditorialPage from "./EditorialPage";
+import ZodiacDirectoryPage from "./ZodiacDirectoryPage";
+import PairGuidePage from "./PairGuidePage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -30,5 +33,11 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/privacy/": PrivacyPage,
   "/refund/": RefundPage,
   "/terms/": TermsPage,
+  "/methodology/": EditorialPage,
+  "/zodiac/": ZodiacDirectoryPage,
+  "/zodiac/aries-and-leo/": PairGuidePage,
+  "/zodiac/taurus-and-virgo/": PairGuidePage,
+  "/zodiac/aries-and-libra/": PairGuidePage,
+  "/zodiac/gemini-and-scorpio/": PairGuidePage,
 };
 
