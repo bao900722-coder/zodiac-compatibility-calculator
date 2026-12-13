@@ -471,18 +471,22 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
                 <p className="zdc-credit">
                   <a href="https://huggingface.co/datasets/fatesight/sun-sign-compatibility">{strings.scoreSource}</a>
                   {" · "}<a href={result.sourceUrl}>{strings.sourcePair}</a>
-                  {" · "}<a href="/methodology/">{strings.methodology}</a>
+                  {" · "}<a href="https://huggingface.co/datasets/fatesight/sun-sign-compatibility">CC BY 4.0</a>
                 </p>
                 <aside className="zdc-next-step">
                   <p className="zdc-next-step-kicker">{strings.nextStepTitle}</p>
                   <p>{strings.nextStepCopy}</p>
                   <div className="zdc-next-offer">
-                    <button className="ss-primary" type="button" disabled>{strings.deepDiveCta}</button>
+                    <a
+                      className="ss-primary"
+                      href="/api/pay/checkout?plan=full-report&period=once"
+                      data-shipsite-checkout
+                      data-product="full-report"
+                      data-shipsite-cta
+                      data-shipsite-moment="result"
+                      data-shipsite-offer="full-report"
+                    >{strings.deepDiveCta}</a>
                     <p>{strings.deepDiveHint}</p>
-                  </div>
-                  <div>
-                    <a className="zdc-next-primary" href="/zodiac/">{strings.freeGuides}</a>
-                    <a className="zdc-next-secondary" href="/report/">{strings.reportStatus}</a>
                   </div>
                 </aside>
                 <section className="zdc-dimension-readings" aria-label={strings.dimensionTitle}>

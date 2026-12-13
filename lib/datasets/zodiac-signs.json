@@ -1,663 +1,286 @@
 {
- "collection": "zodiac-signs",
- "observedAt": "2026-12-13T01:20:44.885Z",
- "recordCount": 50,
- "records": [
-  {
-   "name": "Aries",
-   "fields": {
-    "gloss": "The Ram",
-    "unicode-character": "♈︎",
-    "approximate-sun-sign-start-dates-11": "21 March",
-    "approximate-sun-sign-end-dates-11": "20 April",
-    "ecliptic-longitude-a-b": "0° to 30°",
-    "house": "1",
-    "polarity": "Positive",
-    "triplicity": "Fire",
-    "modality": "Cardinal",
-    "northern-hemisphere-season": "Spring",
-    "southern-hemisphere-season": "Autumn",
-    "modern-ruler": "Mars",
-    "dates": "(March 21-April 20)",
-    "symbol": "♈",
-    "dates-approx": "Mar 21 to Apr 19",
-    "element": "Fire",
-    "ruling-planet": "Mars"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Taurus",
-   "fields": {
-    "gloss": "The Bull",
-    "unicode-character": "♉︎",
-    "approximate-sun-sign-start-dates-11": "21 April",
-    "approximate-sun-sign-end-dates-11": "21 May",
-    "ecliptic-longitude-a-b": "30° to 60°",
-    "house": "2",
-    "polarity": "Negative",
-    "triplicity": "Earth",
-    "modality": "Fixed",
-    "northern-hemisphere-season": "Spring",
-    "southern-hemisphere-season": "Autumn",
-    "modern-ruler": "Venus",
-    "dates": "(April 21-May 20)",
-    "symbol": "♉",
-    "dates-approx": "Apr 20 to May 20",
-    "element": "Earth",
-    "ruling-planet": "Venus"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Gemini",
-   "fields": {
-    "gloss": "The Twins",
-    "unicode-character": "♊︎",
-    "approximate-sun-sign-start-dates-11": "22 May",
-    "approximate-sun-sign-end-dates-11": "21 June",
-    "ecliptic-longitude-a-b": "60° to 90°",
-    "house": "3",
-    "polarity": "Positive",
-    "triplicity": "Air",
-    "modality": "Mutable",
-    "northern-hemisphere-season": "Spring",
-    "southern-hemisphere-season": "Autumn",
-    "modern-ruler": "Mercury",
-    "dates": "(May 21-June 20)",
-    "symbol": "♊",
-    "dates-approx": "May 21 to Jun 20",
-    "element": "Air",
-    "ruling-planet": "Mercury"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Cancer",
-   "fields": {
-    "gloss": "The Crab",
-    "unicode-character": "♋︎",
-    "approximate-sun-sign-start-dates-11": "22 June",
-    "approximate-sun-sign-end-dates-11": "23 July",
-    "ecliptic-longitude-a-b": "90° to 120°",
-    "house": "4",
-    "polarity": "Negative",
-    "triplicity": "Water",
-    "modality": "Cardinal",
-    "northern-hemisphere-season": "Summer",
-    "southern-hemisphere-season": "Winter",
-    "modern-ruler": "Moon",
-    "dates": "(June 21-July 22)",
-    "symbol": "♋",
-    "dates-approx": "Jun 21 to Jul 22",
-    "element": "Water",
-    "ruling-planet": "Moon"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Leo",
-   "fields": {
-    "gloss": "The Lion",
-    "unicode-character": "♌︎",
-    "approximate-sun-sign-start-dates-11": "24 July",
-    "approximate-sun-sign-end-dates-11": "23 August",
-    "ecliptic-longitude-a-b": "120° to 150°",
-    "house": "5",
-    "polarity": "Positive",
-    "triplicity": "Fire",
-    "modality": "Fixed",
-    "northern-hemisphere-season": "Summer",
-    "southern-hemisphere-season": "Winter",
-    "modern-ruler": "Sun",
-    "dates": "(July 23-August 22)",
-    "symbol": "♌",
-    "dates-approx": "Jul 23 to Aug 22",
-    "element": "Fire",
-    "ruling-planet": "Sun"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Virgo",
-   "fields": {
-    "gloss": "The Maiden , Virgin",
-    "unicode-character": "♍︎",
-    "approximate-sun-sign-start-dates-11": "24 August",
-    "approximate-sun-sign-end-dates-11": "23 September",
-    "ecliptic-longitude-a-b": "150° to 180°",
-    "house": "6",
-    "polarity": "Negative",
-    "triplicity": "Earth",
-    "modality": "Mutable",
-    "northern-hemisphere-season": "Summer",
-    "southern-hemisphere-season": "Winter",
-    "modern-ruler": "Mercury",
-    "dates": "(August 23-September 22)",
-    "symbol": "♍",
-    "dates-approx": "Aug 23 to Sep 22",
-    "element": "Earth",
-    "ruling-planet": "Mercury"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Libra",
-   "fields": {
-    "gloss": "The Scales",
-    "unicode-character": "♎︎",
-    "approximate-sun-sign-start-dates-11": "24 September",
-    "approximate-sun-sign-end-dates-11": "23 October",
-    "ecliptic-longitude-a-b": "180° to 210°",
-    "house": "7",
-    "polarity": "Positive",
-    "triplicity": "Air",
-    "modality": "Cardinal",
-    "northern-hemisphere-season": "Autumn",
-    "southern-hemisphere-season": "Spring",
-    "modern-ruler": "Venus",
-    "dates": "(September 23-October 22)",
-    "symbol": "♎",
-    "dates-approx": "Sep 23 to Oct 22",
-    "element": "Air",
-    "ruling-planet": "Venus"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Scorpio",
-   "fields": {
-    "gloss": "The Scorpion",
-    "unicode-character": "♏︎",
-    "approximate-sun-sign-start-dates-11": "24 October",
-    "approximate-sun-sign-end-dates-11": "22 November",
-    "ecliptic-longitude-a-b": "210° to 240°",
-    "house": "8",
-    "polarity": "Negative",
-    "triplicity": "Water",
-    "modality": "Fixed",
-    "northern-hemisphere-season": "Autumn",
-    "southern-hemisphere-season": "Spring",
-    "modern-ruler": "Pluto (or)",
-    "classic-ruler": "Mars",
-    "dates": "(October 23-November 22)",
-    "symbol": "♏",
-    "dates-approx": "Oct 23 to Nov 21",
-    "element": "Water",
-    "ruling-planet": "Pluto / Mars"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Sagittarius",
-   "fields": {
-    "gloss": "The Archer ( Centaur )",
-    "unicode-character": "♐︎",
-    "approximate-sun-sign-start-dates-11": "23 November",
-    "approximate-sun-sign-end-dates-11": "21 December",
-    "ecliptic-longitude-a-b": "240° to 270°",
-    "house": "9",
-    "polarity": "Positive",
-    "triplicity": "Fire",
-    "modality": "Mutable",
-    "northern-hemisphere-season": "Autumn",
-    "southern-hemisphere-season": "Spring",
-    "modern-ruler": "Jupiter",
-    "dates": "(November 23-December 21)",
-    "symbol": "♐",
-    "dates-approx": "Nov 22 to Dec 21",
-    "element": "Fire",
-    "ruling-planet": "Jupiter"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Capricorn",
-   "fields": {
-    "gloss": "The Goat",
-    "unicode-character": "♑︎",
-    "approximate-sun-sign-start-dates-11": "22 December",
-    "approximate-sun-sign-end-dates-11": "20 January",
-    "ecliptic-longitude-a-b": "270° to 300°",
-    "house": "10",
-    "polarity": "Negative",
-    "triplicity": "Earth",
-    "modality": "Cardinal",
-    "northern-hemisphere-season": "Winter",
-    "southern-hemisphere-season": "Summer",
-    "modern-ruler": "Saturn",
-    "dates": "(December 22-January 19)",
-    "symbol": "♑",
-    "dates-approx": "Dec 22 to Jan 19",
-    "element": "Earth",
-    "ruling-planet": "Saturn"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Aquarius",
-   "fields": {
-    "gloss": "The Water-bearer",
-    "unicode-character": "♒︎",
-    "approximate-sun-sign-start-dates-11": "21 January",
-    "approximate-sun-sign-end-dates-11": "19 February",
-    "ecliptic-longitude-a-b": "300° to 330°",
-    "house": "11",
-    "polarity": "Positive",
-    "triplicity": "Air",
-    "modality": "Fixed",
-    "northern-hemisphere-season": "Winter",
-    "southern-hemisphere-season": "Summer",
-    "modern-ruler": "Uranus",
-    "classic-ruler": "Saturn",
-    "dates": "(January 20-February 19)",
-    "symbol": "♒",
-    "dates-approx": "Jan 20 to Feb 18",
-    "element": "Air",
-    "ruling-planet": "Uranus / Saturn"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Pisces",
-   "fields": {
-    "gloss": "The Fish",
-    "unicode-character": "♓︎",
-    "approximate-sun-sign-start-dates-11": "20 February",
-    "approximate-sun-sign-end-dates-11": "20 March",
-    "ecliptic-longitude-a-b": "330° to 360°",
-    "house": "12",
-    "polarity": "Negative",
-    "triplicity": "Water",
-    "modality": "Mutable",
-    "northern-hemisphere-season": "Winter",
-    "southern-hemisphere-season": "Summer",
-    "modern-ruler": "Neptune",
-    "classic-ruler": "Jupiter",
-    "dates": "(February 20-March 20)",
-    "symbol": "♓",
-    "dates-approx": "Feb 19 to Mar 20",
-    "element": "Water",
-    "ruling-planet": "Neptune / Jupiter"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Cardinal",
-   "fields": {
-    "keywords-29-30": "Action, dynamic, initiative, great force",
-    "fire-signs": "Aries",
-    "water-signs": "Cancer",
-    "air-signs": "Libra",
-    "earth-signs": "Capricorn"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Fixed",
-   "fields": {
-    "keywords-29-30": "Resistance to change, great willpower, inflexible",
-    "fire-signs": "Leo",
-    "water-signs": "Scorpio",
-    "air-signs": "Aquarius",
-    "earth-signs": "Taurus"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Mutable",
-   "fields": {
-    "keywords-29-30": "Adaptability, flexibility, resourcefulness",
-    "fire-signs": "Sagittarius",
-    "water-signs": "Pisces",
-    "air-signs": "Gemini",
-    "earth-signs": "Virgo"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Positive",
-   "fields": {
-    "element": "Fire",
-    "keywords": "Assertion, drive, willpower",
-    "sign-triplicity": "Aries, Leo, Sagittarius"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Air",
-   "fields": {
-    "symbol-37": "Communication, socialization, conceptualization",
-    "keywords": "Gemini, Libra, Aquarius"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Negative",
-   "fields": {
-    "element": "Earth",
-    "keywords": "Practicality, caution, material world",
-    "sign-triplicity": "Taurus, Virgo, Capricorn"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Water",
-   "fields": {
-    "symbol-37": "Emotion, empathy, sensitivity",
-    "keywords": "Cancer, Scorpio, Pisces"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Sun ( )",
-   "fields": {
-    "in-dignity": "Leo",
-    "in-detriment": "Aquarius",
-    "in-exaltation": "Aries",
-    "at-fall": "Libra"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Moon ( )",
-   "fields": {
-    "in-dignity": "Cancer",
-    "in-detriment": "Capricorn",
-    "in-exaltation": "Taurus",
-    "at-fall": "Scorpio"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Mercury ( )",
-   "fields": {
-    "in-dignity": "Gemini and Virgo",
-    "in-detriment": "Sagittarius and Pisces",
-    "in-exaltation": "Virgo",
-    "at-fall": "Pisces"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Venus ( )",
-   "fields": {
-    "in-dignity": "Libra and Taurus",
-    "in-detriment": "Aries and Scorpio",
-    "in-exaltation": "Pisces",
-    "at-fall": "Virgo"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Mars ( )",
-   "fields": {
-    "in-dignity": "Aries and Scorpio",
-    "in-detriment": "Libra and Taurus",
-    "in-exaltation": "Capricorn",
-    "at-fall": "Cancer"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Jupiter ( )",
-   "fields": {
-    "in-dignity": "Sagittarius and Pisces",
-    "in-detriment": "Gemini and Virgo",
-    "in-exaltation": "Cancer",
-    "at-fall": "Capricorn"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Saturn ( )",
-   "fields": {
-    "in-dignity": "Capricorn and Aquarius",
-    "in-detriment": "Cancer and Leo",
-    "in-exaltation": "Libra",
-    "at-fall": "Aries"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Rat",
-   "fields": {
-    "yin-yang": "Yang",
-    "direction": "North",
-    "season": "Mid-Winter",
-    "fixed-element": "Water",
-    "trine": "1st"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Ox",
-   "fields": {
-    "yin-yang": "Yin",
-    "direction": "North",
-    "season": "Late Winter",
-    "fixed-element": "Earth",
-    "trine": "2nd"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Tiger",
-   "fields": {
-    "yin-yang": "Yang",
-    "direction": "East",
-    "season": "Early Spring",
-    "fixed-element": "Wood",
-    "trine": "3rd"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Rabbit",
-   "fields": {
-    "yin-yang": "Yin",
-    "direction": "East",
-    "season": "Mid-Spring",
-    "fixed-element": "Wood",
-    "trine": "4th"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Dragon",
-   "fields": {
-    "yin-yang": "Yang",
-    "direction": "East",
-    "season": "Late Spring",
-    "fixed-element": "Earth",
-    "trine": "1st"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Snake",
-   "fields": {
-    "yin-yang": "Yin",
-    "direction": "South",
-    "season": "Early Summer",
-    "fixed-element": "Fire",
-    "trine": "2nd"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Horse",
-   "fields": {
-    "yin-yang": "Yang",
-    "direction": "South",
-    "season": "Mid-Summer",
-    "fixed-element": "Fire",
-    "trine": "3rd"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Sheep",
-   "fields": {
-    "yin-yang": "Yin",
-    "direction": "South",
-    "season": "Late Summer",
-    "fixed-element": "Earth",
-    "trine": "4th"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Monkey",
-   "fields": {
-    "yin-yang": "Yang",
-    "direction": "West",
-    "season": "Early Autumn",
-    "fixed-element": "Metal",
-    "trine": "1st"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Rooster",
-   "fields": {
-    "yin-yang": "Yin",
-    "direction": "West",
-    "season": "Mid-Autumn",
-    "fixed-element": "Metal",
-    "trine": "2nd"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Dog",
-   "fields": {
-    "yin-yang": "Yang",
-    "direction": "West",
-    "season": "Late Autumn",
-    "fixed-element": "Earth",
-    "trine": "3rd"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "Pig",
-   "fields": {
-    "yin-yang": "Yin",
-    "direction": "North",
-    "season": "Early Winter",
-    "fixed-element": "Water",
-    "trine": "4th"
-   },
-   "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
-  },
-  {
-   "name": "January",
-   "fields": {
-    "signs": "Capricorn / Aquarius",
-    "element": "Earth / Air",
-    "key-trait": "Disciplined, inventive"
-   },
-   "sourceUrl": "https://www.farmersalmanac.com/birthday-astrology"
-  },
-  {
-   "name": "February",
-   "fields": {
-    "signs": "Aquarius / Pisces",
-    "element": "Air / Water",
-    "key-trait": "Visionary, intuitive"
-   },
-   "sourceUrl": "https://www.farmersalmanac.com/birthday-astrology"
-  },
-  {
-   "name": "March",
-   "fields": {
-    "signs": "Pisces / Aries",
-    "element": "Water / Fire",
-    "key-trait": "Empathic, bold"
-   },
-   "sourceUrl": "https://www.farmersalmanac.com/birthday-astrology"
-  },
-  {
-   "name": "April",
-   "fields": {
-    "signs": "Aries / Taurus",
-    "element": "Fire / Earth",
-    "key-trait": "Courageous, grounded"
-   },
-   "sourceUrl": "https://www.farmersalmanac.com/birthday-astrology"
-  },
-  {
-   "name": "May",
-   "fields": {
-    "signs": "Taurus / Gemini",
-    "element": "Earth / Air",
-    "key-trait": "Steadfast, curious"
-   },
-   "sourceUrl": "https://www.farmersalmanac.com/birthday-astrology"
-  },
-  {
-   "name": "June",
-   "fields": {
-    "signs": "Gemini / Cancer",
-    "element": "Air / Water",
-    "key-trait": "Adaptable, nurturing"
-   },
-   "sourceUrl": "https://www.farmersalmanac.com/birthday-astrology"
-  },
-  {
-   "name": "July",
-   "fields": {
-    "signs": "Cancer / Leo",
-    "element": "Water / Fire",
-    "key-trait": "Loyal, radiant"
-   },
-   "sourceUrl": "https://www.farmersalmanac.com/birthday-astrology"
-  },
-  {
-   "name": "August",
-   "fields": {
-    "signs": "Leo / Virgo",
-    "element": "Fire / Earth",
-    "key-trait": "Confident, precise"
-   },
-   "sourceUrl": "https://www.farmersalmanac.com/birthday-astrology"
-  },
-  {
-   "name": "September",
-   "fields": {
-    "signs": "Virgo / Libra",
-    "element": "Earth / Air",
-    "key-trait": "Analytical, balanced"
-   },
-   "sourceUrl": "https://www.farmersalmanac.com/birthday-astrology"
-  },
-  {
-   "name": "October",
-   "fields": {
-    "signs": "Libra / Scorpio",
-    "element": "Air / Water",
-    "key-trait": "Diplomatic, intense"
-   },
-   "sourceUrl": "https://www.farmersalmanac.com/birthday-astrology"
-  },
-  {
-   "name": "November",
-   "fields": {
-    "signs": "Scorpio / Sagittarius",
-    "element": "Water / Fire",
-    "key-trait": "Perceptive, free-spirited"
-   },
-   "sourceUrl": "https://www.farmersalmanac.com/birthday-astrology"
-  },
-  {
-   "name": "December",
-   "fields": {
-    "signs": "Sagittarius / Capricorn",
-    "element": "Fire / Earth",
-    "key-trait": "Optimistic, driven"
-   },
-   "sourceUrl": "https://www.farmersalmanac.com/birthday-astrology"
-  }
- ]
+  "collection": "zodiac-signs",
+  "observedAt": "2026-12-13T01:20:44.885Z",
+  "recordCount": 12,
+  "records": [
+    {
+      "name": "Aries",
+      "fields": {
+        "gloss": "The Ram",
+        "unicode-character": "♈︎",
+        "approximate-sun-sign-start-dates-11": "21 March",
+        "approximate-sun-sign-end-dates-11": "20 April",
+        "ecliptic-longitude-a-b": "0° to 30°",
+        "house": "1",
+        "polarity": "Positive",
+        "triplicity": "Fire",
+        "modality": "Cardinal",
+        "northern-hemisphere-season": "Spring",
+        "southern-hemisphere-season": "Autumn",
+        "modern-ruler": "Mars",
+        "dates": "(March 21-April 20)",
+        "symbol": "♈",
+        "dates-approx": "Mar 21 to Apr 19",
+        "element": "Fire",
+        "ruling-planet": "Mars"
+      },
+      "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
+    },
+    {
+      "name": "Taurus",
+      "fields": {
+        "gloss": "The Bull",
+        "unicode-character": "♉︎",
+        "approximate-sun-sign-start-dates-11": "21 April",
+        "approximate-sun-sign-end-dates-11": "21 May",
+        "ecliptic-longitude-a-b": "30° to 60°",
+        "house": "2",
+        "polarity": "Negative",
+        "triplicity": "Earth",
+        "modality": "Fixed",
+        "northern-hemisphere-season": "Spring",
+        "southern-hemisphere-season": "Autumn",
+        "modern-ruler": "Venus",
+        "dates": "(April 21-May 20)",
+        "symbol": "♉",
+        "dates-approx": "Apr 20 to May 20",
+        "element": "Earth",
+        "ruling-planet": "Venus"
+      },
+      "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
+    },
+    {
+      "name": "Gemini",
+      "fields": {
+        "gloss": "The Twins",
+        "unicode-character": "♊︎",
+        "approximate-sun-sign-start-dates-11": "22 May",
+        "approximate-sun-sign-end-dates-11": "21 June",
+        "ecliptic-longitude-a-b": "60° to 90°",
+        "house": "3",
+        "polarity": "Positive",
+        "triplicity": "Air",
+        "modality": "Mutable",
+        "northern-hemisphere-season": "Spring",
+        "southern-hemisphere-season": "Autumn",
+        "modern-ruler": "Mercury",
+        "dates": "(May 21-June 20)",
+        "symbol": "♊",
+        "dates-approx": "May 21 to Jun 20",
+        "element": "Air",
+        "ruling-planet": "Mercury"
+      },
+      "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
+    },
+    {
+      "name": "Cancer",
+      "fields": {
+        "gloss": "The Crab",
+        "unicode-character": "♋︎",
+        "approximate-sun-sign-start-dates-11": "22 June",
+        "approximate-sun-sign-end-dates-11": "23 July",
+        "ecliptic-longitude-a-b": "90° to 120°",
+        "house": "4",
+        "polarity": "Negative",
+        "triplicity": "Water",
+        "modality": "Cardinal",
+        "northern-hemisphere-season": "Summer",
+        "southern-hemisphere-season": "Winter",
+        "modern-ruler": "Moon",
+        "dates": "(June 21-July 22)",
+        "symbol": "♋",
+        "dates-approx": "Jun 21 to Jul 22",
+        "element": "Water",
+        "ruling-planet": "Moon"
+      },
+      "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
+    },
+    {
+      "name": "Leo",
+      "fields": {
+        "gloss": "The Lion",
+        "unicode-character": "♌︎",
+        "approximate-sun-sign-start-dates-11": "24 July",
+        "approximate-sun-sign-end-dates-11": "23 August",
+        "ecliptic-longitude-a-b": "120° to 150°",
+        "house": "5",
+        "polarity": "Positive",
+        "triplicity": "Fire",
+        "modality": "Fixed",
+        "northern-hemisphere-season": "Summer",
+        "southern-hemisphere-season": "Winter",
+        "modern-ruler": "Sun",
+        "dates": "(July 23-August 22)",
+        "symbol": "♌",
+        "dates-approx": "Jul 23 to Aug 22",
+        "element": "Fire",
+        "ruling-planet": "Sun"
+      },
+      "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
+    },
+    {
+      "name": "Virgo",
+      "fields": {
+        "gloss": "The Maiden , Virgin",
+        "unicode-character": "♍︎",
+        "approximate-sun-sign-start-dates-11": "24 August",
+        "approximate-sun-sign-end-dates-11": "23 September",
+        "ecliptic-longitude-a-b": "150° to 180°",
+        "house": "6",
+        "polarity": "Negative",
+        "triplicity": "Earth",
+        "modality": "Mutable",
+        "northern-hemisphere-season": "Summer",
+        "southern-hemisphere-season": "Winter",
+        "modern-ruler": "Mercury",
+        "dates": "(August 23-September 22)",
+        "symbol": "♍",
+        "dates-approx": "Aug 23 to Sep 22",
+        "element": "Earth",
+        "ruling-planet": "Mercury"
+      },
+      "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
+    },
+    {
+      "name": "Libra",
+      "fields": {
+        "gloss": "The Scales",
+        "unicode-character": "♎︎",
+        "approximate-sun-sign-start-dates-11": "24 September",
+        "approximate-sun-sign-end-dates-11": "23 October",
+        "ecliptic-longitude-a-b": "180° to 210°",
+        "house": "7",
+        "polarity": "Positive",
+        "triplicity": "Air",
+        "modality": "Cardinal",
+        "northern-hemisphere-season": "Autumn",
+        "southern-hemisphere-season": "Spring",
+        "modern-ruler": "Venus",
+        "dates": "(September 23-October 22)",
+        "symbol": "♎",
+        "dates-approx": "Sep 23 to Oct 22",
+        "element": "Air",
+        "ruling-planet": "Venus"
+      },
+      "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
+    },
+    {
+      "name": "Scorpio",
+      "fields": {
+        "gloss": "The Scorpion",
+        "unicode-character": "♏︎",
+        "approximate-sun-sign-start-dates-11": "24 October",
+        "approximate-sun-sign-end-dates-11": "22 November",
+        "ecliptic-longitude-a-b": "210° to 240°",
+        "house": "8",
+        "polarity": "Negative",
+        "triplicity": "Water",
+        "modality": "Fixed",
+        "northern-hemisphere-season": "Autumn",
+        "southern-hemisphere-season": "Spring",
+        "modern-ruler": "Pluto (or)",
+        "classic-ruler": "Mars",
+        "dates": "(October 23-November 22)",
+        "symbol": "♏",
+        "dates-approx": "Oct 23 to Nov 21",
+        "element": "Water",
+        "ruling-planet": "Pluto / Mars"
+      },
+      "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
+    },
+    {
+      "name": "Sagittarius",
+      "fields": {
+        "gloss": "The Archer ( Centaur )",
+        "unicode-character": "♐︎",
+        "approximate-sun-sign-start-dates-11": "23 November",
+        "approximate-sun-sign-end-dates-11": "21 December",
+        "ecliptic-longitude-a-b": "240° to 270°",
+        "house": "9",
+        "polarity": "Positive",
+        "triplicity": "Fire",
+        "modality": "Mutable",
+        "northern-hemisphere-season": "Autumn",
+        "southern-hemisphere-season": "Spring",
+        "modern-ruler": "Jupiter",
+        "dates": "(November 23-December 21)",
+        "symbol": "♐",
+        "dates-approx": "Nov 22 to Dec 21",
+        "element": "Fire",
+        "ruling-planet": "Jupiter"
+      },
+      "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
+    },
+    {
+      "name": "Capricorn",
+      "fields": {
+        "gloss": "The Goat",
+        "unicode-character": "♑︎",
+        "approximate-sun-sign-start-dates-11": "22 December",
+        "approximate-sun-sign-end-dates-11": "20 January",
+        "ecliptic-longitude-a-b": "270° to 300°",
+        "house": "10",
+        "polarity": "Negative",
+        "triplicity": "Earth",
+        "modality": "Cardinal",
+        "northern-hemisphere-season": "Winter",
+        "southern-hemisphere-season": "Summer",
+        "modern-ruler": "Saturn",
+        "dates": "(December 22-January 19)",
+        "symbol": "♑",
+        "dates-approx": "Dec 22 to Jan 19",
+        "element": "Earth",
+        "ruling-planet": "Saturn"
+      },
+      "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
+    },
+    {
+      "name": "Aquarius",
+      "fields": {
+        "gloss": "The Water-bearer",
+        "unicode-character": "♒︎",
+        "approximate-sun-sign-start-dates-11": "21 January",
+        "approximate-sun-sign-end-dates-11": "19 February",
+        "ecliptic-longitude-a-b": "300° to 330°",
+        "house": "11",
+        "polarity": "Positive",
+        "triplicity": "Air",
+        "modality": "Fixed",
+        "northern-hemisphere-season": "Winter",
+        "southern-hemisphere-season": "Summer",
+        "modern-ruler": "Uranus",
+        "classic-ruler": "Saturn",
+        "dates": "(January 20-February 19)",
+        "symbol": "♒",
+        "dates-approx": "Jan 20 to Feb 18",
+        "element": "Air",
+        "ruling-planet": "Uranus / Saturn"
+      },
+      "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
+    },
+    {
+      "name": "Pisces",
+      "fields": {
+        "gloss": "The Fish",
+        "unicode-character": "♓︎",
+        "approximate-sun-sign-start-dates-11": "20 February",
+        "approximate-sun-sign-end-dates-11": "20 March",
+        "ecliptic-longitude-a-b": "330° to 360°",
+        "house": "12",
+        "polarity": "Negative",
+        "triplicity": "Water",
+        "modality": "Mutable",
+        "northern-hemisphere-season": "Winter",
+        "southern-hemisphere-season": "Summer",
+        "modern-ruler": "Neptune",
+        "classic-ruler": "Jupiter",
+        "dates": "(February 20-March 20)",
+        "symbol": "♓",
+        "dates-approx": "Feb 19 to Mar 20",
+        "element": "Water",
+        "ruling-planet": "Neptune / Jupiter"
+      },
+      "sourceUrl": "https://en.wikipedia.org/wiki/Astrological_sign"
+    }
+  ]
 }

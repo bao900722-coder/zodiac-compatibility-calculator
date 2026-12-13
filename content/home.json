@@ -38,7 +38,7 @@
     {
       "id": "how-it-works",
       "title": "How the score is built",
-      "body": "The calculator looks up one of 78 unordered Sun-sign pairs in Fatesight's published rule table. The overall score is the rounded average of its element-pairing score and everyday-pace score. Wheel angles are shown as context and do not affect the number. See the full [scoring method](/methodology/) and [dataset attribution](https://huggingface.co/datasets/fatesight/sun-sign-compatibility).",
+      "body": "The calculator looks up one of 78 unordered Sun-sign pairs in Fatesight's published rule table. The overall score is the rounded average of its element-pairing score and everyday-pace score. Wheel angles are shown as context and do not affect the number. [Dataset attribution](https://huggingface.co/datasets/fatesight/sun-sign-compatibility).",
       "steps": [
         {
           "title": "Score the element pairing",
@@ -110,8 +110,8 @@
       "title": "A full chart comparison is a separate product",
       "body": "The free score compares Sun signs only. A future synastry report would require both birth dates, locations, and birth times when known. A complete sample, licensing review, and delivery checks are still in progress; no report is available to purchase.",
       "items": [
-        { "title": "See the planned scope", "body": "[Read about the full report](/report/) and its current validation status." },
-        { "title": "Review the outline", "body": "[Open the proposed report outline](/report/sample/). It is not a generated sample report." }
+        { "title": "See the planned scope", "body": "[See what a full report will cost](/pricing/)." },
+        { "title": "Keep using the free score", "body": "[Calculate your Sun-sign match](/) — no sign-up, nothing uploaded." }
       ]
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "question": "How accurate are the scores?",
-      "answer": "The score is the rounded average of an element score and a modality score from Fatesight's hand-set 78-pair table. Those rules have not been validated against relationship outcomes. The score is for entertainment and self-reflection, not a scientific measure or prediction. See the [methodology](/methodology/)."
+      "answer": "The score is the rounded average of an element score and a modality score from Fatesight's hand-set 78-pair table. Those rules have not been validated against relationship outcomes. The score is for entertainment and self-reflection, not a scientific measure or prediction."
     },
     {
       "question": "What are opposite signs?",

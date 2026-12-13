@@ -1,100 +1,56 @@
 {
   "title": "Pricing — Free Score, $9.99 Full Report",
-  "description": "The compatibility calculator is free. The personalized Full Report ($9.99, one time) and the Report Pack ($24.99, one time) are coming soon — nothing is on sale yet.",
-  "eyebrow": "Pricing",
-  "h1": "Free score today, full report coming soon",
-  "heroText": "The compatibility calculator is free and needs no account. Two paid plans — the Full Report and the Report Pack — are in development and are marked coming soon. There is no checkout and no charge while they are in review.",
+  "description": "The match score is free. Unlock one pair's full written report for $9.99, or a five-report pack for $24.99. One-time payment, no subscription.",
+  "h1": "Pricing",
+  "heroText": "Two plans for people who want more than the free score: a complete written report for one pair, and a pack for anyone calculating several relationships. Both are one-time payments — there is no subscription, and the calculator itself stays free on the [home page](/).",
   "ctas": [
-    {
-      "label": "Use the free calculator",
-      "href": "/",
-      "primary": true
-    },
-    {
-      "label": "Preview the planned report",
-      "href": "/"
-    }
+    { "label": "Unlock the Full Report", "href": "/api/pay/checkout?plan=full-report&period=once", "primary": true, "action": "checkout", "product": "full-report", "provider": "stripe" },
+    { "label": "Get the Report Pack", "href": "/api/pay/checkout?plan=report-pack&period=once", "primary": false, "action": "checkout", "product": "report-pack", "provider": "stripe" }
   ],
   "sections": [
     {
-      "id": "planned-offer",
-      "title": "The plans",
-      "body": "One free plan is available today. Two paid plans are being prepared as one-time purchases, with no automatic renewal: the Full Report and the Report Pack. Both are marked coming soon, and no button on this page buys anything.",
+      "id": "plans",
+      "title": "Choose your plan",
+      "body": "Every plan starts from the same free calculator: no sign-up to get a score.",
       "items": [
-        {
-          "title": "Free — $0",
-          "body": "The compatibility calculator, free with no account: a 0–100 match score, a one-line verdict and a three-point reading for any pair of the twelve Western zodiac signs."
-        },
-        {
-          "title": "Full Report — $9.99 once (coming soon)",
-          "body": "A personalized compatibility report for one pair of signs, generated in your browser from the site's own deterministic pairing data: a long-form reading, strengths and frictions, and a printable copy. Not on sale yet."
-        },
-        {
-          "title": "Report Pack — $24.99 once (coming soon)",
-          "body": "Everything in the Full Report, for several pairs at once — the way to read a whole circle of relationships. Not on sale yet."
-        }
+        { "title": "Free", "body": "$0. The 0–100 match score, one-sentence verdict and three-point reading for any pair of signs or birthdays, in your browser, no account needed." },
+        { "title": "Full Report — $9.99 once", "body": "One pair's complete report: long interpretations of all three dimensions, three relationship tips for that match, and a shareable report page of your own." },
+        { "title": "Report Pack — $24.99 once", "body": "Five full reports for $24.99 instead of $49.95, for anyone checking several relationships — friends, family, more than one partner." }
       ]
     },
     {
-      "id": "why-unavailable",
-      "title": "Why checkout is closed",
-      "body": "A paid report needs to be accurate, useful and deliverable before it is sold. The report is generated in your browser from the site's own pairing engine, and the release checks on its samples and its printable delivery are still open, so accepting payment now would imply a product we cannot yet promise.",
-      "items": [
-        {
-          "title": "A real sample must pass review",
-          "body": "Sample reports must cover pairs with known and unknown birth details, and their accuracy, writing quality and handling of uncertainty must be reviewed before the plans go on sale."
-        },
-        {
-          "title": "The delivery path must work end to end",
-          "body": "Payment confirmation, private access to the generated report and its printable copy need a verified end-to-end check before the first charge."
-        },
-        {
-          "title": "Limits stay visible",
-          "body": "The Full Report reads Sun-sign pairings; where birth time is unknown it is treated as unknown, and the report will not imply calculations it does not perform."
-        }
-      ]
+      "id": "compare",
+      "title": "What differs between the plans",
+      "body": "The free score is identical in every plan; the table shows only what changes.",
+      "table": {
+        "caption": "Plan comparison",
+        "columns": ["Free", "Full Report", "Report Pack"],
+        "rows": [
+          { "cells": ["Score, verdict and 3-point reading", "Included", "Included", "Included"] },
+          { "cells": ["Full written reports", "0", "1", "5"] },
+          { "cells": ["Long per-dimension interpretations", "—", "Included", "Included"] },
+          { "cells": ["Shareable report page", "—", "Included", "Included"] }
+        ],
+        "lastCheckedAt": "2026-12-12"
+      }
     },
     {
-      "id": "free-option",
-      "title": "The free calculator is available now",
-      "body": "You can compare any two of the twelve Western zodiac signs without entering birth dates, locations or names, and without an account or payment. The free result stays separate from the future paid reports.",
-      "items": [
-        {
-          "title": "What it gives you",
-          "body": "A rule-based 0–100 match score, a one-line verdict and a three-point reading, instantly and on the same page."
-        },
-        {
-          "title": "What it does not do",
-          "body": "It does not calculate a natal chart, compare planetary aspects, or create the personalized report the paid plans will sell."
-        }
-      ]
-    },
-    {
-      "id": "payment-status",
-      "title": "No order or payment is being taken",
-      "body": "This page collects no birth information, email addresses or payment details. When the Full Report and the Report Pack are ready, their exact prices, terms and delivery will be published here and checkout will open on this page."
+      "id": "trust",
+      "title": "Buying from this site",
+      "body": "Secure checkout by Stripe. Every paid plan is a one-time payment with no subscription, so there is nothing to cancel and nothing to renew, and the refund terms are the ones the refund policy states."
     }
   ],
   "faq": [
-    {
-      "question": "Can I buy the Full Report now?",
-      "answer": "No. The Full Report and the Report Pack are marked coming soon, checkout is not available, and no payment is accepted."
-    },
-    {
-      "question": "What will the paid plans cost?",
-      "answer": "The planned prices are $9.99 once for the Full Report and $24.99 once for the Report Pack, both one-time purchases with no automatic renewal. They are not on sale yet."
-    },
-    {
-      "question": "Will the report be a PDF?",
-      "answer": "A printable copy is part of the planned Full Report. It is generated in your browser from the site's own pairing engine, and delivery has not been verified yet."
-    },
-    {
-      "question": "Can I use the free result while I wait?",
-      "answer": "Yes. The free calculator is available now and does not require payment, an account or birth-chart details."
-    }
+    { "question": "Is it a subscription?", "answer": "No. Both paid plans are one-time payments. There is nothing to cancel and nothing renews — once the payment goes through, the reports are yours." },
+    { "question": "How do I pay?", "answer": "Through Stripe's hosted checkout, which takes the usual cards. Payment details are held by Stripe, never by this site, and any tax is stated at checkout." },
+    { "question": "Can I get a refund?", "answer": "Yes, under the terms of the [refund policy](/refund/): a report that did not generate correctly is refunded. Write through the [contact page](/contact/) with the email used at checkout." },
+    { "question": "What is the difference between one report and the pack?", "answer": "Price per report only: the pack works out cheaper per pair. Every report contains the same thing — long interpretations of the three dimensions, three relationship tips and a shareable page — for whichever pair it covers." },
+    { "question": "Do the reports expire?", "answer": "No. A bought report is yours to keep and share, with no time limit." }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@type": "WebPage",
+    "name": "Pricing",
+    "url": "https://prj-d12a7e92-0d4-zodiac-compatib.shipsite-preview.dev/pricing/"
   }
 }

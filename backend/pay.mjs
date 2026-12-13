@@ -11,9 +11,9 @@ import {
 import { currentSession } from "./session.mjs";
 
 export const TIERS = {
-  free: { label: "Free", reportsPerMonth: 0, price: { month: 0, year: 0 } },
-  insight: { label: "Insight", reportsPerMonth: 30, price: { month: 6.99, year: 69.9 } },
-  pro: { label: "Pro", reportsPerMonth: 90, price: { month: 12.99, year: 129.9 } },
+  free: { label: "Free", reports: 0, price: { once: 0 } },
+  "full-report": { label: "Full Report", reports: 1, price: { once: 9.99 } },
+  "report-pack": { label: "Report Pack", reports: 5, price: { once: 24.99 } },
 };
 
 export function stripeSecretKey(env) {
@@ -39,8 +39,8 @@ export function plansPayload() {
   for (const [tierId, tier] of Object.entries(TIERS)) {
     plans[tierId] = {
       label: tier.label,
-      limits: { reports_per_month: tier.reportsPerMonth },
-      price_usd: { month: tier.price.month, year: tier.price.year },
+      limits: { reports: tier.reports },
+      price_usd: { once: tier.price.once },
     };
   }
   return plans;
@@ -61,12 +61,12 @@ export async function handlePayPlan(request, env) {
   if (!session) {
     return jsonResponse({
       paid: false, plan: "free", tier: "free", limit: 0, remaining: 0,
-      reset_at: null, limits: { reports_per_month: 0 }, used: { reports_this_month: 0 },
+      reset_at: null, limits: { reports: 0 }, used: { reports_used: 0 },
       plans: plansPayload(),
     });
   }
   const tier = await entitlementTier(env, session.userSub);
-  const limit = TIERS[tier].reportsPerMonth;
+  const limit = TIERS[tier].reports;
   const window = monthWindowStart();
   const usedRow = await env.DB.prepare(
     `SELECT count FROM usage_counters
@@ -76,7 +76,7 @@ export async function handlePayPlan(request, env) {
   return jsonResponse({
     paid: tier !== "free", plan: tier, tier, limit,
     remaining: Math.max(0, limit - used), reset_at: nextMonthBoundaryIso(),
-    limits: { reports_per_month: limit }, used: { reports_this_month: used },
+    limits: { reports: limit }, used: { reports_used: used },
     plans: plansPayload(),
   }, 200, { "cache-control": "private, no-store" });
 }
@@ -97,17 +97,17 @@ async function stripeRequest(key, method, path, params) {
 const priceCache = new Map();
 
 async function findPrice(env, key, tierId, period) {
-  const cacheKey = `${env.SHSIPSITE_PROJECT_ID}|${tierId}|${period}`;
+  const cacheKey = `${env.SHIPSITE_PROJECT_ID}|${tierId}|${period}`;
   const cached = priceCache.get(cacheKey);
   if (cached && Date.now() - cached.at < 60000) return cached.price;
   let found = null;
   const list = await stripeRequest(key, "GET", "/v1/prices?active=true&limit=100&expand[]=data.product");
   for (const price of list?.data ?? []) {
     const meta = price?.product?.metadata ?? {};
-    if (meta.shipsite_project_id !== env.SHSIPSITE_PROJECT_ID) continue;
+    if (meta.shipsite_project_id !== env.SHIPSITE_PROJECT_ID) continue;
     if (meta.shipsite_tier_id !== tierId) continue;
     const interval = price?.recurring?.interval;
-    if ((period === "month" && interval === "month") || (period === "year" && interval === "year")) {
+    if (period === "once" && !interval) {
       found = price;
       break;
     }
@@ -153,7 +153,7 @@ export async function handleCheckoutPost(request, env) {
   const tier = body?.tier;
   const period = body?.period;
   const requestKey = body?.key;
-  if (!TIERS[tier] || tier === "free" || !["month", "year"].includes(period) || !isUuid(requestKey)) {
+  if (!TIERS[tier] || tier === "free" || period !== "once" || !isUuid(requestKey)) {
     return errors.invalid();
   }
   const price = await findPrice(env, key, tier, period);
@@ -167,19 +167,17 @@ export async function handleCheckoutPost(request, env) {
   }
   const origin = new URL(request.url).origin;
   const created = await stripeRequest(key, "POST", "/v1/checkout/sessions", new URLSearchParams({
-    mode: "subscription",
+    mode: "payment",
     "line_items[0][price]": price.id,
     "line_items[0][quantity]": "1",
     success_url: `${origin}/api/pay/return?session_id={CHECKOUT_SESSION_ID}`,
     cancel_url: `${origin}/pricing/`,
     client_reference_id: session.userSub,
     customer_email: session.userEmail,
-    "metadata[shipsite_project_id]": env.SHSIPSITE_PROJECT_ID ?? "",
+    "metadata[shipsite_project_id]": env.SHIPSITE_PROJECT_ID ?? "",
     "metadata[shipsite_tier_id]": tier,
+    "metadata[shipsite_user_sub]": session.userSub,
     "metadata[return_to]": "/",
-    "subscription_data[metadata][shipsite_project_id]": env.SHSIPSITE_PROJECT_ID ?? "",
-    "subscription_data[metadata][shipsite_tier_id]": tier,
-    "subscription_data[metadata][shipsite_user_sub]": session.userSub,
   }));
   if (!created?.url) return errors.upstream();
   await env.DB.prepare(
@@ -202,7 +200,7 @@ export async function handleCheckoutGet(request, env) {
   const session = await sessionFromRequest(env, request);
   if (!session) return browserWants(request) ? redirect("/api/auth/google/start") : errors.session();
   const tier = new URL(request.url).searchParams.get("plan");
-  const period = new URL(request.url).searchParams.get("period") || "month";
+  const period = new URL(request.url).searchParams.get("period") || "once";
   if (!TIERS[tier] || tier === "free") return browserWants(request) ? redirect("/pricing/") : errors.invalid();
   const fakeRequest = { url: request.url, headers: request.headers, json: async () => ({ tier, period, key: crypto.randomUUID() }) };
   const response = await handleCheckoutPost(fakeRequest, env);
@@ -266,7 +264,7 @@ export async function handlePayReturn(request, env) {
 }
 
 async function upsertEntitlementFromSubscription(env, key, subscription) {
-  const project = env.SHSIPSITE_PROJECT_ID ?? "";
+  const project = env.SHIPSITE_PROJECT_ID ?? "";
   const item = subscription?.items?.data?.[0];
   const price = item?.price;
   const meta = price?.product?.metadata ?? price?.metadata ?? {};
@@ -305,7 +303,7 @@ async function upsertEntitlementFromSubscription(env, key, subscription) {
 
 async function applyPayEvent(env, event) {
   const key = stripeSecretKey(env);
-  const project = env.SHSIPSITE_PROJECT_ID ?? "";
+  const project = env.SHIPSITE_PROJECT_ID ?? "";
   const type = event?.type ?? "";
   const object = event?.data?.object ?? {};
   if (type === "checkout.session.completed") {
@@ -318,22 +316,17 @@ async function applyPayEvent(env, event) {
         `INSERT OR IGNORE INTO pay_customers (user_sub, stripe_customer_id, updated_at) VALUES (?1, ?2, ?3)`
       ).bind(userSub, object.customer, Date.now()).run();
     }
-    if (object?.subscription && key) {
-      const subscription = await stripeRequest(key, "GET", `/v1/subscriptions/${encodeURIComponent(object.subscription)}?expand[]=items.data.price.product`);
-      if (subscription) await upsertEntitlementFromSubscription(env, key, subscription);
+    if (TIERS[meta.shipsite_tier_id] && meta.shipsite_tier_id !== "free") {
+      // One-time payment: the tier grants its report credits immediately.
+      const now = Date.now();
+      await env.DB.prepare(
+        `INSERT INTO pay_entitlements (user_sub, tier, period, status, current_period_start, current_period_end, price_id, updated_at)
+         VALUES (?1, ?2, 'once', 'active', ?3, NULL, ?4, ?5)
+         ON CONFLICT (user_sub) DO UPDATE SET
+           tier = ?2, period = 'once', status = 'active',
+           current_period_start = ?3, current_period_end = NULL, price_id = ?4, updated_at = ?5`
+      ).bind(userSub, meta.shipsite_tier_id, now, object?.line_items?.[0]?.price?.id ?? null, now).run();
     }
-    return;
-  }
-  if (type === "customer.subscription.created" || type === "customer.subscription.updated" || type === "customer.subscription.deleted") {
-    if (!key) return;
-    const subscription = await stripeRequest(key, "GET", `/v1/subscriptions/${encodeURIComponent(object?.id ?? "")}?expand[]=items.data.price.product`);
-    if (subscription) await upsertEntitlementFromSubscription(env, key, subscription);
-    return;
-  }
-  if (type === "invoice.paid") {
-    if (!key || !object?.subscription) return;
-    const subscription = await stripeRequest(key, "GET", `/v1/subscriptions/${encodeURIComponent(object.subscription)}?expand[]=items.data.price.product`);
-    if (subscription) await upsertEntitlementFromSubscription(env, key, subscription);
     return;
   }
   // Unrelated event types confirm receipt without granting anything.
@@ -397,7 +390,7 @@ export async function handlePayStatus(env) {
     const list = await stripeRequest(key, "GET", "/v1/products?active=true&limit=100");
     for (const product of list?.data ?? []) {
       const meta = product?.metadata ?? {};
-      if (meta.shipsite_project_id === env.SHSIPSITE_PROJECT_ID && meta.shipsite_tier_id) {
+      if (meta.shipsite_project_id === env.SHIPSITE_PROJECT_ID && meta.shipsite_tier_id) {
         products[meta.shipsite_tier_id] = product.id;
       }
     }
@@ -405,7 +398,7 @@ export async function handlePayStatus(env) {
   return jsonResponse({
     keysBound: Boolean(key),
     mode: key ? (/^(sk|rk)_live_/.test(key) ? "live" : "test") : "test",
-    project: env.SHSIPSITE_PROJECT_ID ?? null,
+    project: env.SHIPSITE_PROJECT_ID ?? null,
     products,
   });
 }
