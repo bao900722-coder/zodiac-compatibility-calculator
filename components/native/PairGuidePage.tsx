@@ -41,6 +41,7 @@ export default function PairGuidePage({ route, content, config }: NativeRoutePro
       {content.faq?.length ? <Section id="faq" title="Common questions"><Faq items={content.faq} /></Section> : null}
       <Section id="calculate-pair" title="Calculate this pairing">
         <p><a className="ss-primary" href="/">Open the free calculator</a></p>
+        <p className="zdc-credit">See how this pair scores against all others on the <a href="/compatibility/">zodiac compatibility chart</a>.</p>
       </Section>
     </main>
     <SiteFooter config={config} />

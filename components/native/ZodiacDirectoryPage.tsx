@@ -45,6 +45,7 @@ export default function ZodiacDirectoryPage({ route, content, config }: NativeRo
       </Section>
       <Section id="calculator-link" title="Try a pairing">
         <p><a className="ss-primary" href="/">Open the free compatibility calculator</a></p>
+        <p className="zdc-credit">Prefer to scan every score at once? The <a href="/compatibility/">zodiac compatibility chart</a> lists all 78 pairs in one table.</p>
       </Section>
     </main>
     <SiteFooter config={config} />

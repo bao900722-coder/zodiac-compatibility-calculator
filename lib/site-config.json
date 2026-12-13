@@ -199,12 +199,27 @@
       "copyContractRef": "copy:d16c1411ae029a74dacf1ad894e3d423c46f1ae2d8892b228593eec7258fe8fd",
       "verdict": "not_applicable",
       "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/compatibility/",
+      "contentKey": "compatibility",
+      "role": "guide",
+      "title": "Zodiac Compatibility Chart: All 78 Pairs, Scored",
+      "description": "See every zodiac pair compatibility score in one chart — all 78 pairs, each with element and modality sub-scores, straight from our calculator's rules.",
+      "index": true,
+      "navLabel": "Compatibility Chart",
+      "lastModified": "2026-12-13",
+      "canonical": "/compatibility/"
     }
   ],
   "nav": [
     {
       "label": "Calculator",
       "href": "/"
+    },
+    {
+      "label": "Compatibility Chart",
+      "href": "/compatibility/"
     },
     {
       "label": "Pricing",
@@ -962,6 +977,10 @@
         {
           "label": "Compatibility calculator",
           "href": "/"
+        },
+        {
+          "label": "Compatibility Chart",
+          "href": "/compatibility/"
         },
         {
           "label": "Pricing",

@@ -1,0 +1,92 @@
+{
+  "title": "Zodiac Compatibility Chart: All 78 Pairs, Scored",
+  "description": "See every zodiac pair compatibility score in one chart — all 78 pairs, each with element and pace sub-scores, straight from our calculator's rules.",
+  "h1": "Zodiac Compatibility Chart: All 78 Pairs",
+  "heroText": "This chart shows the compatibility score for all 78 unique zodiac sign pairs in one table — 12 same-sign pairs plus 66 cross-sign pairs — each with an element sub-score and a pace (modality) sub-score. It is the same rules table the homepage calculator computes from, so the chart and the tool never disagree, and everything here is for entertainment purposes.",
+  "ctas": [
+    {
+      "label": "Score your own pair",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "full-chart",
+      "title": "The full chart: all 78 pairs",
+      "body": "Each row gives the overall score out of 100 plus the two sub-scores that produce it: element compatibility and pace (modality). Overall is the average of the two, rounded. This is the same rules table the [homepage calculator](/) runs on — nothing here is judged separately.\n\n| Pair | Overall | Element | Pace |\n|---|---|---|---|\n| Aries & Aries | 88 | 90 | 85 |\n| Aries & Taurus | 55 | 50 | 60 |\n| Aries & Gemini | 70 | 80 | 60 |\n| Aries & Cancer | 65 | 45 | 85 |\n| Aries & Leo | 75 | 90 | 60 |\n| Aries & Virgo | 55 | 50 | 60 |\n| Aries & Libra | 83 | 80 | 85 |\n| Aries & Scorpio | 53 | 45 | 60 |\n| Aries & Sagittarius | 75 | 90 | 60 |\n| Aries & Capricorn | 68 | 50 | 85 |\n| Aries & Aquarius | 70 | 80 | 60 |\n| Aries & Pisces | 53 | 45 | 60 |\n| Taurus & Taurus | 88 | 90 | 85 |\n| Taurus & Gemini | 55 | 50 | 60 |\n| Taurus & Cancer | 70 | 80 | 60 |\n| Taurus & Leo | 55 | 50 | 60 |\n| Taurus & Virgo | 75 | 90 | 60 |\n| Taurus & Libra | 68 | 50 | 85 |\n| Taurus & Scorpio | 83 | 80 | 85 |\n| Taurus & Sagittarius | 55 | 50 | 60 |\n| Taurus & Capricorn | 75 | 90 | 60 |\n| Taurus & Aquarius | 55 | 50 | 60 |\n| Taurus & Pisces | 70 | 80 | 60 |\n| Gemini & Gemini | 88 | 90 | 85 |\n| Gemini & Cancer | 53 | 45 | 60 |\n| Gemini & Leo | 70 | 80 | 60 |\n| Gemini & Virgo | 55 | 50 | 60 |\n| Gemini & Libra | 70 | 80 | 60 |\n| Gemini & Scorpio | 53 | 45 | 60 |\n| Gemini & Sagittarius | 83 | 80 | 85 |\n| Gemini & Capricorn | 55 | 50 | 60 |\n| Gemini & Aquarius | 75 | 90 | 60 |\n| Gemini & Pisces | 65 | 45 | 85 |\n| Cancer & Cancer | 88 | 90 | 85 |\n| Cancer & Leo | 53 | 45 | 60 |\n| Cancer & Virgo | 70 | 80 | 60 |\n| Cancer & Libra | 65 | 45 | 85 |\n| Cancer & Scorpio | 75 | 90 | 60 |\n| Cancer & Sagittarius | 53 | 45 | 60 |\n| Cancer & Capricorn | 83 | 80 | 85 |\n| Cancer & Aquarius | 53 | 45 | 60 |\n| Cancer & Pisces | 75 | 90 | 60 |\n| Leo & Leo | 88 | 90 | 85 |\n| Leo & Virgo | 55 | 50 | 60 |\n| Leo & Libra | 70 | 80 | 60 |\n| Leo & Scorpio | 65 | 45 | 85 |\n| Leo & Sagittarius | 75 | 90 | 60 |\n| Leo & Capricorn | 55 | 50 | 60 |\n| Leo & Aquarius | 83 | 80 | 85 |\n| Leo & Pisces | 53 | 45 | 60 |\n| Virgo & Virgo | 88 | 90 | 85 |\n| Virgo & Libra | 55 | 50 | 60 |\n| Virgo & Scorpio | 70 | 80 | 60 |\n| Virgo & Sagittarius | 55 | 50 | 60 |\n| Virgo & Capricorn | 75 | 90 | 60 |\n| Virgo & Aquarius | 68 | 50 | 85 |\n| Virgo & Pisces | 83 | 80 | 85 |\n| Libra & Libra | 88 | 90 | 85 |\n| Libra & Scorpio | 53 | 45 | 60 |\n| Libra & Sagittarius | 70 | 80 | 60 |\n| Libra & Capricorn | 55 | 50 | 60 |\n| Libra & Aquarius | 75 | 90 | 60 |\n| Libra & Pisces | 65 | 45 | 85 |\n| Scorpio & Scorpio | 88 | 90 | 85 |\n| Scorpio & Sagittarius | 53 | 45 | 60 |\n| Scorpio & Capricorn | 70 | 80 | 60 |\n| Scorpio & Aquarius | 65 | 45 | 85 |\n| Scorpio & Pisces | 75 | 90 | 60 |\n| Sagittarius & Sagittarius | 88 | 90 | 85 |\n| Sagittarius & Capricorn | 55 | 50 | 60 |\n| Sagittarius & Aquarius | 70 | 80 | 60 |\n| Sagittarius & Pisces | 53 | 45 | 60 |\n| Capricorn & Capricorn | 88 | 90 | 85 |\n| Capricorn & Aquarius | 55 | 50 | 60 |\n| Capricorn & Pisces | 70 | 80 | 60 |\n| Aquarius & Aquarius | 88 | 90 | 85 |\n| Aquarius & Pisces | 53 | 45 | 60 |\n| Pisces & Pisces | 88 | 90 | 85 |"
+    },
+    {
+      "id": "how-to-read",
+      "title": "How to read the chart",
+      "body": "Three columns, three different questions. The overall score is the headline answer, but the two sub-scores tell you *why* a pair lands where it does.",
+      "items": [
+        {
+          "title": "The overall score",
+          "body": "A number out of 100 that blends the two sub-scores below. Higher means the classical sun-sign rules see more natural agreement; lower means more friction to work around."
+        },
+        {
+          "title": "The element sub-score",
+          "body": "How the four elements pair up: fire (Aries, Leo, Sagittarius), earth (Taurus, Virgo, Capricorn), air (Gemini, Libra, Aquarius) and water (Cancer, Scorpio, Pisces). Same elements score highest, fire-with-air and earth-with-water score well, and the cross combinations — fire with earth or water, air with earth or water — score lower."
+        },
+        {
+          "title": "The pace (modality) sub-score",
+          "body": "How the three modalities pair up: cardinal signs start things, fixed signs hold course, mutable signs adapt. Two signs of the same modality move at a matching rhythm; mixed modalities pull at different speeds, and the sub-score reflects that."
+        }
+      ]
+    },
+    {
+      "id": "strongest",
+      "title": "Strongest pairings at a glance",
+      "body": "Reading the chart for its highs, three tiers stand out.",
+      "items": [
+        {
+          "title": "Same-sign pairs (88)",
+          "body": "Each sign with itself — Aries & Aries through Pisces & Pisces — tops the chart: identical element, identical pace."
+        },
+        {
+          "title": "Same modality, matched elements (83)",
+          "body": "Fire–air pairs like Aries & Libra, Cancer–earth pairs like Cancer & Capricorn, and their neighbours across the chart: high element score and matching rhythm."
+        },
+        {
+          "title": "Same element, different pace (75)",
+          "body": "Two fire signs, two earth signs and so on — Aries & Leo, Taurus & Virgo, Gemini & Aquarius — share a temperament even when their tempo differs."
+        }
+      ]
+    },
+    {
+      "id": "hardest",
+      "title": "The hardest pairings",
+      "body": "The lowest rows in the chart are the fire–water and air–water pairs with mixed modality: Aries & Scorpio, Gemini & Cancer, Cancer & Leo, Scorpio & Sagittarius, Aquarius & Pisces and their kin, each at 53. Read these as friction to manage, not verdicts — a low score names where the friction lives (different temperament, different tempo), which is exactly the part a couple can work on consciously."
+    },
+    {
+      "id": "why-elements",
+      "title": "Why element pairs score differently",
+      "body": "The element sub-score follows one plain-language rule set. Signs of the same element share a temperament, so they score highest. Fire and air feed each other — spark and oxygen — so they score well together. Earth and water likewise support one another: ground for feeling, feeling for the ground. The remaining crossings (fire–earth, fire–water, air–earth, air–water) have no such natural exchange, so they score lower. That is the whole logic; every element number in the chart above comes from it."
+    },
+    {
+      "id": "pace-score",
+      "title": "What the pace (modality) score adds",
+      "body": "Element says *what* two people are like; pace says *how they run their days*. Cardinal signs (Aries, Cancer, Libra, Capricorn) initiate; fixed signs (Taurus, Leo, Scorpio, Aquarius) hold steady; mutable signs (Gemini, Virgo, Sagittarius, Pisces) flex. Two signs of the same modality score 85 on pace because they keep the same tempo — two initiators, or two steady-keepers, or two adapters. Mixed-modality pairs score 60: not a conflict, but a rhythm gap, which is why a high element score can be dragged down (or a low one lifted) by this column."
+    },
+    {
+      "id": "your-match",
+      "title": "From the chart to your own match",
+      "body": "The chart answers \"how do these two signs compare in general.\" For a specific answer about your pair — a score, a one-line verdict and a per-dimension read — use the [homepage calculator](/): pick two signs or enter both birthdays and it computes from the same table you just read, free, with no sign-up."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why do other sites show different scores for the same pair?",
+      "answer": "There is no single industry standard — most sites weight element, modality, aspects and house lore differently, and many publish a score without showing how it was made. This chart shows its full rules table, so you can check every number against it."
+    },
+    {
+      "question": "Is the chart and the calculator free?",
+      "answer": "Yes — every pair in the chart and every calculation on the homepage is free, with no sign-up and no usage limits."
+    },
+    {
+      "question": "Does a low score mean the relationship is doomed?",
+      "answer": "No. The chart is entertainment built on classical sun-sign rules. A low score describes where two temperaments differ — useful to know, not a prediction."
+    }
+  ]
+}

@@ -38,7 +38,7 @@
     {
       "id": "how-it-works",
       "title": "How the score is built",
-      "body": "The calculator looks up one of 78 unordered Sun-sign pairs in Fatesight's published rule table. The overall score is the rounded average of its element-pairing score and everyday-pace score. Wheel angles are shown as context and do not affect the number. [Dataset attribution](https://huggingface.co/datasets/fatesight/sun-sign-compatibility).",
+      "body": "The calculator looks up one of 78 unordered Sun-sign pairs in Fatesight's published rule table. The overall score is the rounded average of its element-pairing score and everyday-pace score. Wheel angles are shown as context and do not affect the number. [Dataset attribution](https://huggingface.co/datasets/fatesight/sun-sign-compatibility). The whole table is laid out pair by pair on our [compatibility chart](/compatibility/).",
       "steps": [
         {
           "title": "Score the element pairing",
