@@ -229,16 +229,11 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
       .slice(0, 3);
 
   const run = () => {
-    if (latest.current.busy) return;
     if (mode === "own-sign") {
       if (!own) return;
-      setBusy(true);
+      setSingle({ sign: own, best: topFor(own) });
+      setResult(null);
       setNotice(null);
-      timer.current = window.setTimeout(() => {
-        setSingle({ sign: own, best: topFor(own) });
-        setResult(null);
-        setBusy(false);
-      }, 420);
       return;
     }
     if (!latest.current.a || !latest.current.b) {
@@ -247,24 +242,16 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
         : mode === "two-birthdays" && derivedB && !derivedA ? derivedB
         : null;
       if (!only) return;
-      setBusy(true);
+      setSingle({ sign: only.id, best: topFor(only.id) });
+      setResult(null);
       setNotice(null);
-      timer.current = window.setTimeout(() => {
-        setSingle({ sign: only.id, best: topFor(only.id) });
-        setResult(null);
-        setBusy(false);
-      }, 420);
       return;
     }
-    setBusy(true);
+    const pair = computePair(latest.current.a, latest.current.b);
     setNotice(null);
-    timer.current = window.setTimeout(() => {
-      const pair = computePair(latest.current.a, latest.current.b);
-      if (!pair) { setResult(null); setBusy(false); return; }
-      setSingle(null);
-      setBusy(false);
-      setResult(pair);
-    }, 420);
+    if (!pair) { setResult(null); return; }
+    setSingle(null);
+    setResult(pair);
   };
 
   // After the first result the tool re-scores in place as either input changes.
