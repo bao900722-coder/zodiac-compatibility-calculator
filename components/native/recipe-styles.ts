@@ -159,6 +159,10 @@ select:hover,input[type='text']:hover,input[type='number']:hover,input[type='dat
 .home-ctas{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;margin:20px 0 0;padding:0 24px}
 .home-ctas a{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:8px 2px}
 .home-ctas a:hover{color:var(--accent-bright)}
+.home-ctas a.ss-primary{display:inline-flex;align-items:center;background:var(--accent);color:var(--on-accent);text-decoration:none;border-radius:999px;min-height:48px;padding:0 28px}
+.home-ctas a.ss-primary:hover{background:var(--accent-bright);color:var(--on-accent)}
+.home-ctas a.ss-primary:active{background:#C89A34}
+.home-ctas a.ss-primary:focus-visible{outline:3px solid var(--text);outline-offset:2px}
 .home-cta-disabled{display:grid;justify-items:center;gap:7px}
 .home-ctas button.ss-primary:disabled{background:#4E6B6E;color:var(--on-accent);cursor:not-allowed;opacity:.9}
 .home-cta-hint{max-width:280px;color:var(--text-muted);font-size:13px;line-height:1.45}
