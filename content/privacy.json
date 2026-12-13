@@ -1,43 +1,67 @@
 {
-  "title": "Privacy policy",
-  "description": "What the Zodiac Compatibility Calculator stores and does not store: the free score runs on your device, and no paid reports are currently available.",
-  "h1": "Privacy policy",
-  "heroText": "Last updated: December 2026. This page explains the current data practices for the free score and messages sent through the contact form.",
-  "ctas": [],
+  "title": "Privacy Policy — Zodiac Compatibility Calculator",
+  "description": "How the Zodiac Compatibility Calculator handles data: what the calculator stores, what it never collects, and how to ask us to delete anything.",
+  "h1": "Privacy Policy",
+  "heroText": "This site runs calculators that work on numbers you type in, and it keeps data collection to what the site needs to function. This page states what we collect, what we never collect, and how to reach us about it.",
+  "ctas": [
+    {
+      "label": "Back to the calculator",
+      "href": "/",
+      "primary": false
+    }
+  ],
   "sections": [
     {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as which calculation ran and whether it succeeded), never the signs, names, birthdays or any other input you enter, and never the result it produced."
+      "id": "what-we-collect",
+      "title": "What we collect",
+      "body": "Using the calculators requires no account and no sign-up. When you send a message through the form on our [contact page](/contact/), we receive what you typed there so we can reply.",
+      "items": [
+        {
+          "title": "Calculator inputs",
+          "body": "Sign selections and birth dates are processed to produce your result. We do not build profiles from them and we do not sell them."
+        },
+        {
+          "title": "Basic technical logs",
+          "body": "Like most websites, our hosting may record standard request logs such as IP address and page requested, used for security and traffic counting only."
+        }
+      ]
     },
     {
-      "id": "free-score",
-      "title": "The free score",
-      "body": "The compatibility score is calculated on your own device, in your browser. The signs you enter never leave your device, and no file is uploaded."
+      "id": "what-we-dont-do",
+      "title": "What we do not do",
+      "body": "Three boundaries we hold to, stated plainly.",
+      "items": [
+        {
+          "title": "No accounts, no tracking profiles",
+          "body": "We do not require registration and we do not stitch your visits into a profile."
+        },
+        {
+          "title": "No selling of data",
+          "body": "We do not sell or rent visitor data. There is no list to sell, because the calculators run without one."
+        },
+        {
+          "title": "No advertising cookies",
+          "body": "We use no advertising cookies. Our [cookies page](/cookies/) details the analytics we do run, if any."
+        }
+      ]
     },
     {
-      "id": "paid-reports",
-      "title": "Reports not yet available",
-      "body": "No paid synastry report or checkout is currently available. The report pages explain the information a future report may require. Do not send birth details by email; a secure, documented flow must be in place before any such information is collected."
-    },
-    {
-      "id": "payments",
-      "title": "Payments",
-      "body": "This site is not currently accepting payments and does not collect card details. If a report becomes available, this policy will be updated to name the payment provider and explain what is shared before checkout opens."
-    },
-    {
-      "id": "contact-data",
-      "title": "Messages you send",
-      "body": "We keep the messages you send through the contact form only as long as it takes to answer them and settle any follow-up."
-    },
-    {
-      "id": "choices",
-      "title": "Your choices",
-      "body": "You can ask us to delete data you have given us by writing through the [contact form](/contact/). We confirm by reply."
+      "id": "your-rights",
+      "title": "Your choices and requests",
+      "body": "You can use the site without giving us anything. If you have written to us and want that message deleted, send a deletion request through the contact form from the same address and we will remove it. Questions about this policy go through the same form."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@type": "Article",
+    "headline": "Privacy Policy",
+    "author": {
+      "@type": "Organization",
+      "name": "Zodiac Compatibility Calculator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Zodiac Compatibility Calculator"
+    }
   }
 }

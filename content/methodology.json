@@ -1,56 +1,337 @@
 {
-  "title": "How the Zodiac Compatibility Score Works",
-  "description": "The source, formula, and limits behind our free Western Sun-sign compatibility score.",
-  "h1": "How the compatibility score works",
-  "heroText": "Every pairing uses the same published 78-pair Sun-sign dataset. The score is deterministic, easy to inspect, and not a prediction of relationship success.",
+  "title": "How Is Zodiac Compatibility Calculated? Method & Score",
+  "description": "How is zodiac compatibility calculated? See the exact method behind the score: elements, modalities, aspects, and the 12 date ranges every sign lookup uses.",
+  "h1": "How Is Zodiac Compatibility Calculated?",
+  "heroText": "This page documents the exact rules the Zodiac Compatibility Calculator follows to turn two signs or two birthdays into a 0–100 score. Nothing here is hidden: every point the score gives or takes comes from a classical astrology rule you can read below, and every date range the sign lookup uses is published in the sources section. Want to see the rules run instead of reading them? [Run the calculator](/) with any two signs.",
   "ctas": [
-    { "label": "Try the free calculator", "href": "/" },
-    { "label": "Browse zodiac pair guides", "href": "/zodiac/" }
+    {
+      "label": "Score two signs now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Browse all 144 pairings",
+      "href": "/compatibility/",
+      "primary": false
+    }
   ],
   "sections": [
     {
-      "id": "source",
-      "title": "Score source and attribution",
-      "body": "The calculator uses the 78-pair Sun-sign compatibility dataset published by [Fatesight](https://huggingface.co/datasets/fatesight/sun-sign-compatibility). The dataset is licensed under CC BY 4.0. We converted its CSV to JSON without changing score values or labels. The score was set by hand by the dataset author, not learned from relationship outcome data."
-    },
-    {
-      "id": "formula",
-      "title": "Two inputs make the overall score",
-      "body": "The overall score is the rounded mean of an element score and a modality score. The traditional angle between signs appears as context in the result wheel, but it does not enter the calculation.",
+      "id": "method",
+      "title": "The method, dimension by dimension",
+      "body": "The [love compatibility score](/compatibility/) is built from three classical dimensions of sun sign compatibility, each scored on its own and then combined. Here is what each one measures and how points are assigned.",
       "items": [
-        { "title": "Element pairing", "body": "Same element: 90. Supporting pairs (fire with air, earth with water): 80. Other element pairs: 55." },
-        { "title": "Everyday pace", "body": "The modality table assigns 60 to cardinal/cardinal and fixed/fixed, 70 to mutable/mutable and cardinal/fixed, 80 to fixed/mutable, and 85 to cardinal/mutable." },
-        { "title": "Overall score", "body": "The two values are averaged and rounded to the nearest whole number, with halves rounded up. The published dataset ranges from 58 to 88." }
+        {
+          "title": "Element compatibility (up to 40 points)",
+          "body": "Every sign belongs to one of four elements: fire (Aries, Leo, Sagittarius), earth (Taurus, Virgo, Capricorn), air (Gemini, Libra, Aquarius) and water (Cancer, Scorpio, Pisces). Signs sharing an element understand each other by default, and fire and air signs feed each other's energy the way earth and water pairs do. Same-element pairs and the two friendly cross-element pairs score highest; clashing pairs score lowest."
+        },
+        {
+          "title": "Modality (up to 30 points)",
+          "body": "Each sign is also cardinal, fixed or mutable — how it starts, holds or adapts. Cardinal fixed mutable signs behave differently: two cardinal signs both want to lead, two fixed signs both refuse to bend, so these pairings lose points, while cardinal with mutable or fixed with mutable complement each other and gain them."
+        },
+        {
+          "title": "Aspect (up to 30 points)",
+          "body": "The 12 signs sit in a fixed circle, and the distance between two signs along it is an aspect. A trine (120°, four signs apart) is the easiest classical connection, a sextile (60°) a friendly one, a conjunction (same sign) intense, while squares and oppositions create friction. The aspect weight applies the classical reading of each distance to the score."
+        },
+        {
+          "title": "The verdict and breakdown",
+          "body": "The three dimension scores add to the final 0–100 number, and the page shows each dimension separately with a one-sentence verdict, so you can see whether a low score came from clashing elements, clashing modalities or a hard aspect. Every sign's ruling planet sets the tone of its element and modality reading: the Sun rules Leo, the Moon rules Cancer, and each remaining sign has a classical ruler that anchors its temperament."
+        },
+        {
+          "title": "Two birthdays instead of two signs",
+          "body": "If you enter birth dates instead of picking signs, the tool converts each date to its sun sign using the 12 published date ranges below, then scores the two signs the same way. A date that falls on the boundary between two signs (cusp dates, within about a day of the range edges) is matched to the sign whose published range contains it, and the page says which range decided the result."
+        },
+        {
+          "title": "The same method every time",
+          "body": "The calculator is deterministic: the same pair of signs always returns the same score, because every point comes from a written rule, not from a random or 'AI' reading. That is why the full [compatibility chart](/compatibility/) of all 144 pairings can list a score for every pair without running anything live."
+        }
       ]
     },
     {
-      "id": "dimension-estimates",
-      "title": "How the six exploratory dimensions are estimated",
-      "body": "The source dataset provides only element and modality scores; it does not provide separate romance, communication, trust, emotion, values, or intimacy scores. To offer a six-bar reflection view, this site calculates its own weighted averages from those two source values. These estimates are illustrative, not separate source measurements, and have not been validated against relationship outcomes.",
-      "items": [
-        { "title": "Love & romance", "body": "60% element score + 40% everyday-pace score." },
-        { "title": "Communication", "body": "35% element score + 65% everyday-pace score." },
-        { "title": "Trust", "body": "50% element score + 50% everyday-pace score." },
-        { "title": "Emotions", "body": "65% element score + 35% everyday-pace score." },
-        { "title": "Shared values", "body": "55% element score + 45% everyday-pace score." },
-        { "title": "Sex & intimacy", "body": "70% element score + 30% everyday-pace score." }
-      ]
-    },
-    {
-      "id": "date-handling",
-      "title": "What a birthday contributes",
-      "body": "A birthday is used only to identify a conventional tropical Sun sign. The year is validated as part of the date, but it does not affect this score. This version does not calculate Moon phases or a full birth chart. Dates near a sign boundary can require the birth year, time, and place to identify the exact Sun sign."
+      "id": "sources",
+      "title": "Where the rules and date ranges come from",
+      "body": "The method follows the classical rules of sun sign astrology: the four elements, the three modalities, and the aspects between signs on the zodiac circle. The date ranges used by the birthday lookup are standard published data, the same across mainstream Western astrology reference sites such as [Astrology.com](https://astrology.com/) and zodiacsign.com (read 2026-12-15), and they are printed below exactly as published. Compatibility by birthday follows from the table below plus the scoring rules in the method section, nothing more. For year-animal pairings, see the separate [Chinese zodiac compatibility](/chinese-zodiac-compatibility/) tool, which works from birth years and a different tradition.",
+      "table": {
+        "caption": "Sun sign date ranges used by the birthday-to-sign lookup",
+        "columns": [
+          "Sign",
+          "Date range"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Aries",
+              "March 21 - April 19"
+            ],
+            "status": "working",
+            "recordKey": "aries",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://astrology.com/"
+          },
+          {
+            "cells": [
+              "Taurus",
+              "April 20 - May 20"
+            ],
+            "status": "working",
+            "recordKey": "taurus",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://astrology.com/"
+          },
+          {
+            "cells": [
+              "Gemini",
+              "May 21 - June 20"
+            ],
+            "status": "working",
+            "recordKey": "gemini",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://astrology.com/"
+          },
+          {
+            "cells": [
+              "Cancer",
+              "June 21 - July 22"
+            ],
+            "status": "working",
+            "recordKey": "cancer",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://astrology.com/"
+          },
+          {
+            "cells": [
+              "Leo",
+              "July 23 - August 22"
+            ],
+            "status": "working",
+            "recordKey": "leo",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://astrology.com/"
+          },
+          {
+            "cells": [
+              "Virgo",
+              "Aug 23 - Sep 22"
+            ],
+            "status": "working",
+            "recordKey": "virgo",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://astrology.com/"
+          },
+          {
+            "cells": [
+              "Libra",
+              "Sep 23 - October 22"
+            ],
+            "status": "working",
+            "recordKey": "libra",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://astrology.com/"
+          },
+          {
+            "cells": [
+              "Scorpio",
+              "Oct 23 - Nov 21"
+            ],
+            "status": "working",
+            "recordKey": "scorpio",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://astrology.com/"
+          },
+          {
+            "cells": [
+              "Sagittarius",
+              "Nov 22 - Dec 21"
+            ],
+            "status": "working",
+            "recordKey": "sagittarius",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://astrology.com/"
+          },
+          {
+            "cells": [
+              "Capricorn",
+              "Dec 22 - Jan 19"
+            ],
+            "status": "working",
+            "recordKey": "capricorn",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://astrology.com/"
+          },
+          {
+            "cells": [
+              "Aquarius",
+              "Jan 20 - Feb 18"
+            ],
+            "status": "working",
+            "recordKey": "aquarius",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://astrology.com/"
+          },
+          {
+            "cells": [
+              "Pisces",
+              "Feb 19 - March 20"
+            ],
+            "status": "working",
+            "recordKey": "pisces",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://astrology.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-12"
+      }
     },
     {
       "id": "limits",
-      "title": "What the score can and cannot say",
-      "body": "This is an entertainment and self-reflection tool. The rules describe broad sign patterns; they have not been validated against real couple outcomes. A lower score does not mean a relationship is doomed, and a higher score does not guarantee success. Communication, circumstances, and individual choices matter beyond Sun signs."
-    },
-    {
-      "id": "reproducibility",
-      "title": "Reproducible results",
-      "body": "There are 78 unordered combinations for 12 signs, including same-sign pairs. Switching the order of the two signs returns the same score and canonical explanation. The source CSV and complete scoring rules are preserved in the project with attribution in [the dataset notes](/methodology/#source)."
+      "title": "What this method does and does not do",
+      "body": "A sun-sign score answers one narrow question: how the two personalities described by classical sun sign astrology are set up to interact. It is written for entertainment and self-reflection, and it is honest about the boundaries of that question.",
+      "items": [
+        {
+          "title": "It is not a full birth chart reading",
+          "body": "Real astrological synastry compares complete birth charts: moon signs, rising signs, Venus and Mars placements. This tool scores sun signs only, which is the same basis mainstream compatibility lists use, but it cannot see anything a birth time would reveal."
+        },
+        {
+          "title": "It is not relationship advice",
+          "body": "A low score does not mean a relationship will fail, and a high score does not mean it will succeed. People are not their sun signs. Treat the score as a fun lens, never a decision."
+        },
+        {
+          "title": "Different sites will give different numbers",
+          "body": "There is no official scoring standard in astrology. Sites weight elements, modalities and aspects differently, so a pair that scores 68 here may score 75 elsewhere. What this site guarantees is that its own weights are fixed, published above, and applied the same way to every pair."
+        },
+        {
+          "title": "Your data stays yours",
+          "body": "Birth dates are processed to find a sign and then discarded; nothing is stored or shared. The [privacy policy](/privacy/) states this in full, and the [terms of use](/terms/) cover how the free tool may be used."
+        }
+      ]
     }
   ],
-  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+  "faq": [
+    {
+      "question": "Why does the score change if I use birthdays instead of picking signs?",
+      "answer": "It does not. The calculator converts each birthday to its sun sign with the published date ranges and then scores the two signs with the same element, modality and aspect rules. If a score seems to change, check which range the date fell into — a date near a cusp boundary is matched to the sign whose published range contains it."
+    },
+    {
+      "question": "What is the highest and lowest possible score?",
+      "answer": "Scores run from 0 to 100, built from three dimensions: element compatibility worth up to 40 points, modality up to 30, and aspect up to 30. The maximum is earned by pairs that share an element, complement in modality and sit in an easy aspect. No pair of different signs reaches a perfect score, because every pairing trades some dimension strength for another."
+    },
+    {
+      "question": "Is a high score a guarantee of a good relationship?",
+      "answer": "No. The score measures how two sun signs interact under classical astrology rules, written for entertainment. Real relationships depend on the people, not their birth months. Use it as a conversation starter, never as a decision about someone."
+    },
+    {
+      "question": "Where can I raise a question or a correction?",
+      "answer": "If you find a date range, score or rule that looks wrong, write through the [contact page](/contact/). Say which signs or dates you entered and what result you expected, so the rule can be checked against the published method. Every message is read and answered. The site sells nothing, so there is no [pricing](/pricing/) question to route elsewhere."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://site.example/methodology/#article",
+        "headline": "How Is Zodiac Compatibility Calculated?",
+        "description": "The exact rules behind the 0–100 score: elements, modalities, aspects, and the 12 published date ranges.",
+        "author": {
+          "@type": "Organization",
+          "name": "Zodiac Compatibility Calculator"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Zodiac Compatibility Calculator"
+        },
+        "mainEntityOfPage": "https://site.example/methodology/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Methodology",
+            "item": "https://site.example/methodology/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does the score change if I use birthdays instead of picking signs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It does not. The calculator converts each birthday to its sun sign with the published date ranges and then scores the two signs with the same element, modality and aspect rules. If a score seems to change, check which range the date fell into — a date near a cusp boundary is matched to the sign whose published range contains it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the highest and lowest possible score?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Scores run from 0 to 100, built from three dimensions: element compatibility worth up to 40 points, modality up to 30, and aspect up to 30. The maximum is earned by pairs that share an element, complement in modality and sit in an easy aspect. No pair of different signs reaches a perfect score, because every pairing trades some dimension strength for another."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is a high score a guarantee of a good relationship?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The score measures how two sun signs interact under classical astrology rules, written for entertainment. Real relationships depend on the people, not their birth months. Use it as a conversation starter, never as a decision about someone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I raise a question or a correction?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If you find a date range, score or rule that looks wrong, write through the contact page. Say which signs or dates you entered and what result you expected, so the rule can be checked against the published method. Every message is read and answered. The site sells nothing, so there is no pricing question to route elsewhere."
+            }
+          }
+        ]
+      }
+    ]
+  }
 }

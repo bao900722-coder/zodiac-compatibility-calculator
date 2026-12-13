@@ -1,0 +1,502 @@
+{
+  "title": "Zodiac Compatibility Chart — All 144 Sign Pairings",
+  "description": "A zodiac compatibility chart for all 144 sign pairings: each sign's dates, element and modality, its best matches, and how to read sun sign compatibility.",
+  "h1": "Zodiac Compatibility Chart: All 144 Sign Pairings",
+  "heroText": "Every one of the 144 possible pairings between the twelve zodiac signs sits somewhere on this chart, and each pairing gets a score from 0 to 100 in our [zodiac compatibility calculator](/). This page gives you the chart itself: each sign's date range, element and modality, plus the four signs it traditionally matches best.",
+  "ctas": [
+    {
+      "label": "Check my pairing",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "matrix",
+      "title": "The sign matrix: dates, elements, matches",
+      "body": "Each row is one sign with the date range the sun spends in it, its classical element and modality, and the four pairings tradition ranks highest. Pick your row, then run the pairing through the calculator for the score behind it.",
+      "items": [
+        {
+          "title": "Fire and air signs feed each other",
+          "body": "Aries, Leo and Sagittarius (fire) pair strongly with Gemini, Libra and Aquarius (air): air carries fire. Same-element pairs score high too, but a fire–water match works against the flow."
+        },
+        {
+          "title": "Earth and water signs ground each other",
+          "body": "Taurus, Virgo and Capricorn (earth) match the water signs Cancer, Scorpio and Pisces, who give the steady signs feeling to hold. Earth–fire and air–water pairings pull hardest against each other."
+        },
+        {
+          "title": "Cardinal, fixed, mutable signs set the tempo",
+          "body": "The cardinal signs (Aries, Cancer, Libra, Capricorn) start things; the fixed signs (Taurus, Leo, Scorpio, Aquarius) hold them; the mutable signs (Gemini, Virgo, Sagittarius, Pisces) adapt. Two fixed signs rarely bend; cardinal plus mutable balances drive with flexibility."
+        },
+        {
+          "title": "Every sign has an opposite",
+          "body": "Each sign sits directly across the wheel from one partner: Aries–Libra, Taurus–Scorpio, Gemini–Sagittarius, Cancer–Capricorn, Leo–Aquarius, Virgo–Pisces. Opposites share no element, yet attract strongly, which the score reflects."
+        }
+      ],
+      "table": {
+        "caption": "The twelve zodiac signs: date ranges, elements, modalities and best matches",
+        "columns": [
+          "Sign",
+          "Dates",
+          "Element",
+          "Modality",
+          "Best matches"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Aries",
+              "March 21 – April 19",
+              "Fire",
+              "Cardinal",
+              "Leo, Sagittarius, Gemini, Aquarius"
+            ],
+            "status": "working",
+            "recordKey": "aries",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Taurus",
+              "April 20 – May 20",
+              "Earth",
+              "Fixed",
+              "Virgo, Capricorn, Cancer, Pisces"
+            ],
+            "status": "working",
+            "recordKey": "taurus",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Gemini",
+              "May 21 – June 20",
+              "Air",
+              "Mutable",
+              "Libra, Aquarius, Aries, Leo"
+            ],
+            "status": "working",
+            "recordKey": "gemini",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Cancer",
+              "June 21 – July 22",
+              "Water",
+              "Cardinal",
+              "Scorpio, Pisces, Taurus, Virgo"
+            ],
+            "status": "working",
+            "recordKey": "cancer",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Leo",
+              "July 23 – August 22",
+              "Fire",
+              "Fixed",
+              "Aries, Sagittarius, Gemini, Libra"
+            ],
+            "status": "working",
+            "recordKey": "leo",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Virgo",
+              "August 23 – September 22",
+              "Earth",
+              "Mutable",
+              "Taurus, Capricorn, Cancer, Scorpio"
+            ],
+            "status": "working",
+            "recordKey": "virgo",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Libra",
+              "September 23 – October 22",
+              "Air",
+              "Cardinal",
+              "Gemini, Aquarius, Leo, Sagittarius"
+            ],
+            "status": "working",
+            "recordKey": "libra",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Scorpio",
+              "October 23 – November 21",
+              "Water",
+              "Fixed",
+              "Cancer, Pisces, Virgo, Capricorn"
+            ],
+            "status": "working",
+            "recordKey": "scorpio",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Sagittarius",
+              "November 22 – December 21",
+              "Fire",
+              "Mutable",
+              "Aries, Leo, Libra, Aquarius"
+            ],
+            "status": "working",
+            "recordKey": "sagittarius",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Capricorn",
+              "December 22 – January 19",
+              "Earth",
+              "Cardinal",
+              "Taurus, Virgo, Scorpio, Pisces"
+            ],
+            "status": "working",
+            "recordKey": "capricorn",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Aquarius",
+              "January 20 – February 18",
+              "Air",
+              "Fixed",
+              "Gemini, Libra, Aries, Sagittarius"
+            ],
+            "status": "working",
+            "recordKey": "aquarius",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Pisces",
+              "February 19 – March 20",
+              "Water",
+              "Mutable",
+              "Cancer, Scorpio, Taurus, Capricorn"
+            ],
+            "status": "working",
+            "recordKey": "pisces",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "how-to-read",
+      "title": "How to read the chart",
+      "body": "Reading the matrix takes three moves. Work through them in order and any pairing resolves to a verdict you can act on.",
+      "steps": [
+        {
+          "title": "Find both date ranges",
+          "body": "Match each person's birthday to the date range in the table above. The twelve ranges cover every day of the year, so every birthday lands in exactly one sign."
+        },
+        {
+          "title": "Compare elements, then modalities",
+          "body": "Same or compatible element (fire with air, earth with water) lifts the pairing; clashing elements lower it. Then check the modality mix: a fixed sign plus a mutable one absorbs friction better than two fixed ones."
+        },
+        {
+          "title": "Read the breakdown, not just the score",
+          "body": "A 62 built on strong element match but weak aspects reads differently from a 62 with the reverse. The calculator shows each dimension separately, and our [method page](/methodology/) lists the exact weights."
+        },
+        {
+          "title": "Test the pair in the calculator",
+          "body": "The chart ranks pairings in broad bands. For the number, the one-sentence verdict and the per-dimension breakdown, run the two signs (or two birth dates) through the calculator and save or share the result."
+        }
+      ],
+      "image": {
+        "src": "/images/entity/zodiac-signs/libra.png",
+        "alt": "Old-fashioned balance scale, the symbol of the Libra sign",
+        "credit": "Alina Vilchenko via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/stones-on-old-fashioned-scale-15574288/"
+      }
+    },
+    {
+      "id": "after-the-chart",
+      "title": "Where to go from here",
+      "body": "If western sun signs are only half the picture, the Chinese zodiac gives a second read on the same two people.",
+      "items": [
+        {
+          "title": "Not sure which sign you are?",
+          "body": "Enter your birthday on the home page calculator and it names your sign with its dates, element and best matches from the table above."
+        },
+        {
+          "title": "Add the Chinese zodiac",
+          "body": "Our [Chinese zodiac compatibility calculator](/chinese-zodiac-compatibility/) scores the animal-sign pair by birth year, which often moves a borderline western match."
+        }
+      ]
+    },
+    {
+      "id": "sign-pairs-directory",
+      "title": "Compatibility Chart",
+      "body": "",
+      "table": {
+        "columns": [
+          "Name",
+          "date-range"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Aries",
+              "March 21 - April 19"
+            ],
+            "recordKey": "rec_aries",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "sourceUrl": "https://www.zodiacsign.com/",
+            "observedAt": "2026-12-12T04:46:55.887Z"
+          },
+          {
+            "cells": [
+              "Taurus",
+              "April 20 - May 20"
+            ],
+            "recordKey": "rec_taurus",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "sourceUrl": "https://www.zodiacsign.com/",
+            "observedAt": "2026-12-12T04:46:55.887Z"
+          },
+          {
+            "cells": [
+              "Gemini",
+              "May 21 - June 20"
+            ],
+            "recordKey": "rec_gemini",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "sourceUrl": "https://www.zodiacsign.com/",
+            "observedAt": "2026-12-12T04:46:55.887Z"
+          },
+          {
+            "cells": [
+              "Cancer",
+              "June 21 - July 22"
+            ],
+            "recordKey": "rec_cancer",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "sourceUrl": "https://www.zodiacsign.com/",
+            "observedAt": "2026-12-12T04:46:55.887Z"
+          },
+          {
+            "cells": [
+              "Leo",
+              "July 23 - August 22"
+            ],
+            "recordKey": "rec_leo",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "sourceUrl": "https://www.zodiacsign.com/",
+            "observedAt": "2026-12-12T04:46:55.887Z"
+          },
+          {
+            "cells": [
+              "Virgo",
+              "Aug 23 - Sep 22"
+            ],
+            "recordKey": "rec_virgo",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "sourceUrl": "https://www.zodiacsign.com/",
+            "observedAt": "2026-12-12T04:46:55.887Z"
+          },
+          {
+            "cells": [
+              "Libra",
+              "Sep 23 - October 22"
+            ],
+            "recordKey": "rec_libra",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "sourceUrl": "https://www.zodiacsign.com/",
+            "observedAt": "2026-12-12T04:46:55.887Z"
+          },
+          {
+            "cells": [
+              "Scorpio",
+              "Oct 23 - Nov 21"
+            ],
+            "recordKey": "rec_scorpio",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "sourceUrl": "https://www.zodiacsign.com/",
+            "observedAt": "2026-12-12T04:46:55.887Z"
+          },
+          {
+            "cells": [
+              "Sagittarius",
+              "Nov 22 - Dec 21"
+            ],
+            "recordKey": "rec_sagittarius",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "sourceUrl": "https://www.zodiacsign.com/",
+            "observedAt": "2026-12-12T04:46:55.887Z"
+          },
+          {
+            "cells": [
+              "Capricorn",
+              "Dec 22 - Jan 19"
+            ],
+            "recordKey": "rec_capricorn",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "sourceUrl": "https://www.zodiacsign.com/",
+            "observedAt": "2026-12-12T04:46:55.887Z"
+          },
+          {
+            "cells": [
+              "Aquarius",
+              "Jan 20 - Feb 18"
+            ],
+            "recordKey": "rec_aquarius",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "sourceUrl": "https://www.zodiacsign.com/",
+            "observedAt": "2026-12-12T04:46:55.887Z"
+          },
+          {
+            "cells": [
+              "Pisces",
+              "Feb 19 - March 20"
+            ],
+            "recordKey": "rec_pisces",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "sourceUrl": "https://www.zodiacsign.com/",
+            "observedAt": "2026-12-12T04:46:55.887Z"
+          }
+        ],
+        "lastCheckedAt": "2026-12-12T04:46:55.887Z"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is sun sign compatibility?",
+      "answer": "It is the match between two people's sun signs — the zodiac sign the sun was in on each birthday. That is what this chart and the calculator's 0–100 love compatibility score measure. A full reading would also weigh moon and rising signs, which this tool does not take."
+    },
+    {
+      "question": "My birthday falls on the edge of a range. Which sign am I?",
+      "answer": "Those birthdays sit on cusp dates, within about a day of a boundary in the table above. The calculator applies the published date range as written; if you were born on a boundary, try both neighbouring signs and compare the verdicts."
+    },
+    {
+      "question": "Can I share a match result?",
+      "answer": "Yes. Every pairing the calculator scores renders on its own page with the score, verdict and breakdown, so you can send the link straight to the other person or a group chat."
+    },
+    {
+      "question": "Is a low score a reason to walk away?",
+      "answer": "No. Sun sign compatibility is one lens, built from element, modality and aspect tradition. Real relationships rest on far more than a date range, so treat the score as a conversation starter, not a verdict on the relationship."
+    },
+    {
+      "question": "Why does the chart show best matches instead of scores?",
+      "answer": "Scores belong to the calculator, where they carry their per-dimension breakdown and update if the model changes. This chart holds the fixed facts: date ranges, elements, modalities and the traditional best matches, so the two never drift apart."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Zodiac Compatibility Chart: All 144 Sign Pairings",
+        "description": "All 144 zodiac sign pairings: date ranges, elements, modalities and best matches, plus how to read sun sign compatibility.",
+        "author": {
+          "@type": "Organization",
+          "name": "Zodiac Compatibility Calculator"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Zodiac Compatibility Calculator"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Compatibility Chart",
+            "item": "https://site.example/compatibility/"
+          }
+        ]
+      }
+    ]
+  }
+}

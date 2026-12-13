@@ -1,46 +1,45 @@
 {
-  "title": "Cookie Policy — Zodiac Compatibility Calculator",
-  "description": "How Zodiac Compatibility Calculator uses cookies and what stays on your device when you run a match.",
-  "h1": "Cookie Policy",
-  "heroText": "",
-  "ctas": [
-    {
-      "label": "Run a free match",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "title": "Cookies & Analytics — Zodiac Compatibility Calculator",
+  "description": "What cookies the Zodiac Compatibility Calculator sets, why each one exists, and how to control or delete them in your browser.",
+  "h1": "Cookies & Analytics",
+  "heroText": "This site runs as a free tool that computes scores in your browser and stores nothing about you, so it sets no advertising, tracking or profiling cookies. This page lists every exception and how you stay in control.",
+  "ctas": [],
   "sections": [
     {
-      "id": "what-we-store",
-      "title": "What this site stores",
-      "body": "Zodiac Compatibility Calculator runs in your browser. When you pick two signs and get a love compatibility score, the calculation happens on your own device, and your sign choices are not sent anywhere or saved on a server."
+      "id": "what-we-use",
+      "title": "What this site sets",
+      "body": "The scoring, the birthday-to-sign lookup and the compatibility chart all run in your browser. A visit to a calculation page sets nothing by default.",
+      "items": [
+        {
+          "title": "Strictly necessary storage",
+          "body": "If the site offers a small preference (for example, remembering your last two signs so a return visit pre-fills them), it is kept in your browser's local storage on your device, never on a server, and you can clear it with your browser's site-data controls at any time."
+        },
+        {
+          "title": "Analytics",
+          "body": "If the owner later turns on a privacy-friendly analytics service that sets a first-party cookie, this page will be updated to name that service, the cookie's purpose and its lifetime before it goes live. Until then, no analytics cookie is set."
+        },
+        {
+          "title": "No third-party trackers",
+          "body": "No advertising networks, social pixels, fingerprinting scripts or cross-site trackers run on this site. Loading the calculator does not open a connection to an ad platform."
+        }
+      ]
     },
     {
-      "id": "essential-cookies",
-      "title": "Essential cookies",
-      "body": "We use the smallest set of cookies needed to keep the site working: keeping a checkout session alive when you buy a report and remembering simple preferences such as whether you have closed a notice. These cookies do not track you across other websites."
-    },
+      "id": "controlling-cookies",
+      "title": "How to control cookies",
+      "body": "Your browser gives you the final word. In Chrome, Firefox, Safari or Edge you can block or delete site data per site under the privacy settings, and clearing site data removes the local storage this site uses. Because nothing here is tied to an account, deleting it loses nothing but your last-used sign pair."
+    }
+  ],
+  "faq": [
     {
-      "id": "no-ads",
-      "title": "No advertising or tracking cookies",
-      "body": "This site does not run advertising networks, social-media pixels or cross-site trackers. You will not see a cookie banner asking you to opt in to marketing, because there is no marketing tracking to opt into."
-    },
-    {
-      "id": "payments",
-      "title": "Payments",
-      "body": "Report purchases are processed by our payment provider. Your card details are entered on the provider's own secure page and never touch this site. You can read how purchase records are handled in our [Privacy Policy](/privacy/)."
-    },
-    {
-      "id": "clearing",
-      "title": "Clearing cookies",
-      "body": "You can clear or block cookies in your browser settings at any time. Blocking essential cookies may stop checkout from working, but the free calculator itself needs none: it keeps working with cookies fully disabled."
+      "question": "Do you sell or share any data from my visits?",
+      "answer": "No. There is no account, no sign-up and no data sale on this site. Calculation inputs are processed in your browser and the only storage is optional local preference data on your own device, which you can clear at any time."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Cookie Policy",
+    "name": "Cookies & Analytics",
     "publisher": {
       "@type": "Organization",
       "name": "Zodiac Compatibility Calculator"

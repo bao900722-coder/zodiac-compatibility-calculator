@@ -1,43 +1,57 @@
 {
-  "title": "Contact Zodiac Compatibility Calculator",
-  "description": "Questions about a score, a report you bought or your data? Write through the message form on this page and the site's owner reads it.",
-  "h1": "Contact Zodiac Compatibility Calculator",
-  "heroText": "This site is run independently by its owner. Whatever brought you here, the message form below is the way to reach the person behind it, and each message is read and answered in email — include the address you want the reply at.",
-  "ctas": [],
+  "title": "Contact Us",
+  "description": "Questions about the calculator, a result that looks wrong, or a privacy request: write through the contact form and the owner reads it.",
+  "h1": "Contact Us",
+  "heroText": "This site is an independent project run by its owner, and every message through the form below is read and answered. Write in English, say which tool or result you are writing about, and the reply comes as soon as the message can be dealt with properly.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": false
+    }
+  ],
   "sections": [
     {
-      "id": "what-to-write",
+      "id": "write-to-us",
       "title": "What to write about",
-      "body": "Most messages fall into one of these, and each needs a little different detail so it can be acted on.",
+      "body": "The form below is the way to reach the site — messages sent through it reach the owner directly. Pick the kind of message below and include the details named there, because those are the ones that make a reply possible.",
       "items": [
         {
-          "title": "A score that looks wrong",
-          "body": "Say which two signs or birthdays you entered, what score came back, and what you expected — the pair is checked against the published ranges and the classical rules."
+          "title": "A result that looks wrong",
+          "body": "Include the two signs or birthdays you entered, the score you got, and what you expected — with those three things the method can be checked against the result."
         },
         {
-          "title": "A report you bought",
-          "body": "Include the email used at checkout and roughly when you paid, so the purchase can be found in the payment provider's records."
+          "title": "A missing pairing or feature",
+          "body": "Say which pair, sign or lookup you could not find, and what you were trying to do with it."
         },
         {
-          "title": "A missing feature or a bug",
-          "body": "Describe what you tried to do and what happened, including the browser you were using."
+          "title": "Privacy or cookie questions",
+          "body": "The tool does not store what you enter, so there is usually nothing to delete — the [privacy policy](/privacy/) and the [cookies page](/cookies/) state what the site keeps, and questions about it go here."
         },
         {
-          "title": "Privacy or deletion requests",
-          "body": "Say what data concerns you; requests about purchase records are handled through the payment provider, and account deletion is honoured on request."
+          "title": "Something else",
+          "body": "Corrections, feedback on the copy, or a question about how the site works: write it plainly and it will be answered."
         }
       ]
     },
     {
-      "id": "limits",
-      "title": "What this site cannot help with",
-      "body": "No personal horoscope readings, birth-chart interpretation or relationship advice by email, and no dispute about what astrology itself predicts — the calculator is entertainment built on classical sun-sign rules, and the [refund policy](/refund/) explains what a paid report can be refunded for. Anything about payment that the form cannot resolve goes through Stripe's own support."
+      "id": "what-we-cannot-help-with",
+      "title": "What the site cannot help with",
+      "body": "The owner can answer questions about the tools and the site itself, not about your life. The site does not give personal readings, predict relationships, or advise on decisions; the scores are entertainment built on a published method, and no message can turn a result into personal advice. Questions about the brands and traditions the site names — western signs, Chinese zodiac animals — are welcome only where they touch this site's own pages and data."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Contact Zodiac Compatibility Calculator",
-    "url": "https://site.example/contact/"
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Contact Us",
+        "url": "https://site.example/contact/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Zodiac Compatibility Calculator"
+        }
+      }
+    ]
   }
 }

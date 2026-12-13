@@ -1,0 +1,82 @@
+{
+  "title": "Chinese Zodiac Compatibility Calculator — Free",
+  "description": "Pick two Chinese zodiac animal signs and see their traditional compatibility rating with a one-line explanation. Free, no sign-up, straight in your browser.",
+  "h1": "Chinese Zodiac Compatibility Calculator",
+  "heroText": "Two animals, one traditional rating. Choose any two of the twelve Chinese zodiac animals and this chinese zodiac compatibility calculator shows how the pair is regarded in the old twelve-animal cycle, with a one-line reason behind the rating. Free and instant, with no account: the lookup runs in your browser and nothing you enter is sent anywhere.",
+  "ctas": [
+    {
+      "label": "Try the western sign calculator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read the method behind the scores",
+      "href": "/methodology/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "What this tool gives you",
+      "body": "You pick two animal signs — yours and the other person's, the years you each belong to. You get the pair's traditional compatibility rating and a short explanation that names the trait driving it.",
+      "items": [
+        {
+          "title": "The twelve animals",
+          "body": "Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog and Pig, one for each year in the repeating twelve-year cycle."
+        },
+        {
+          "title": "A verdict you can read out",
+          "body": "Every result comes with one plain sentence saying why the pair rates as it does, so you can explain it to the other person without reading a long article."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the traditional rating works",
+      "body": "The Chinese zodiac assigns an animal to each lunar year in a twelve-year cycle, and centuries of folk tradition group those animals into friendlier and more combative combinations. The calculator reads those traditional groupings and turns the pair you choose into the rating tradition gives it: animal pairs that share group traits sit well together, animals that tradition pits against each other rate lower, and neighbouring pairs get their own verdicts. The same two animals always produce the same result, because the groupings are fixed — nothing about the score is generated on the fly. The animals replace the western system's elements and dates: your animal comes from your birth year, not your birth month, so the two systems answer different questions about the same two people. Many visitors check both — the western pairing on the site's main calculator and this one — to see whether birth month and birth year tell the same story. The full western method, with every weight, is published on the [methodology page](/methodology/). If a rating here looks wrong for a pair you know well, it is worth saying so through the [contact page](/contact/): traditional groupings have regional variations, and the site corrects what readers can show it wrong.",
+      "items": [
+        {
+          "title": "Fixed groupings, fixed results",
+          "body": "Tradition's groupings are set, so the calculator returns the same rating for the same two animals every time — no randomness, no version drift."
+        },
+        {
+          "title": "Year, not month",
+          "body": "Your animal comes from your birth year. A December birth and a January birth in the same lunar year share an animal, unlike western signs."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I know which animal is mine?",
+      "answer": "Your animal is the one for the lunar year you were born in, and the cycle repeats every twelve years. If you were born near the lunar new year, in late January or February, the boundary year is the one to check first — the tool works from the animal you pick, so confirm yours before you choose it."
+    },
+    {
+      "question": "How is this different from the western calculator?",
+      "answer": "The western calculator scores pairs by elements, modalities and aspects, which come from birth month; this one reads traditional twelve-animal groupings, which come from birth year. Both are free on the same site, so you can check a pair in [both systems](/)."
+    },
+    {
+      "question": "Does anything here cost money?",
+      "answer": "No. Every rating and every calculation is free, with no account, and the [pricing](/pricing/) page states it plainly: the tool pages stay free of anything that interrupts the result."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Chinese Zodiac Compatibility Calculator",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "Any (browser)",
+        "url": "https://site.example/chinese-zodiac-compatibility/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Look up the traditional compatibility rating for any two Chinese zodiac animal signs, with a one-line explanation."
+      }
+    ]
+  }
+}

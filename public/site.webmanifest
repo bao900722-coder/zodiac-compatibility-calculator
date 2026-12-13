@@ -1,11 +1,11 @@
 {
   "name": "Zodiac Compatibility Calculator",
   "short_name": "Zodiac Compatibility Cal",
-  "description": "Free zodiac compatibility calculator: pick two signs or two birthdays and get an instant match score, a one-line verdict and a short reading. No sign-up.",
+  "description": "Free zodiac compatibility calculator: pick two signs or enter two birthdays and get an instant 0-100 score, a one-line verdict and a shareable result.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#0e262b",
-  "theme_color": "#0e262b",
+  "background_color": "#0c1e2e",
+  "theme_color": "#0c1e2e",
   "icons": [
     {
       "src": "/favicon.svg",

@@ -1,38 +1,58 @@
 {
-  "title": "Terms of use",
-  "description": "Terms for using the Zodiac Compatibility Calculator, including its entertainment purpose and current lack of paid reports.",
-  "h1": "Terms of use",
-  "heroText": "Last updated: December 2026. The free Sun-sign score is available for entertainment and self-reflection. Paid reports are not currently available.",
-  "ctas": [],
+  "title": "Terms of Use — Zodiac Compatibility Calculator",
+  "description": "The terms of use for the Zodiac Compatibility Calculator site: acceptable use, entertainment-only readings, intellectual property and limitation of liability.",
+  "h1": "Terms of Use",
+  "heroText": "By using this site you agree to these terms. They are short on purpose: the site offers free calculators, and the terms cover the few things that matter — what the readings are for, what you may reuse, and what we do not promise.",
+  "ctas": [
+    {
+      "label": "Back to the calculator",
+      "href": "/",
+      "primary": false
+    }
+  ],
   "sections": [
     {
-      "id": "entertainment",
-      "title": "Entertainment purpose",
-      "body": "Astrology, including every score and any future report, is for entertainment and self-reflection. It is not a scientific assessment, relationship advice, or a prediction of what will happen."
-    },
-    {
       "id": "acceptable-use",
-      "title": "Acceptable use",
-      "body": "Use the site to explore Sun-sign pairings and their scoring rules. Do not scrape, resell, or republish the site's content, and do not interfere with how the site runs."
+      "title": "Using the site",
+      "body": "You may use the calculators for personal, non-commercial purposes and share your results freely. You may not scrape the site at volume, resell its output as a service, or use it in a way that breaks applicable law.",
+      "items": [
+        {
+          "title": "Entertainment and reflection only",
+          "body": "The scores and verdicts are astrology-based readings offered for entertainment and self-reflection. They are not professional advice on relationships, health, finance or any other decision."
+        },
+        {
+          "title": "Your inputs stay yours",
+          "body": "Birth dates and sign selections you enter are not sold or published. See the [privacy policy](/privacy/) for the full picture."
+        }
+      ]
     },
     {
-      "id": "paid-reports",
-      "title": "Paid reports",
-      "body": "The site is not currently accepting orders or payments. The price on the [report availability page](/pricing/) is a research assumption, not an offer. No subscription is available."
+      "id": "intellectual-property",
+      "title": "Content and intellectual property",
+      "body": "The site's text, scoring model and page design belong to the site. Zodiac sign names, date ranges, element and modality classifications are traditional astrological facts in wide circulation, and this site claims no ownership over the tradition itself — our date ranges follow published sources such as [ZodiacSign.com](https://www.zodiacsign.com/)."
     },
     {
-      "id": "liability",
-      "title": "Liability",
-      "body": "The site is provided as is. To the extent the law allows, we are not liable for decisions you make based on the scores or reports, or for losses that are not a direct result of our own fault."
+      "id": "no-warranty",
+      "title": "No warranty and limit of liability",
+      "body": "The site and its calculators are provided as is, without warranty of accuracy or fitness for a particular purpose. To the extent permitted by law, the site's owner is not liable for decisions you make based on a reading. If a result looks wrong, tell us through the [contact form](/contact/) and we will check it."
     },
     {
       "id": "changes",
-      "title": "Changes",
-      "body": "We may update these terms as the site changes. The date at the top shows the latest version."
+      "title": "Changes to these terms",
+      "body": "We may update these terms as the site evolves. The version on this page is the one in force, and material changes will be reflected here when they take effect."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@type": "Article",
+    "headline": "Terms of Use",
+    "author": {
+      "@type": "Organization",
+      "name": "Zodiac Compatibility Calculator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Zodiac Compatibility Calculator"
+    }
   }
 }
