@@ -5,8 +5,15 @@
   "h1": "Free score today, full report coming soon",
   "heroText": "The compatibility calculator is free and needs no account. Two paid plans — the Full Report and the Report Pack — are in development and are marked coming soon. There is no checkout and no charge while they are in review.",
   "ctas": [
-    { "label": "Use the free calculator", "href": "/", "primary": true },
-    { "label": "Preview the planned report", "href": "/report/sample/" }
+    {
+      "label": "Use the free calculator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Preview the planned report",
+      "href": "/"
+    }
   ],
   "sections": [
     {
@@ -14,9 +21,18 @@
       "title": "The plans",
       "body": "One free plan is available today. Two paid plans are being prepared as one-time purchases, with no automatic renewal: the Full Report and the Report Pack. Both are marked coming soon, and no button on this page buys anything.",
       "items": [
-        { "title": "Free — $0", "body": "The compatibility calculator, free with no account: a 0–100 match score, a one-line verdict and a three-point reading for any pair of the twelve Western zodiac signs." },
-        { "title": "Full Report — $9.99 once (coming soon)", "body": "A personalized compatibility report for one pair of signs, generated in your browser from the site's own deterministic pairing data: a long-form reading, strengths and frictions, and a printable copy. Not on sale yet." },
-        { "title": "Report Pack — $24.99 once (coming soon)", "body": "Everything in the Full Report, for several pairs at once — the way to read a whole circle of relationships. Not on sale yet." }
+        {
+          "title": "Free — $0",
+          "body": "The compatibility calculator, free with no account: a 0–100 match score, a one-line verdict and a three-point reading for any pair of the twelve Western zodiac signs."
+        },
+        {
+          "title": "Full Report — $9.99 once (coming soon)",
+          "body": "A personalized compatibility report for one pair of signs, generated in your browser from the site's own deterministic pairing data: a long-form reading, strengths and frictions, and a printable copy. Not on sale yet."
+        },
+        {
+          "title": "Report Pack — $24.99 once (coming soon)",
+          "body": "Everything in the Full Report, for several pairs at once — the way to read a whole circle of relationships. Not on sale yet."
+        }
       ]
     },
     {
@@ -24,9 +40,18 @@
       "title": "Why checkout is closed",
       "body": "A paid report needs to be accurate, useful and deliverable before it is sold. The report is generated in your browser from the site's own pairing engine, and the release checks on its samples and its printable delivery are still open, so accepting payment now would imply a product we cannot yet promise.",
       "items": [
-        { "title": "A real sample must pass review", "body": "Sample reports must cover pairs with known and unknown birth details, and their accuracy, writing quality and handling of uncertainty must be reviewed before the plans go on sale." },
-        { "title": "The delivery path must work end to end", "body": "Payment confirmation, private access to the generated report and its printable copy need a verified end-to-end check before the first charge." },
-        { "title": "Limits stay visible", "body": "The Full Report reads Sun-sign pairings; where birth time is unknown it is treated as unknown, and the report will not imply calculations it does not perform." }
+        {
+          "title": "A real sample must pass review",
+          "body": "Sample reports must cover pairs with known and unknown birth details, and their accuracy, writing quality and handling of uncertainty must be reviewed before the plans go on sale."
+        },
+        {
+          "title": "The delivery path must work end to end",
+          "body": "Payment confirmation, private access to the generated report and its printable copy need a verified end-to-end check before the first charge."
+        },
+        {
+          "title": "Limits stay visible",
+          "body": "The Full Report reads Sun-sign pairings; where birth time is unknown it is treated as unknown, and the report will not imply calculations it does not perform."
+        }
       ]
     },
     {
@@ -34,8 +59,14 @@
       "title": "The free calculator is available now",
       "body": "You can compare any two of the twelve Western zodiac signs without entering birth dates, locations or names, and without an account or payment. The free result stays separate from the future paid reports.",
       "items": [
-        { "title": "What it gives you", "body": "A rule-based 0–100 match score, a one-line verdict and a three-point reading, instantly and on the same page." },
-        { "title": "What it does not do", "body": "It does not calculate a natal chart, compare planetary aspects, or create the personalized report the paid plans will sell." }
+        {
+          "title": "What it gives you",
+          "body": "A rule-based 0–100 match score, a one-line verdict and a three-point reading, instantly and on the same page."
+        },
+        {
+          "title": "What it does not do",
+          "body": "It does not calculate a natal chart, compare planetary aspects, or create the personalized report the paid plans will sell."
+        }
       ]
     },
     {
@@ -45,10 +76,25 @@
     }
   ],
   "faq": [
-    { "question": "Can I buy the Full Report now?", "answer": "No. The Full Report and the Report Pack are marked coming soon, checkout is not available, and no payment is accepted." },
-    { "question": "What will the paid plans cost?", "answer": "The planned prices are $9.99 once for the Full Report and $24.99 once for the Report Pack, both one-time purchases with no automatic renewal. They are not on sale yet." },
-    { "question": "Will the report be a PDF?", "answer": "A printable copy is part of the planned Full Report. It is generated in your browser from the site's own pairing engine, and delivery has not been verified yet." },
-    { "question": "Can I use the free result while I wait?", "answer": "Yes. The free calculator is available now and does not require payment, an account or birth-chart details." }
+    {
+      "question": "Can I buy the Full Report now?",
+      "answer": "No. The Full Report and the Report Pack are marked coming soon, checkout is not available, and no payment is accepted."
+    },
+    {
+      "question": "What will the paid plans cost?",
+      "answer": "The planned prices are $9.99 once for the Full Report and $24.99 once for the Report Pack, both one-time purchases with no automatic renewal. They are not on sale yet."
+    },
+    {
+      "question": "Will the report be a PDF?",
+      "answer": "A printable copy is part of the planned Full Report. It is generated in your browser from the site's own pairing engine, and delivery has not been verified yet."
+    },
+    {
+      "question": "Can I use the free result while I wait?",
+      "answer": "Yes. The free calculator is available now and does not require payment, an account or birth-chart details."
+    }
   ],
-  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
 }

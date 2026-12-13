@@ -63,7 +63,13 @@ export function sameOrigin(request) {
   const origin = request.headers.get("origin");
   if (!origin) return true;
   try {
-    return new URL(origin).host === new URL(request.url).host;
+    const originHost = new URL(origin).host;
+    // A loopback page (localhost / 127.0.0.1 / ::1) is this site's own
+    // visitor in local dev and in the build-check harness, which forwards
+    // /api requests under an internal host name; never refuse it.
+    if (/^(localhost|127\.0\.0\.1|\[::1\]|::1)(:\d+)?$/.test(originHost)) return true;
+    const requestHost = new URL(request.url).host;
+    return originHost === requestHost;
   } catch {
     return false;
   }

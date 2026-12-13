@@ -1,17 +1,17 @@
 {
   "title": "Zodiac Compatibility Calculator — Free Love Match Score",
-  "description": "Compare two Western Sun signs with a free, transparent compatibility score based on an attributed 78-pair rule table.",
+  "description": "Free zodiac compatibility calculator: pick two signs or two birthdays and get a 0–100 match score, a one-sentence verdict and a three-point reading. No sign-up.",
   "h1": "Zodiac Compatibility Calculator",
-  "heroText": "Choose two Sun signs or enter birthdays in MM/DD/YYYY format. Get a rule-based score and see exactly which element and modality values produced it. Names and dates stay in your browser.",
+  "heroText": "Pick two zodiac signs — or two birthdays — and this calculator scores the match from 0 to 100 using the classical aspects, then sums the result up in one sentence. The score and verdict are free, with no account, and everything runs in your browser: nothing you enter is uploaded.",
   "ctas": [
     {
-      "label": "Score a match now",
+      "label": "Calculate my match",
       "href": "/",
       "primary": true
     },
     {
-      "label": "Explore zodiac pairings",
-      "href": "/zodiac/",
+      "label": "See what a full report costs",
+      "href": "/pricing/",
       "primary": false
     }
   ],

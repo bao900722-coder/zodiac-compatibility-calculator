@@ -33,14 +33,5 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/privacy/": PrivacyPage,
   "/refund/": RefundPage,
   "/terms/": TermsPage,
-  "/methodology/": EditorialPage,
-  "/report/": EditorialPage,
-  "/report/sample/": EditorialPage,
-  "/result/": ResultPage,
-  "/zodiac/": ZodiacDirectoryPage,
-  "/zodiac/aries-and-leo/": PairGuidePage,
-  "/zodiac/taurus-and-virgo/": PairGuidePage,
-  "/zodiac/aries-and-libra/": PairGuidePage,
-  "/zodiac/gemini-and-scorpio/": PairGuidePage,
 };
 

@@ -1,8 +1,9 @@
 // Western sun-sign compatibility engine.
 //
-// Scores come from Fatesight's attributed 78-pair Sun-sign table. The browser
-// looks up element and modality components locally; wheel aspects are shown
-// for context only. Names and birthdays remain in the visitor's browser.
+// The 0–100 score comes from the classical aspect between the two Sun signs
+// (the ASPECT_SCORE table below). Element pairing and modality rhythm are read
+// out as the three-point reading, not as score inputs. Names and birthdays
+// remain in the visitor's browser.
 import dataset from "./datasets/sign-pairs";
 import compatibility from "./datasets/fatesight-compatibility.json";
 
@@ -229,8 +230,8 @@ export function computePair(aId: string, bId: string): PairResult | null {
 
 /** Which verdict string the result shows, by score. */
 export function verdictKey(score: number): "verdictStrong" | "verdictPromising" | "verdictGrowing" | "verdictDemanding" {
-  if (score >= 80) return "verdictStrong";
-  if (score >= 73) return "verdictPromising";
-  if (score >= 66) return "verdictGrowing";
+  if (score >= 75) return "verdictStrong";
+  if (score >= 55) return "verdictPromising";
+  if (score >= 45) return "verdictGrowing";
   return "verdictDemanding";
 }

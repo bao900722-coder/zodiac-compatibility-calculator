@@ -229,20 +229,8 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
     timer.current = window.setTimeout(() => {
       const pair = computePair(latest.current.a, latest.current.b);
       if (!pair) { setResult(null); setBusy(false); return; }
-      try {
-        sessionStorage.setItem("zdc:last-result", JSON.stringify({
-          a: pair.a.id,
-          b: pair.b.id,
-          nameA: nameA.trim(),
-          nameB: nameB.trim(),
-        }));
-      } catch {
-        setNotice(strings.resultPageFailed);
-        setBusy(false);
-        return;
-      }
       setBusy(false);
-      window.location.assign("/result/");
+      setResult(pair);
     }, 420);
   };
 
@@ -400,11 +388,10 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
       label={strings.toolLabel}
       state={busy ? "working" : result ? "success" : "idle"}
       input={!resultOnly ? (
-        <form
+        <div
           className="zdc-form"
-          onSubmit={(event) => {
-            event.preventDefault();
-            run();
+          onKeyDown={(event) => {
+            if (event.key === "Enter") run();
           }}
         >
           <div className="zdc-mode" role="group" aria-label="Choose how to enter your signs">
@@ -437,7 +424,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
             </>}
           </Fields>
           <PrimaryAction
-            type="submit"
+            type="button"
             onClick={run}
             data-jtbd-action="calculate"
             aria-disabled={notReady || undefined}
@@ -445,7 +432,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
           >
             {busy ? strings.working : notReady ? strings.calculateNeed : strings.calculate}
           </PrimaryAction>
-        </form>
+        </div>
       ) : undefined}
       result={
         <div className="zdc-result" aria-live="polite">
