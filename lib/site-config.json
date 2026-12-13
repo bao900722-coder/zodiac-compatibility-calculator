@@ -324,26 +324,22 @@
       "href": "/"
     },
     {
-      "label": "Zodiac signs",
-      "href": "/zodiac/"
+      "label": "Pricing",
+      "href": "/pricing/"
     },
     {
-      "label": "Scoring method",
-      "href": "/methodology/"
-    },
-    {
-      "label": "Full report",
-      "href": "/report/"
+      "label": "Contact",
+      "href": "/contact/"
     }
   ],
   "navGroups": [],
   "navMore": [],
   "design": {
-    "background": "#f5f0e8",
-    "surface": "#fffcf7",
-    "text": "#29221e",
-    "accent": "#b45b5d",
-    "font": "system-ui, sans-serif"
+    "background": "#0e262b",
+    "surface": "#173a41",
+    "text": "#efe9db",
+    "accent": "#e7b04a",
+    "font": "'Public Sans','Segoe UI',sans-serif"
   },
   "visual": {
     "layoutArchetype": "an editorial paper field with an offset title and paired sign entry",
@@ -351,7 +347,7 @@
     "heroComposition": "a left aligned title above a compact paired entry panel",
     "radiusFamily": "Rounded but not pill-soft: 14px panels, 9px controls, nested",
     "buttonGeometry": "Flat gold fill, 9px radius, 44px+ height, one primary per sc",
-    "surfaceTreatment": "soft ivory surfaces on a warm parchment field with muted rose accents",
+    "surfaceTreatment": "deep petrol surfaces on a night-sky field with brass-gold accents",
     "backgroundTexture": "A barely-there field of pinpoint stars drawn in CSS at very",
     "dataDisplay": "Numbers lead: scores set large in Marcellus, supporting figu",
     "iconLanguage": "Thin gold line-work only: sign glyphs and the ring itself dr",
@@ -374,11 +370,11 @@
     "contentMeasure": 78,
     "maxWidth": 1180,
     "colors": {
-      "background": "#f5f0e8",
-      "surface": "#fffcf7",
-      "text": "#29221e",
-      "accent": "#b45b5d",
-      "secondary": "#9fc9c4",
+      "background": "#0E262B",
+      "surface": "#173A41",
+      "text": "#EFE9DB",
+      "accent": "#E7B04A",
+      "secondary": "#9FC9C4",
       "font": "'Public Sans','Helvetica Neue',Arial,sans-serif",
       "headingFont": "'Marcellus','Times New Roman',serif"
     },
@@ -392,7 +388,7 @@
       "slider": "The main tool has no slider; where one appears it is a 6px t",
       "uploadArea": "The site has no upload; if one ever appears it carries a vis"
     },
-    "aestheticDirection": "celestial editorial — parchment, rose ink, and a hand plotted compatibility wheel",
+    "aestheticDirection": "celestial editorial — deep petrol night sky, brass gold ink, and a hand plotted compatibility wheel",
     "customDialect": {
       "space": {
         "related": 1,
@@ -923,10 +919,10 @@
     "toolPromises": [
       "Given two zodiac signs the visitor selects (or two birth dates, converted to signs by the 12 published date ranges), compute a 0-100 compatibility score from classical elements, modalities and aspects, and show a one-sentence verdict with a three-point reading."
     ],
-    "requiresAuth": true,
+    "requiresAuth": false,
     "requiresBilling": false
   },
-  "publicSalesAllowed": false,
+  "publicSalesAllowed": true,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1086,33 +1082,31 @@
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
     {
-      "title": "Calculators",
+      "title": "Site",
       "links": [
         {
-          "label": "Zodiac compatibility calculator",
+          "label": "Compatibility calculator",
           "href": "/"
-        }
-      ]
-    },
-    {
-      "title": "About the score",
-      "links": [
-        {
-          "label": "Scoring method",
-          "href": "/methodology/"
-        }
-      ]
-    },
-    {
-      "title": "Reports",
-      "links": [
-        {
-          "label": "Report status",
-          "href": "/report/"
         },
         {
-          "label": "Refunds",
-          "href": "/refund/"
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Zodiac signs",
+          "href": "/zodiac/"
+        },
+        {
+          "label": "Methodology",
+          "href": "/methodology/"
+        },
+        {
+          "label": "Sample report",
+          "href": "/report/"
         }
       ]
     },
@@ -1130,6 +1124,10 @@
         {
           "label": "Cookies",
           "href": "/cookies/"
+        },
+        {
+          "label": "Refunds",
+          "href": "/refund/"
         }
       ]
     }

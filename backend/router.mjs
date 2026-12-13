@@ -6,7 +6,6 @@ import {
   handlePayPlan, handleCheckoutPost, handleCheckoutGet, handlePortalPost,
   handlePortalGet, handlePayReturn, handleWebhook, handlePayStatus,
 } from "./pay.mjs";
-import { handleReportsPost, handleReportGet, handleReportEmail } from "./reports.mjs";
 import { handleContactPost } from "./contact.mjs";
 import { handleEventsPost } from "./events.mjs";
 
@@ -44,21 +43,12 @@ export async function handleApi(request, env, ctx) {
         return await handleWebhook(request, env);
       case "GET /api/pay/status":
         return await handlePayStatus(env);
-      case "POST /api/reports":
-        return await handleReportsPost(request, env, ctx);
       case "POST /api/_site/contact":
         return await handleContactPost(request, env);
       case "POST /api/_site/events":
         return await handleEventsPost(request, env, ctx);
-      default: {
-        const reportMatch = /^(GET|POST) \/api\/reports\/([A-Za-z0-9-]+)$/.exec(`${method} ${path}`);
-        if (reportMatch) {
-          return reportMatch[1] === "GET"
-            ? await handleReportGet(request, env, reportMatch[2])
-            : await handleReportEmail(request, env, reportMatch[2]);
-        }
+      default:
         return errors.missing();
-      }
     }
   } catch (error) {
     console.error("api_error", method, path, error);

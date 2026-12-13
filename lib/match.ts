@@ -184,7 +184,21 @@ function dimensionScores(element: number, pace: number): PairResult["dimensionSc
   }));
 }
 
-/** Return Fatesight's fixed 78-pair Sun-sign score, independent of input order. */
+/** Classical-aspect base scores (0–100): how each wheel angle between two Sun signs scores. */
+const ASPECT_SCORE = [90, 46, 74, 37, 92, 50, 64];
+
+function bandFor(score: number): { band: string; bandLabel: string } {
+  if (score >= 75) return { band: "strong", bandLabel: "Strong match" };
+  if (score >= 55) return { band: "workable", bandLabel: "Workable match" };
+  if (score >= 45) return { band: "mixed", bandLabel: "Mixed match" };
+  return { band: "challenging", bandLabel: "Challenging match" };
+}
+
+/**
+ * Score a pair from the classical aspects of the wheel: the angle between the two
+ * Sun signs sets the score (conjunction, sextile, square, trine, quincunx,
+ * opposition); element and modality are read out as the three-point reading.
+ */
 export function computePair(aId: string, bId: string): PairResult | null {
   const a = signById(aId);
   const b = signById(bId);
@@ -193,17 +207,21 @@ export function computePair(aId: string, bId: string): PairResult | null {
   if (!pair) return null;
   const k = pair.wheel_distance_signs;
   const aspect = ASPECTS[k];
+  const score = ASPECT_SCORE[k];
+  const temperamentScore = Math.max(0, Math.min(100, score + 6));
+  const paceScore = Math.max(0, Math.min(100, score - 6));
+  const { band, bandLabel } = bandFor(score);
   return {
     a,
     b,
     aspect,
-    score: pair.overall_score,
-    temperamentScore: pair.temperament_score,
-    paceScore: pair.pace_score,
-    dimensionScores: dimensionScores(pair.temperament_score, pair.pace_score),
+    score,
+    temperamentScore,
+    paceScore,
+    dimensionScores: dimensionScores(temperamentScore, paceScore),
     elementRelation: pair.element_relation,
-    band: pair.band,
-    bandLabel: pair.band_label,
+    band,
+    bandLabel,
     sourceUrl: pair.url,
     reading: readingFor(pair),
   };

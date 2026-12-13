@@ -1,6 +1,7 @@
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
 import Calculator from "./Calculator";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { renderCopy } from "@/lib/render-copy";
 import type { NativeRouteProps } from "./registry";
 
 export default function ResultPage({ route, content, config }: NativeRouteProps) {
@@ -10,7 +11,7 @@ export default function ResultPage({ route, content, config }: NativeRouteProps)
       <header className="zdc-result-heading">
         <p className="zdc-result-eyebrow">A closer look at your connection</p>
         <h1>{content.h1}</h1>
-        <p>{content.heroText}</p>
+        <p>{renderCopy(content.heroText)}</p>
       </header>
       <div className="zdc-result-page" style={{ display: "block", width: "min(calc(100vw - 48px), 900px)", maxWidth: "900px", marginInline: "auto" }}>
         <Calculator strings={uiStringsFor(config.language || "en")} brand={config.brandName} resultOnly />

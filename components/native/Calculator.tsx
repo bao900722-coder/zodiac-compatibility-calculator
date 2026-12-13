@@ -457,7 +457,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
               <div className="zdc-answer">
                 <p className="zdc-pair">{nameA.trim() || result.a.name} &amp; {nameB.trim() || result.b.name}</p>
                 <p className="zdc-verdict">{String(strings[verdictKey(result.score)])}</p>
-                <div className="zdc-score-breakdown" aria-label="Score breakdown">
+                <div className="zdc-score-breakdown" role="group" aria-label="Score breakdown">
                   <div><span>{strings.temperament}</span><strong>{result.temperamentScore}</strong></div>
                   <div><span>{strings.everydayPace}</span><strong>{result.paceScore}</strong></div>
                 </div>

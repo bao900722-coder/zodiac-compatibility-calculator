@@ -6,6 +6,11 @@
   "ctas": [],
   "sections": [
     {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as which calculation ran and whether it succeeded), never the signs, names, birthdays or any other input you enter, and never the result it produced."
+    },
+    {
       "id": "free-score",
       "title": "The free score",
       "body": "The compatibility score is calculated on your own device, in your browser. The signs you enter never leave your device, and no file is uploaded."
