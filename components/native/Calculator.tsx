@@ -314,6 +314,24 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
     setNotice(null);
   };
 
+  // The example pair: fills every input the tool reads (names, birthdays; the
+  // signs follow from the birthdays), so a visitor sees a real result at once.
+  const example = () => {
+    if (timer.current) window.clearTimeout(timer.current);
+    setBusy(false);
+    setResult(null);
+    setNameA("Maya");
+    setNameB("Theo");
+    setBirthA("1990-08-04");
+    setBirthB("1992-02-09");
+    setBadA(false);
+    setBadB(false);
+    setCopied(false);
+    setNotice(null);
+    setA("leo");
+    setB("aquarius");
+  };
+
   const notReady = !a || !b;
 
   const signField = (
@@ -415,6 +433,19 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
           >
             {busy ? strings.working : notReady ? strings.calculateNeed : strings.calculate}
           </PrimaryAction>
+          <div className="zdc-example-row">
+            <button
+              type="button"
+              className="zdc-example-link"
+              data-shipsite-example
+              onClick={example}
+            >
+              {strings.tryExample}
+            </button>
+            <span className="zdc-example-credit" data-shipsite-example-credit>
+              {strings.exampleCredit}
+            </span>
+          </div>
         </div>
       ) : undefined}
       result={result || (resultOnly && resultLoaded) ? (

@@ -82,6 +82,23 @@ export default function SignLookup({ strings }: { strings: UiStrings }) {
         >
           {ready ? strings.lookupCta : strings.lookupNeed}
         </button>
+        <div className="zdc-example-row">
+          <button
+            type="button"
+            className="zdc-example-link"
+            data-shipsite-example
+            onClick={() => {
+              setValue("August 4");
+              setFailed(false);
+              setResult(null);
+            }}
+          >
+            {strings.tryExample}
+          </button>
+          <span className="zdc-example-credit" data-shipsite-example-credit>
+            {strings.exampleCredit}
+          </span>
+        </div>
       </form>
       {failed && !result ? (
         <p className="zdc-lookup-output zdc-lookup-error" data-tool-output>

@@ -79,6 +79,8 @@ const primary = {
   lookupBirthdayLabel: "Your birthday",
   lookupCta: "Find my sign",
   lookupNeed: "Enter a birthday",
+  tryExample: "Try an example",
+  exampleCredit: "The example pair uses the site's own zodiac sign data (Leo and Aquarius).",
   lookupYourSign: "Your sign",
   lookupDates: "Dates",
   lookupElement: "Element",
