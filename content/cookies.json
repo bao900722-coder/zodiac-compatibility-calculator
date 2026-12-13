@@ -1,49 +1,25 @@
 {
   "title": "Cookie Policy — Zodiac Compatibility Calculator",
-  "description": "How Zodiac Compatibility Calculator uses cookies and what stays on your device when you run a match.",
+  "description": "Cookie Policy for Zodiac Compatibility Calculator: data practices, commitments, and how to reach the operator.",
   "h1": "Cookie Policy",
-  "heroText": "",
-  "ctas": [
-    {
-      "label": "Run a free match",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "heroText": "This page states the cookie policy for Zodiac Compatibility Calculator. Practices change only after this page is updated.",
+  "ctas": [],
   "sections": [
     {
-      "id": "what-we-store",
-      "title": "What this site stores",
-      "body": "Zodiac Compatibility Calculator runs in your browser. When you pick two signs and get a love compatibility score, the calculation happens on your own device, and your sign choices are not sent anywhere or saved on a server."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "essential-cookies",
-      "title": "Essential cookies",
-      "body": "We use the smallest set of cookies needed to keep the site working: keeping a checkout session alive when you buy a report and remembering simple preferences such as whether you have closed a notice. These cookies do not track you across other websites."
-    },
-    {
-      "id": "no-ads",
-      "title": "No advertising or tracking cookies",
-      "body": "This site does not run advertising networks, social-media pixels or cross-site trackers. You will not see a cookie banner asking you to opt in to marketing, because there is no marketing tracking to opt into."
-    },
-    {
-      "id": "payments",
-      "title": "Payments",
-      "body": "Report purchases are processed by our payment provider. Your card details are entered on the provider's own secure page and never touch this site. You can read how purchase records are handled in our [Privacy Policy](/privacy/)."
-    },
-    {
-      "id": "clearing",
-      "title": "Clearing cookies",
-      "body": "You can clear or block cookies in your browser settings at any time. Blocking essential cookies may stop checkout from working, but the free calculator itself needs none: it keeps working with cookies fully disabled."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Cookie Policy",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Zodiac Compatibility Calculator"
-    }
+    "dateModified": "2026-12-13"
   }
 }

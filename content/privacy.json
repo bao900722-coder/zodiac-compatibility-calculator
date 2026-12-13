@@ -1,43 +1,64 @@
 {
-  "title": "Privacy policy",
-  "description": "What the Zodiac Compatibility Calculator stores and does not store: the free score runs on your device, and no paid reports are currently available.",
-  "h1": "Privacy policy",
-  "heroText": "Last updated: December 2026. This page explains the current data practices for the free score and messages sent through the contact form.",
-  "ctas": [],
+  "title": "Zodiac Compatibility Calculator – Privacy Policy",
+  "description": "How the Zodiac Compatibility Calculator handles your data: no account, no sign-up, no server storage of the signs or birth dates you enter.",
+  "h1": "Privacy Policy",
+  "heroText": "This site collects as little as a site can. You do not sign up, and the calculator runs in your browser, so the signs or birth dates you enter are not kept by anyone. This page says what is collected anyway, why, and how to reach us about it.",
+  "ctas": [
+    {
+      "label": "Back to the calculator",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
+    {
+      "id": "collected",
+      "title": "What we collect",
+      "body": "Nothing you type into the calculator is stored. Your inputs and your score live in your browser session and are gone when you close or reload the page.",
+      "items": [
+        {
+          "title": "Inputs you enter",
+          "body": "Signs and birth dates are converted to signs in your browser. A birth date never reaches a server, so the site never holds a birthday, let alone a name attached to one."
+        },
+        {
+          "title": "Contact messages",
+          "body": "If you write to us through the [contact form](/contact/), we keep your message and the address you give so we can reply, and delete them once the matter is resolved."
+        }
+      ]
+    },
+    {
+      "id": "cookies",
+      "title": "Cookies and analytics",
+      "body": "The site uses only the cookies it needs to serve its pages. Our [cookies policy](/cookies/) lists what may be set and why, and there is no advertising or cross-site tracking cookie on the calculator pages."
+    },
+    {
+      "id": "sharing",
+      "title": "Sharing and your choices",
+      "body": "We do not sell, rent or share your data, because there is almost none of it to share. If you want a contact message deleted, say so in the message itself or in a follow-up and it will be removed. This is version 1.0 of the policy, first published on 2026-12-12.",
+      "items": [
+        {
+          "title": "Changes to this policy",
+          "body": "If what we collect ever changes, this page will say so and the effective date will change with it."
+        }
+      ]
+    },
     {
       "id": "your-files",
       "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as which calculation ran and whether it succeeded), never the signs, names, birthdays or any other input you enter, and never the result it produced."
-    },
-    {
-      "id": "free-score",
-      "title": "The free score",
-      "body": "The compatibility score is calculated on your own device, in your browser. The signs you enter never leave your device, and no file is uploaded."
-    },
-    {
-      "id": "paid-reports",
-      "title": "Reports not yet available",
-      "body": "No paid synastry report or checkout is currently available. The report pages explain the information a future report may require. Do not send birth details by email; a secure, documented flow must be in place before any such information is collected."
-    },
-    {
-      "id": "payments",
-      "title": "Payments",
-      "body": "This site is not currently accepting payments and does not collect card details. If a report becomes available, this policy will be updated to name the payment provider and explain what is shared before checkout opens."
-    },
-    {
-      "id": "contact-data",
-      "title": "Messages you send",
-      "body": "We keep the messages you send through the contact form only as long as it takes to answer them and settle any follow-up."
-    },
-    {
-      "id": "choices",
-      "title": "Your choices",
-      "body": "You can ask us to delete data you have given us by writing through the [contact form](/contact/). We confirm by reply."
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Privacy Policy",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Zodiac Compatibility Calculator"
+        }
+      }
+    ]
   }
 }

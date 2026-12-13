@@ -1,43 +1,68 @@
 {
   "title": "Contact Zodiac Compatibility Calculator",
-  "description": "Questions about a score, a report you bought or your data? Write through the message form on this page and the site's owner reads it.",
-  "h1": "Contact Zodiac Compatibility Calculator",
-  "heroText": "This site is run independently by its owner. Whatever brought you here, the message form below is the way to reach the person behind it, and each message is read and answered in email — include the address you want the reply at.",
-  "ctas": [],
+  "description": "Write to Zodiac Compatibility Calculator about a result that looks wrong, a missing feature, or a privacy request, through the message form on this page.",
+  "h1": "Contact us",
+  "heroText": "The message form below reaches the site's owner directly — there is no call centre and no ticket number, just a person reading what you send.",
+  "ctas": [
+    {
+      "label": "Back to the calculator",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "what-to-write",
-      "title": "What to write about",
-      "body": "Most messages fall into one of these, and each needs a little different detail so it can be acted on.",
+      "id": "write-about",
+      "title": "What to write to us",
+      "body": "Most messages fall into one of these, and each is easier to act on with a couple of details included.",
       "items": [
         {
-          "title": "A score that looks wrong",
-          "body": "Say which two signs or birthdays you entered, what score came back, and what you expected — the pair is checked against the published ranges and the classical rules."
+          "title": "A result that looks wrong",
+          "body": "Include the two signs or birthdays you entered and the result you expected, so the calculation can be checked line by line."
         },
         {
-          "title": "A report you bought",
-          "body": "Include the email used at checkout and roughly when you paid, so the purchase can be found in the payment provider's records."
+          "title": "A missing feature",
+          "body": "Describe the pair or question the calculator did not cover — requests shape what gets built next."
         },
         {
-          "title": "A missing feature or a bug",
-          "body": "Describe what you tried to do and what happened, including the browser you were using."
-        },
-        {
-          "title": "Privacy or deletion requests",
-          "body": "Say what data concerns you; requests about purchase records are handled through the payment provider, and account deletion is honoured on request."
+          "title": "A privacy request",
+          "body": "Ask what is held or request deletion; the [Privacy Policy](/privacy/) explains what the tool keeps in the first place."
         }
       ]
     },
     {
       "id": "limits",
-      "title": "What this site cannot help with",
-      "body": "No personal horoscope readings, birth-chart interpretation or relationship advice by email, and no dispute about what astrology itself predicts — the calculator is entertainment built on classical sun-sign rules, and the [refund policy](/refund/) explains what a paid report can be refunded for. Anything about payment that the form cannot resolve goes through Stripe's own support."
+      "title": "What we cannot help with",
+      "body": "The site is an entertainment calculator, so the form is not the place for:",
+      "items": [
+        {
+          "title": "Personal readings",
+          "body": "Individual chart interpretation, birth-time analysis or predictions about your year."
+        },
+        {
+          "title": "Life decisions",
+          "body": "Medical, financial or relationship advice — a compatibility score is not a basis for one."
+        },
+        {
+          "title": "Other sites and apps",
+          "body": "Questions about third-party astrology services; this is an independent site run by its owner, with no affiliation to the brands it names."
+        }
+      ]
+    },
+    {
+      "id": "expectations",
+      "title": "What happens next",
+      "body": "Your message goes to the owner's mailbox, and most receive a reply within a few days. Nothing you send joins a mailing list, and the tool itself never asks for an account."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Contact Zodiac Compatibility Calculator",
-    "url": "https://site.example/contact/"
+    "name": "Contact us",
+    "description": "How to reach Zodiac Compatibility Calculator: what to write about and what to expect.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Zodiac Compatibility Calculator"
+    }
   }
 }

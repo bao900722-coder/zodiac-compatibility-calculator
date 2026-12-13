@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T01:22:04.452Z",
+  "updatedAt": "2026-12-13T07:19:46.924Z",
   "assets": {
     "/images/entity/zodiac-signs/aquarius.png": {
       "path": "/images/entity/zodiac-signs/aquarius.png",
@@ -36,15 +36,27 @@
       "height": 1253,
       "orientation": "landscape",
       "dominantColors": [],
-      "contentDescription": "",
-      "subjectTags": [],
-      "composition": null,
-      "textDensity": null,
-      "qualityScore": null,
-      "suitableRoles": [],
+      "contentDescription": "Close-up photograph of a mouflon ram with large curled horns standing on grass, facing the camera.",
+      "subjectTags": [
+        "ram",
+        "mouflon",
+        "horns",
+        "animal",
+        "sheep",
+        "zodiac"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "entity-icon",
+        "section-media",
+        "gallery-media"
+      ],
       "usage": "page",
-      "annotator": "deterministic-only",
-      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-13T07:18:15.715Z",
       "sourceEtag": "2c23d7f5aa401ccd30faae5120a1a318"
     },
     "/images/entity/zodiac-signs/cancer.png": {
@@ -53,15 +65,24 @@
       "height": 1253,
       "orientation": "landscape",
       "dominantColors": [],
-      "contentDescription": "",
-      "subjectTags": [],
-      "composition": null,
-      "textDensity": null,
-      "qualityScore": null,
-      "suitableRoles": [],
+      "contentDescription": "A light blue satin awareness ribbon laid in a loop on a plain off-white background.",
+      "subjectTags": [
+        "ribbon",
+        "awareness",
+        "blue",
+        "symbol",
+        "minimal"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "entity-icon",
+        "section-media"
+      ],
       "usage": "page",
-      "annotator": "deterministic-only",
-      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-13T07:19:46.924Z",
       "sourceEtag": "cb0d94ab90f7e33f0b1c81fb361c27dc"
     },
     "/images/entity/zodiac-signs/capricorn.png": {
@@ -70,15 +91,25 @@
       "height": 1253,
       "orientation": "landscape",
       "dominantColors": [],
-      "contentDescription": "",
-      "subjectTags": [],
-      "composition": null,
-      "textDensity": null,
-      "qualityScore": null,
-      "suitableRoles": [],
+      "contentDescription": "A horned wild goat standing beside a large tree trunk on a sunlit forest floor with dappled light.",
+      "subjectTags": [
+        "goat",
+        "horned",
+        "forest",
+        "tree",
+        "wildlife"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "gallery-media",
+        "section-media"
+      ],
       "usage": "page",
-      "annotator": "deterministic-only",
-      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-13T07:19:46.924Z",
       "sourceEtag": "066555e1133cdceef0e0c352a5f56b01"
     },
     "/images/entity/zodiac-signs/gemini.png": {
@@ -113,15 +144,25 @@
       "height": 1253,
       "orientation": "landscape",
       "dominantColors": [],
-      "contentDescription": "",
-      "subjectTags": [],
-      "composition": null,
-      "textDensity": null,
-      "qualityScore": null,
-      "suitableRoles": [],
+      "contentDescription": "A male lion with a full mane resting on grass, facing the camera, with a fallen log and blurred background.",
+      "subjectTags": [
+        "lion",
+        "male",
+        "mane",
+        "wildlife",
+        "grass"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "hero-subject",
+        "gallery-media",
+        "section-media"
+      ],
       "usage": "page",
-      "annotator": "deterministic-only",
-      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-13T07:19:46.924Z",
       "sourceEtag": "e8eecd5c1ee10549f6000eab0774012a"
     },
     "/images/entity/zodiac-signs/libra.png": {
@@ -130,15 +171,26 @@
       "height": 1300,
       "orientation": "portrait",
       "dominantColors": [],
-      "contentDescription": "",
-      "subjectTags": [],
-      "composition": null,
-      "textDensity": null,
-      "qualityScore": null,
-      "suitableRoles": [],
+      "contentDescription": "Small brass balance scale with white stones on each pan, placed on a white plate; blurred Libra zodiac stickers and a pink candle in the background.",
+      "subjectTags": [
+        "libra",
+        "zodiac",
+        "scales",
+        "brass",
+        "stones",
+        "still-life"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "entity-icon"
+      ],
       "usage": "page",
-      "annotator": "deterministic-only",
-      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-13T07:18:15.715Z",
       "sourceEtag": "4333b45b304776fcbe7818539157ec66"
     },
     "/images/entity/zodiac-signs/pisces.png": {
@@ -147,15 +199,25 @@
       "height": 1300,
       "orientation": "portrait",
       "dominantColors": [],
-      "contentDescription": "",
-      "subjectTags": [],
-      "composition": null,
-      "textDensity": null,
-      "qualityScore": null,
-      "suitableRoles": [],
+      "contentDescription": "Two fish swimming underwater in pale blue-green water above a rocky seabed, with light filtering from the surface.",
+      "subjectTags": [
+        "fish",
+        "pisces",
+        "underwater",
+        "ocean",
+        "zodiac"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
       "usage": "page",
-      "annotator": "deterministic-only",
-      "annotatedAt": "2026-12-13T01:22:04.452Z",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-13T07:18:15.715Z",
       "sourceEtag": "76e3829fe606e687cfeab9d82fa943d8"
     },
     "/images/entity/zodiac-signs/sagittarius.png": {
@@ -240,6 +302,6 @@
     }
   },
   "vision": {
-    "lastVlmSuccessAt": "2026-12-13T01:22:04.452Z"
+    "lastVlmSuccessAt": "2026-12-13T07:19:46.924Z"
   }
 }
