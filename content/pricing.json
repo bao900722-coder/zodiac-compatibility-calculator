@@ -1,55 +1,85 @@
 {
-  "title": "Pricing — Free Score, $9.99 Full Report",
-  "description": "The match score is free. Unlock one pair's full written report for $9.99, or a five-report pack for $24.99. One-time payment, no subscription.",
-  "h1": "Pricing",
-  "heroText": "Two plans for people who want more than the free score: a complete written report for one pair, and a pack for anyone calculating several relationships. Both are one-time payments — there is no subscription, and the calculator itself stays free on the [home page](/).",
+  "title": "Zodiac Compatibility Calculator – Everything Is Free",
+  "description": "Every feature of the Zodiac Compatibility Calculator is free: match scores, sign lookup, the date table and shareable results. No account, no plans, nothing to pay.",
+  "h1": "Pricing: everything on this site is free",
+  "heroText": "This site has one price: nothing. The zodiac compatibility calculator, the birth-date sign lookup, the 12-sign date table and the shareable match result all run free, with no account to create and no card anywhere. There is no paid tier to unlock, because the whole job runs in your browser at no cost to anyone.",
   "ctas": [
-    { "label": "Full Report — coming soon", "product": "full-report", "comingSoon": true },
-    { "label": "Report Pack — coming soon", "product": "report-pack", "comingSoon": true }
+    {
+      "label": "Use the free calculator",
+      "href": "/",
+      "primary": true
+    }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Choose your plan",
-      "body": "Every plan starts from the same free calculator: no sign-up to get a score.",
+      "title": "Plans",
+      "body": "There are no plans to choose between, so this page is short on purpose. One entry covers everything the site does.",
       "items": [
-        { "title": "Free", "body": "$0. The 0–100 match score, one-sentence verdict and three-point reading for any pair of signs or birthdays, in your browser, no account needed." },
-        { "title": "Full Report — $9.99 once", "body": "One pair's complete report: long interpretations of all three dimensions, three relationship tips for that match, and a shareable report page of your own." },
-        { "title": "Report Pack — $24.99 once", "body": "Five full reports for $24.99 instead of $49.95, for anyone checking several relationships — friends, family, more than one partner." }
+        {
+          "title": "Free — the whole site",
+          "body": "0 USD, forever, for every visitor. Includes: the 0–100 compatibility score from two signs or two birth dates, the sign lookup with each sign's dates, element and best matches, the full date table, and a copyable shareable match result. No usage cap, no sign-up, no ads that interrupt a calculation."
+        }
       ]
     },
     {
-      "id": "compare",
-      "title": "What differs between the plans",
-      "body": "The free score is identical in every plan; the table shows only what changes.",
-      "table": {
-        "caption": "Plan comparison",
-        "columns": ["Free", "Full Report", "Report Pack"],
-        "rows": [
-          { "cells": ["Score, verdict and 3-point reading", "Included", "Included", "Included"] },
-          { "cells": ["Full written reports", "0", "1", "5"] },
-          { "cells": ["Long per-dimension interpretations", "—", "Included", "Included"] },
-          { "cells": ["Shareable report page", "—", "Included", "Included"] }
-        ]
-      }
-    },
-    {
-      "id": "trust",
-      "title": "Buying from this site",
-      "body": "Card checkout is not connected yet, so nothing is for sale today — the calculator stays free and the paid reports arrive once payments are switched on. When they open, both plans are one-time payments with no subscription, and the refund terms are the ones the refund policy states."
+      "id": "why-free",
+      "title": "Why there is nothing to pay",
+      "body": "A compatibility score from two sun signs is pure arithmetic on published tables: the date-to-sign conversion, the element and modality rules and the aspect angles all run in your browser. No server has to do paid work per match, so there is no cost to pass on. A subscription would charge you for a calculation that costs nothing to run — so the site does not have one.",
+      "items": [
+        {
+          "title": "What that means for you",
+          "body": "No account, no trial that expires, no feature that asks for payment on the result screen, and no reason to come back to a paywall. Bookmark the site and use it as often as you like."
+        }
+      ]
     }
   ],
   "faq": [
-    { "question": "Is it a subscription?", "answer": "No. Both paid plans are one-time payments. There is nothing to cancel and nothing renews — once the payment goes through, the reports are yours." },
-    { "question": "How will I pay when reports go on sale?", "answer": "Through the payment provider's hosted checkout, which takes the usual cards. Payment details are held by the provider, never by this site, and any tax is stated at checkout. Buying is not open yet." },
-    { "question": "Can I get a refund?", "answer": "Yes, under the terms of the [refund policy](/refund/): a report that did not generate correctly is refunded. Write through the [contact page](/contact/) with the email used at checkout." },
-    { "question": "What is the difference between one report and the pack?", "answer": "Price per report only: the pack works out cheaper per pair, and each report covers whichever pair you choose." },
-    { "question": "Do the reports expire?", "answer": "No. A bought report is yours to keep and share, with no time limit." }
+    {
+      "question": "Do I need an account to use the calculator?",
+      "answer": "No. The calculator, the sign lookup and the date table all work without any sign-in. You never give an email address to get a score, and no profile is created when you use the site."
+    },
+    {
+      "question": "Will any feature ever ask for payment?",
+      "answer": "No. There is no paid tier, no trial and no upgrade screen on this site. If you ever see a payment request here, it is not from this site — close the page and [let us know through the contact form](/contact/)."
+    },
+    {
+      "question": "Why is a tool like this free when other sites charge?",
+      "answer": "Some astrology portals put detailed reports behind a subscription, but those sell extra analysis beyond a sun sign score. This site does the one job it does — a 0–100 score from two signs or dates — and that job runs in your browser, so keeping it free costs the site nothing."
+    },
+    {
+      "question": "Is my data stored when I calculate a match?",
+      "answer": "No. The signs or dates you enter are converted and scored in your browser session, and nothing is sent to a server or saved afterwards. The details are in the [privacy policy](/privacy/)."
+    }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Pricing",
-    "url": "https://prj-d12a7e92-0d4-zodiac-compatib.shipsite-preview.dev/pricing/"
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Pricing: everything on this site is free",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Zodiac Compatibility Calculator"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Zodiac Compatibility Calculator",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      }
+    ]
   }
 }

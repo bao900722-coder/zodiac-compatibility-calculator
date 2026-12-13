@@ -1,33 +1,33 @@
 {
-  "title": "Refund policy",
-  "description": "Current refund and order status: the site is not accepting report payments or orders.",
-  "h1": "Refund policy",
-  "heroText": "Last updated: December 2026. No report orders or payments are currently being accepted, so there are no report purchases to refund.",
+  "title": "Refunds – Zodiac Compatibility Calculator",
+  "description": "Refund policy for Zodiac Compatibility Calculator: the tools are free, the site never charges, so there is nothing to refund.",
+  "h1": "Refund Policy",
+  "heroText": "",
   "ctas": [],
   "sections": [
     {
-      "id": "cancellation",
-      "title": "Current availability",
-      "body": "Paid reports and checkout are not available. The proposed amount on the [pricing page](/pricing/) is a research assumption, not a purchase offer."
+      "id": "everything-free",
+      "title": "Everything here is free",
+      "body": "Every tool on Zodiac Compatibility Calculator, from the love compatibility score to the birthday-to-sign lookup, is free with no account. The owner does not charge for the site, so there is no paid plan to cancel and no payment to refund. The [pricing page](/pricing/) lists what the site offers and what it costs: nothing."
     },
     {
-      "id": "refunds",
-      "title": "If a payment is taken in error",
-      "body": "If you believe a payment was taken in error, contact us through the [contact form](/contact/) with the payment reference. Do not send card details or birth information. We will review the issue and reply."
+      "id": "if-charged",
+      "title": "If you were ever charged",
+      "body": "The site's own tools take no payment and collect no card details, so a charge cannot come from using them. If you ever see a charge you believe came from this site, do not pay it twice: write through the message form on the [contact page](/contact/) with the date, the amount and the name shown on your statement, and the owner will look into it."
     },
     {
-      "id": "not-refundable",
-      "title": "Refund terms before launch",
-      "body": "A complete refund policy will be published before checkout becomes available. No report is sold until the sample, price, payment, and delivery flow have been reviewed."
-    },
-    {
-      "id": "how-paid",
-      "title": "No card details by email",
-      "body": "Never send card numbers or security codes through the contact form. If a future payment provider is added, its role and the final refund process will be documented before a sale is offered."
+      "id": "changes",
+      "title": "Changes",
+      "body": "If the site ever introduces paid features, this page will state the refund terms for them before they go on sale, and that version will apply from the day each feature is sold. Until then, this page's one fact stands: the tools are free, and refunds never arise."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Zodiac Compatibility Calculator"
+    }
   }
 }

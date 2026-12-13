@@ -1,56 +1,387 @@
 {
-  "title": "How the Zodiac Compatibility Score Works",
-  "description": "The source, formula, and limits behind our free Western Sun-sign compatibility score.",
-  "h1": "How the compatibility score works",
-  "heroText": "Every pairing uses the same published 78-pair Sun-sign dataset. The score is deterministic, easy to inspect, and not a prediction of relationship success.",
+  "title": "Zodiac Compatibility Calculator: How It Works",
+  "description": "How the Zodiac Compatibility Calculator turns two sun signs into a 0–100 score from elements, modalities and aspects — the dates, the three dimensions, and the limits.",
+  "h1": "How the Zodiac Compatibility Calculator Works",
+  "heroText": "The calculator takes two zodiac signs, or two birth dates it converts using the 12 published date ranges, and returns a 0–100 score with a one-sentence verdict and a per-dimension breakdown you can copy and share. This page shows exactly how that [sun sign compatibility](/) score is built: the date table, the three classical dimensions, and what the tool honestly does not do.",
   "ctas": [
-    { "label": "Try the free calculator", "href": "/" },
-    { "label": "Browse zodiac pair guides", "href": "/zodiac/" }
+    {
+      "label": "Calculate your match score",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Try the Chinese zodiac calculator",
+      "href": "/chinese-zodiac-compatibility/",
+      "primary": false
+    }
   ],
   "sections": [
     {
-      "id": "source",
-      "title": "Score source and attribution",
-      "body": "The calculator uses the 78-pair Sun-sign compatibility dataset published by [Fatesight](https://huggingface.co/datasets/fatesight/sun-sign-compatibility). The dataset is licensed under CC BY 4.0. We converted its CSV to JSON without changing score values or labels. The score was set by hand by the dataset author, not learned from relationship outcome data."
-    },
-    {
-      "id": "formula",
-      "title": "Two inputs make the overall score",
-      "body": "The overall score is the rounded mean of an element score and a modality score. The traditional angle between signs appears as context in the result wheel, but it does not enter the calculation.",
+      "id": "method",
+      "title": "The method, step by step",
+      "body": "Every calculation runs the same three steps: turn the inputs into two sun signs, score the pair on three classical dimensions, then combine those scores into one 0–100 number. Nothing about the visitor, the birth date or the result is stored between steps.",
       "items": [
-        { "title": "Element pairing", "body": "Same element: 90. Supporting pairs (fire with air, earth with water): 80. Other element pairs: 55." },
-        { "title": "Everyday pace", "body": "The modality table assigns 60 to cardinal/cardinal and fixed/fixed, 70 to mutable/mutable and cardinal/fixed, 80 to fixed/mutable, and 85 to cardinal/mutable." },
-        { "title": "Overall score", "body": "The two values are averaged and rounded to the nearest whole number, with halves rounded up. The published dataset ranges from 58 to 88." }
-      ]
+        {
+          "title": "Step 1: two birth dates or two signs",
+          "body": "You can enter two signs directly, or two birth dates. A birth date is matched against the 12 published date ranges below, and the matching sign is used. The table is the same one most western astrology sites publish."
+        },
+        {
+          "title": "Step 2: three classical dimensions",
+          "body": "The pair is scored on elements (fire, earth, air, water), modalities (cardinal, fixed, mutable) and aspects (the angle between the two signs on the zodiac wheel). Each dimension gets its own score."
+        },
+        {
+          "title": "Step 3: one 0–100 score and a verdict",
+          "body": "The three dimension scores are combined and rescaled to 0–100. You get the number, a one-sentence verdict, a short per-dimension breakdown, and a shareable match result you can copy."
+        },
+        {
+          "title": "Element match: fire, earth, air, water",
+          "body": "Signs of the same element read as an easy match: fire (Aries, Leo, Sagittarius) feeds fire, earth (Taurus, Virgo, Capricorn) steadies earth. Fire pairs well with air, earth with water. Fire against earth, or air against water, scores lowest here."
+        },
+        {
+          "title": "Modality match: cardinal, fixed, mutable",
+          "body": "The cardinal fixed mutable signs describe how each sign starts and holds a course. Two cardinal signs both want to lead, two fixed signs both refuse to move, so same-modality pairs score lower. A cardinal sign with a mutable sign flexes around each other, which scores higher."
+        },
+        {
+          "title": "Aspect match: the angle between the signs",
+          "body": "On the 12-sign wheel, each pair sits at one of five classical angles: conjunction (0), sextile (60), square (90), trine (120) and opposition (180). Trines and sextiles score highest, squares lowest, and oppositions sit in between as a strong but demanding match."
+        },
+        {
+          "title": "Worked example: Aries and Libra",
+          "body": "Aries is cardinal fire; Libra is cardinal air. The elements differ in a way that complements (fire with air), so the element score is high. The modalities match exactly — both cardinal — so the modality score drops. The pair sits at 180, an opposition, so the aspect score lands in the middle. That is why the verdict reads as a strong match that needs both sides to take turns leading."
+        }
+      ],
+      "table": {
+        "caption": "The 12 published zodiac signs dates, with each sign's element and modality",
+        "columns": [
+          "Sign",
+          "Dates",
+          "Element",
+          "Modality"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Aries",
+              "Mar 21 – Apr 19",
+              "Fire",
+              "Cardinal"
+            ],
+            "status": "working",
+            "recordKey": "aries",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://horoscope.com/"
+          },
+          {
+            "cells": [
+              "Taurus",
+              "Apr 20 – May 20",
+              "Earth",
+              "Fixed"
+            ],
+            "status": "working",
+            "recordKey": "taurus",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://horoscope.com/"
+          },
+          {
+            "cells": [
+              "Gemini",
+              "May 21 – Jun 20",
+              "Air",
+              "Mutable"
+            ],
+            "status": "working",
+            "recordKey": "gemini",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://horoscope.com/"
+          },
+          {
+            "cells": [
+              "Cancer",
+              "Jun 21 – Jul 22",
+              "Water",
+              "Cardinal"
+            ],
+            "status": "working",
+            "recordKey": "cancer",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://horoscope.com/"
+          },
+          {
+            "cells": [
+              "Leo",
+              "Jul 23 – Aug 22",
+              "Fire",
+              "Fixed"
+            ],
+            "status": "working",
+            "recordKey": "leo",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://horoscope.com/"
+          },
+          {
+            "cells": [
+              "Virgo",
+              "Aug 23 – Sep 22",
+              "Earth",
+              "Mutable"
+            ],
+            "status": "working",
+            "recordKey": "virgo",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://horoscope.com/"
+          },
+          {
+            "cells": [
+              "Libra",
+              "Sep 23 – Oct 22",
+              "Air",
+              "Cardinal"
+            ],
+            "status": "working",
+            "recordKey": "libra",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://horoscope.com/"
+          },
+          {
+            "cells": [
+              "Scorpio",
+              "Oct 23 – Nov 21",
+              "Water",
+              "Fixed"
+            ],
+            "status": "working",
+            "recordKey": "scorpio",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://horoscope.com/"
+          },
+          {
+            "cells": [
+              "Sagittarius",
+              "Nov 22 – Dec 21",
+              "Fire",
+              "Mutable"
+            ],
+            "status": "working",
+            "recordKey": "sagittarius",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://horoscope.com/"
+          },
+          {
+            "cells": [
+              "Capricorn",
+              "Dec 22 – Jan 19",
+              "Earth",
+              "Cardinal"
+            ],
+            "status": "working",
+            "recordKey": "capricorn",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://horoscope.com/"
+          },
+          {
+            "cells": [
+              "Aquarius",
+              "Jan 20 – Feb 18",
+              "Air",
+              "Fixed"
+            ],
+            "status": "working",
+            "recordKey": "aquarius",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://horoscope.com/"
+          },
+          {
+            "cells": [
+              "Pisces",
+              "Feb 19 – Mar 20",
+              "Water",
+              "Mutable"
+            ],
+            "status": "working",
+            "recordKey": "pisces",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://horoscope.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-12"
+      }
     },
     {
-      "id": "dimension-estimates",
-      "title": "How the six exploratory dimensions are estimated",
-      "body": "The source dataset provides only element and modality scores; it does not provide separate romance, communication, trust, emotion, values, or intimacy scores. To offer a six-bar reflection view, this site calculates its own weighted averages from those two source values. These estimates are illustrative, not separate source measurements, and have not been validated against relationship outcomes.",
+      "id": "sources",
+      "title": "Where the data comes from",
+      "body": "The method is the classical one: the four elements and the three modalities come from Hellenistic astrology, and the five aspect angles are the standard ones every western astrology tradition uses. The 12 date ranges in the table above were cross-checked against the signs pages of the large astrology portals, such as [Horoscope.com's zodiac signs pages](https://horoscope.com/) (read 12 Dec 2026) and [Astrology.com](https://www.astrology.com/) (read 12 Dec 2026), which publish the same dates. Where those portals agree, this site publishes their dates; a [sign near its cusp dates](/methodology/) may still differ from one portal's table by a day.",
       "items": [
-        { "title": "Love & romance", "body": "60% element score + 40% everyday-pace score." },
-        { "title": "Communication", "body": "35% element score + 65% everyday-pace score." },
-        { "title": "Trust", "body": "50% element score + 50% everyday-pace score." },
-        { "title": "Emotions", "body": "65% element score + 35% everyday-pace score." },
-        { "title": "Shared values", "body": "55% element score + 45% everyday-pace score." },
-        { "title": "Sex & intimacy", "body": "70% element score + 30% everyday-pace score." }
+        {
+          "title": "What the tool reads",
+          "body": "Nothing beyond your inputs. The date-to-sign conversion and the score both run from the published table and the classical rules above, in your browser session."
+        },
+        {
+          "title": "What it does not read",
+          "body": "No birth time, no birth place, no account, no chart data. The tool is deliberately built on sun signs only, which is why it is free and instant."
+        }
       ]
-    },
-    {
-      "id": "date-handling",
-      "title": "What a birthday contributes",
-      "body": "A birthday is used only to identify a conventional tropical Sun sign. The year is validated as part of the date, but it does not affect this score. This version does not calculate Moon phases or a full birth chart. Dates near a sign boundary can require the birth year, time, and place to identify the exact Sun sign."
     },
     {
       "id": "limits",
-      "title": "What the score can and cannot say",
-      "body": "This is an entertainment and self-reflection tool. The rules describe broad sign patterns; they have not been validated against real couple outcomes. A lower score does not mean a relationship is doomed, and a higher score does not guarantee success. Communication, circumstances, and individual choices matter beyond Sun signs."
-    },
-    {
-      "id": "reproducibility",
-      "title": "Reproducible results",
-      "body": "There are 78 unordered combinations for 12 signs, including same-sign pairs. Switching the order of the two signs returns the same score and canonical explanation. The source CSV and complete scoring rules are preserved in the project with attribution in [the dataset notes](/methodology/#source)."
+      "title": "What this method can and cannot tell you",
+      "body": "Sun sign compatibility is a coarse measure, and this site would rather say so than dress it up. Two people rarely sit in one sign alone.",
+      "items": [
+        {
+          "title": "It uses sun signs only",
+          "body": "A full reading also weighs the moon sign, the ascendant and the rest of the birth chart, which needs a birth time and place. This tool reads the sun sign alone, so treat its 0–100 score as a first read, not a verdict on a relationship."
+        },
+        {
+          "title": "Cusp dates are approximate",
+          "body": "People born a day or two from a boundary (for example Mar 20–21 or Dec 21–22) can land in either sign depending on the table used. If your birthday sits on a [cusp date](/), the sign on your official table is the one this tool uses."
+        },
+        {
+          "title": "It is for fun, not advice",
+          "body": "The score describes how classical astrology characterizes two signs. It is entertainment, and it is not a basis for relationship, medical, financial or legal decisions."
+        },
+        {
+          "title": "If a result looks wrong",
+          "body": "Sign, date or score that contradicts your own table? [Write to us through the contact form](/contact/) with the two inputs and the score you got, and we will check the table entry."
+        }
+      ]
     }
   ],
-  "schema": { "@context": "https://schema.org", "@type": "WebPage" }
+  "faq": [
+    {
+      "question": "Is zodiac compatibility the same for every pair of signs?",
+      "answer": "No. The three dimensions differ for every one of the 66 unordered pairs of signs. Fire with air and earth with water score high on elements, same-modality pairs score lower, and the aspect angle between the two signs shifts the total again — which is why the same sign can be a strong match for one sign and a demanding one for its neighbour."
+    },
+    {
+      "question": "Can I enter birth dates instead of sign names?",
+      "answer": "Yes. Give two birth dates and the calculator converts each one to its sign using the 12 published date ranges in the table above, then scores the pair exactly as if you had picked the signs yourself."
+    },
+    {
+      "question": "Are the zodiac sign dates exact for every year?",
+      "answer": "They are the standard published ranges, and most years they hold. The sun does not cross each boundary at the same hour every year, so a birthday on a cusp date — a day or two from a boundary — can belong to either sign. The tool uses the standard table and shows the sign it assigned you."
+    },
+    {
+      "question": "Does the score depend on my birth time or place?",
+      "answer": "No. Sun sign compatibility reads only the date, so the score is the same for everyone born under the two signs. A birth-time reading would need a full chart, which is a different tool with a different level of detail."
+    },
+    {
+      "question": "How do I share a match result?",
+      "answer": "Every result ends with a short summary line — the two signs, the score and the verdict — that you can copy and paste into a message. Nothing is uploaded anywhere when you copy it; the summary is plain text from your own browser."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "How the Zodiac Compatibility Calculator Works",
+        "description": "The method behind the 0–100 score: date ranges, elements, modalities and aspects.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Zodiac Compatibility Calculator"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Zodiac Compatibility Calculator"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Zodiac Compatibility Calculator",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "How It Works",
+            "item": "https://site.example/methodology/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is zodiac compatibility the same for every pair of signs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The three dimensions differ for every one of the 66 unordered pairs of signs. Fire with air and earth with water score high on elements, same-modality pairs score lower, and the aspect angle between the two signs shifts the total again."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I enter birth dates instead of sign names?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Give two birth dates and the calculator converts each one to its sign using the 12 published date ranges, then scores the pair exactly as if you had picked the signs yourself."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are the zodiac sign dates exact for every year?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They are the standard published ranges, and most years they hold. A birthday on a cusp date — a day or two from a boundary — can belong to either sign. The tool uses the standard table and shows the sign it assigned you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the score depend on my birth time or place?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Sun sign compatibility reads only the date, so the score is the same for everyone born under the two signs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I share a match result?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every result ends with a short summary line — the two signs, the score and the verdict — that you can copy and paste into a message. Nothing is uploaded anywhere when you copy it."
+            }
+          }
+        ]
+      }
+    ]
+  }
 }

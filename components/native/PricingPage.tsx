@@ -1,102 +1,59 @@
 import { Faq, Section } from "../Layout";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
-import PaymentsNote from "./PaymentsNote";
 import { renderCopy } from "@/lib/render-copy";
-import type { PageContent, PageSection } from "@/lib/content";
 import type { NativeRouteProps } from "./registry";
 
-type Cta = { label: string; href?: string; primary?: boolean; product?: string; comingSoon?: boolean };
+type PricingItem = { title: string; body: string };
 
-function CheckoutButton({ cta }: { cta: Cta }) {
-  if (cta.comingSoon || !cta.href) {
-    return <p className="price-cta price-cta-soon">{cta.label}</p>;
-  }
-  return (
-    <a className="ss-primary price-cta" href={cta.href}>
-      {cta.label}
-    </a>
-  );
-}
-
-function ComparisonTable({ table }: { table: NonNullable<PageSection["table"]> }) {
-  return (
-    <figure className="zdc-table">
-      <figcaption>
-        {table.caption}
-        {table.lastCheckedAt ? (
-          <>
-            {" "}
-            Checked <time dateTime={table.lastCheckedAt}>{table.lastCheckedAt}</time>.
-          </>
-        ) : null}
-      </figcaption>
-      <div className="ss-scroll">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col"><span className="ss-visually-hidden">Feature</span></th>
-              {table.columns.map((column) => (
-                <th key={column} scope="col">{column}</th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {table.rows.map((row) => (
-              <tr key={row.recordKey ?? row.cells[0]}>
-                <th scope="row">{row.cells[0]}</th>
-                {row.cells.slice(1).map((cell, index) => (
-                  <td key={index}>{cell}</td>
-                ))}
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    </figure>
-  );
-}
-
-function ctaForPlan(title: string, ctas: Cta[]) {
-  if (/full report/i.test(title)) return ctas.find((c) => c.product === "full-report");
-  if (/pack/i.test(title)) return ctas.find((c) => c.product === "report-pack");
-  return undefined;
-}
-
-/** Pricing: the conventional page — tier cards side by side, each with its own call to action. */
+/**
+ * Pricing: the whole site is free, and the page says it the conventional way —
+ * the one plan as a card with its price and what it includes, then why it can
+ * be free, then the FAQ. No checkout anywhere: there is nothing to sell.
+ */
 export default function PricingPage({ route, content, config }: NativeRouteProps) {
-  const sections = (content.sections ?? []) as PageSection[];
-  const ctas = (content.ctas ?? []) as Cta[];
+  const sections = (content.sections ?? []) as (PageSectionLike)[];
   const plans = sections.find((section) => section.id === "plans");
   const rest = sections.filter((section) => section.id !== "plans");
+  const cta = (content.ctas ?? []).find((c) => c.primary) ?? (content.ctas ?? [])[0];
   return (
     <>
       <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
-        <Section id="intro" level={1} title={content.h1} lead={content.heroText} />
-        <PaymentsNote />
+        <Section id="intro" level={1} title={content.h1} lead={content.heroText}>
+          {cta ? (
+            <a className="ss-primary zdc-pricing-cta" href={cta.href ?? "/"}>
+              {cta.label}
+            </a>
+          ) : null}
+        </Section>
         {plans ? (
           <Section id={plans.id} title={plans.title} lead={plans.body}>
             <div className="price-grid">
-              {plans.items?.map((item) => {
-                const cta = ctaForPlan(item.title, ctas);
-                return (
-                  <article key={item.title} className="price-card">
-                    <h3>{item.title}</h3>
-                    <p>{renderCopy(item.body)}</p>
-                    {cta ? (
-                      <CheckoutButton cta={cta} />
-                    ) : (
-                      <a className="price-cta price-cta-quiet" href="/">Calculate free</a>
-                    )}
-                  </article>
-                );
-              })}
+              {plans.items?.map((item) => (
+                <article key={item.title} className="price-card price-card-single">
+                  <h3>{item.title}</h3>
+                  <p className="price-amount">$0</p>
+                  <p>{renderCopy(item.body)}</p>
+                  <a className="ss-primary price-cta" href="/">
+                    Use the calculator
+                  </a>
+                </article>
+              ))}
             </div>
           </Section>
         ) : null}
         {rest.map((section) => (
-          <Section key={section.id} id={section.id} title={section.title} lead={section.table ? undefined : section.body || undefined}>
-            {section.table ? <ComparisonTable table={section.table} /> : null}
+          <Section key={section.id} id={section.id} title={section.title}>
+            <p>{renderCopy(section.body)}</p>
+            {section.items?.length ? (
+              <ul className="zdc-plain-list">
+                {section.items.map((item) => (
+                  <li key={item.title}>
+                    <strong>{item.title}:</strong> {renderCopy(item.body)}
+                  </li>
+                ))}
+              </ul>
+            ) : null}
           </Section>
         ))}
         {content.faq?.length ? (
@@ -109,3 +66,5 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
     </>
   );
 }
+
+type PageSectionLike = { id: string; title: string; body: string; items?: PricingItem[] };

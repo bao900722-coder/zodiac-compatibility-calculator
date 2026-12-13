@@ -183,7 +183,6 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
   const [nameB, setNameB] = useState("");
   const [birthA, setBirthA] = useState("");
   const [birthB, setBirthB] = useState("");
-  const [entryMode, setEntryMode] = useState<"sign" | "birthday">("sign");
   const [badA, setBadA] = useState(false);
   const [badB, setBadB] = useState(false);
   const [result, setResult] = useState<PairResult | null>(null);
@@ -223,7 +222,6 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
   const run = () => {
     if (latest.current.busy) return;
     if (!latest.current.a || !latest.current.b) return;
-    if (entryMode === "birthday" && (!derivedA || !derivedB)) return;
     setBusy(true);
     setNotice(null);
     timer.current = window.setTimeout(() => {
@@ -316,7 +314,25 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
     setNotice(null);
   };
 
-  const notReady = entryMode === "birthday" ? !derivedA || !derivedB : !a || !b;
+  // The example pair: fills every input the tool reads (names, birthdays; the
+  // signs follow from the birthdays), so a visitor sees a real result at once.
+  const example = () => {
+    if (timer.current) window.clearTimeout(timer.current);
+    setBusy(false);
+    setResult(null);
+    setNameA("Maya");
+    setNameB("Theo");
+    setBirthA("1990-08-04");
+    setBirthB("1992-02-09");
+    setBadA(false);
+    setBadB(false);
+    setCopied(false);
+    setNotice(null);
+    setA("leo");
+    setB("aquarius");
+  };
+
+  const notReady = !a || !b;
 
   const signField = (
     side: "a" | "b",
@@ -383,7 +399,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
   );
 
   return (
-    <div data-capability="zodiac-compat-score" data-operation="score">
+    <div data-capability="pair-match" data-operation="score" data-state={busy ? "working" : result ? "success" : "idle"}>
       <ToolFrame
       label={strings.toolLabel}
       state={busy ? "working" : result ? "success" : "idle"}
@@ -394,32 +410,19 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
             if (event.key === "Enter") run();
           }}
         >
-          <button type="button" className={"zdc-mode-toggle" + (entryMode === "birthday" ? " is-active" : "")} aria-pressed={entryMode === "birthday"} onClick={() => setEntryMode((m) => (m === "sign" ? "birthday" : "sign"))}>{entryMode === "sign" ? strings.useBirthdates : strings.useSigns}</button>
-
           <Fields className="zdc-people">
-            {entryMode === "sign" ? <>
-              <div className="zdc-person">
-                <label htmlFor="zdc-name-a">{strings.yourName}</label>
-                <input id="zdc-name-a" type="text" autoComplete="given-name" value={nameA} onChange={(event) => setNameA(event.target.value)} />
-                {signField("a", "zdc-sign-a", "person-a", strings.yourSign, a, (event) => setA(event.target.value))}
-              </div>
-              <div className="zdc-person">
-                <label htmlFor="zdc-name-b">{strings.theirName}</label>
-                <input id="zdc-name-b" type="text" autoComplete="off" value={nameB} onChange={(event) => setNameB(event.target.value)} />
-                {signField("b", "zdc-sign-b", "person-b", strings.theirSign, b, (event) => setB(event.target.value))}
-              </div>
-            </> : <>
-              <div className="zdc-person">
-                <label htmlFor="zdc-name-a">{strings.yourName}</label>
-                <input id="zdc-name-a" type="text" autoComplete="given-name" value={nameA} onChange={(event) => setNameA(event.target.value)} />
-                {birthField("a", "zdc-birth-a", "birthday-a", strings.orYourBirthday, birthA, badA, derivedA, (raw) => setBirth("a", raw))}
-              </div>
-              <div className="zdc-person">
-                <label htmlFor="zdc-name-b">{strings.theirName}</label>
-                <input id="zdc-name-b" type="text" autoComplete="off" value={nameB} onChange={(event) => setNameB(event.target.value)} />
-                {birthField("b", "zdc-birth-b", "birthday-b", strings.orTheirBirthday, birthB, badB, derivedB, (raw) => setBirth("b", raw))}
-              </div>
-            </>}
+            <div className="zdc-person">
+              <label htmlFor="zdc-name-a">{strings.yourName}</label>
+              <input id="zdc-name-a" type="text" autoComplete="given-name" value={nameA} onChange={(event) => setNameA(event.target.value)} />
+              {signField("a", "zdc-sign-a", "sign-a", strings.yourSign, a, (event) => setA(event.target.value))}
+              {birthField("a", "zdc-birth-a", "date-a", strings.orYourBirthday, birthA, badA, derivedA, (raw) => setBirth("a", raw))}
+            </div>
+            <div className="zdc-person">
+              <label htmlFor="zdc-name-b">{strings.theirName}</label>
+              <input id="zdc-name-b" type="text" autoComplete="off" value={nameB} onChange={(event) => setNameB(event.target.value)} />
+              {signField("b", "zdc-sign-b", "sign-b", strings.theirSign, b, (event) => setB(event.target.value))}
+              {birthField("b", "zdc-birth-b", "date-b", strings.orTheirBirthday, birthB, badB, derivedB, (raw) => setBirth("b", raw))}
+            </div>
           </Fields>
           <PrimaryAction
             type="button"
@@ -430,9 +433,22 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
           >
             {busy ? strings.working : notReady ? strings.calculateNeed : strings.calculate}
           </PrimaryAction>
+          <div className="zdc-example-row">
+            <button
+              type="button"
+              className="zdc-example-link"
+              data-shipsite-example
+              onClick={example}
+            >
+              {strings.tryExample}
+            </button>
+            <span className="zdc-example-credit" data-shipsite-example-credit>
+              {strings.exampleCredit}
+            </span>
+          </div>
         </div>
       ) : undefined}
-      result={
+      result={result || (resultOnly && resultLoaded) ? (
         <div className="zdc-result" aria-live="polite">
           {result ? (
             <div className="zdc-well" data-tool-output>
@@ -528,7 +544,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
             </div>
           ) : null}
         </div>
-      }
+      ) : undefined}
     />
     </div>
   );

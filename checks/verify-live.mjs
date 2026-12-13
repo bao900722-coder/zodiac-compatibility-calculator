@@ -23,7 +23,7 @@ async function drive(page, viewport, isPhone) {
   await page.waitForTimeout(400);
 
   // Tool root present on the first screen
-  const root = page.locator('[data-capability="zodiac-compat-score"]');
+  const root = page.locator('[data-capability="pair-match"]');
   note("tool-root", await root.count() === 1, "capability root on /");
 
   // Sign selects: every option a real zodiac sign, change both
@@ -87,7 +87,7 @@ async function drive(page, viewport, isPhone) {
   // First screen holds the loop at 1440x900 (skip on phone)
   if (!isPhone) {
     const fits = await page.evaluate(() => {
-      const root2 = document.querySelector('[data-capability="zodiac-compat-score"]');
+      const root2 = document.querySelector('[data-capability="pair-match"]');
       if (!root2) return false;
       const r = root2.getBoundingClientRect();
       const btn2 = document.querySelector('[data-jtbd-action="calculate"]');

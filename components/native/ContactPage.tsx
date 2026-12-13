@@ -14,11 +14,18 @@ type ContactSection = { id: string; title: string; body: string; items?: { title
 export default function ContactPage({ route, content, config }: NativeRouteProps) {
   const sections = (content.sections ?? []) as ContactSection[];
   const language = config.language || "en";
+  const cta = (content.ctas ?? []).find((c) => c.primary) ?? (content.ctas ?? [])[0];
   return (
     <>
       <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
-        <Section id="reach" level={1} title={content.h1} lead={content.heroText} />
+        <Section id="reach" level={1} title={content.h1} lead={content.heroText}>
+          {cta ? (
+            <a className="ss-primary zdc-pricing-cta" href={cta.href ?? "/"}>
+              {cta.label}
+            </a>
+          ) : null}
+        </Section>
         <Section id="form">
           <ContactForm language={language} />
         </Section>

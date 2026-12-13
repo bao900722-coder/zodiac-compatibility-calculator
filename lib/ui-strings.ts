@@ -73,6 +73,21 @@ const primary = {
   useSigns: "Use zodiac signs instead",
   modeHint: "Enter birth dates if you don't know the sign",
 
+  // Sign lookup (birthday to sign)
+  lookupTitle: "Birthday to sign",
+  lookupHint: "Not sure of your sign? Enter your birthday.",
+  lookupBirthdayLabel: "Your birthday",
+  lookupCta: "Find my sign",
+  lookupNeed: "Enter a birthday",
+  tryExample: "Try an example",
+  exampleCredit: "The example pair uses the site's own zodiac sign data (Leo and Aquarius).",
+  lookupExampleCredit: "The example date, August 4, falls under Leo in the site's own zodiac sign data.",
+  lookupYourSign: "Your sign",
+  lookupDates: "Dates",
+  lookupElement: "Element",
+  lookupBest: "Best matches",
+  lookupBad: "Couldn't read that date — try a month and day, like August 1 or 08/01/1995.",
+
   // Pricing
   billingMonthly: "Monthly",
   billingYearly: "Yearly",
@@ -89,6 +104,7 @@ const primary = {
   contactSent: "Message stored — we reply within a few days.",
   contactFailed: "The message could not be stored — please try again.",
   calculateNeed: "Pick both signs",
+  calculateNeedBirthday: "Enter both birthdays",
   working: "Reading the wheel…",
   startOver: "Start over",
   downloadCard: "Download card",

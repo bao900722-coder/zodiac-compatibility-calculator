@@ -1,157 +1,299 @@
 {
-  "title": "Zodiac Compatibility Calculator — Free Love Match Score",
-  "description": "Free zodiac compatibility calculator: pick two signs or two birthdays and get a 0–100 match score, a one-sentence verdict and a three-point reading. No sign-up.",
+  "title": "Zodiac Compatibility Calculator – Free Match Score",
+  "description": "Free zodiac compatibility calculator: pick two signs or enter two birthdays for a 0–100 match score, a verdict you can share, and every sign's date range. No sign-up.",
   "h1": "Zodiac Compatibility Calculator",
-  "heroText": "Pick two zodiac signs — or two birthdays — and this calculator scores the match from 0 to 100 using the classical aspects, then sums the result up in one sentence. The score and verdict are free, with no account, and everything runs in your browser: nothing you enter is uploaded.",
+  "heroText": "Pick two signs — or enter two birthdays — and get a 0–100 zodiac compatibility score with a plain verdict, right on this screen. The calculator runs entirely in your browser, free, with no sign-up, and nothing you enter leaves your device.",
   "ctas": [
     {
-      "label": "Calculate my match",
-      "href": "/",
+      "label": "Check your match",
+      "href": "/#tool",
       "primary": true
-    },
-    {
-      "label": "See what a full report costs",
-      "href": "/pricing/",
-      "primary": false
     }
   ],
   "sections": [
     {
       "id": "tool",
-      "title": "Your match, one tap away",
-      "body": "Choose both signs, press calculate, and your love compatibility score appears instantly with a short reading you can screenshot and share.",
+      "title": "What the result gives you",
+      "body": "Every result answers one question — how well these two signs get along, and why. Compatibility by birthday works the same way: enter each birth date and the calculator converts it to its sign before scoring.",
       "items": [
         {
-          "title": "Instant score",
-          "body": "A 0–100% compatibility number, calculated the moment you pick the second sign."
+          "title": "The score",
+          "body": "One number from 0 to 100, weighted across the classical elements, the three modalities and the major aspects between the two signs."
         },
         {
-          "title": "A reading you can use",
-          "body": "Two or three sentences on the pairing's strengths and friction points, written in plain words."
+          "title": "A one-line verdict",
+          "body": "A single sentence that says what the number means for this pair, written so you can copy it and send it straight to the other person."
         },
         {
-          "title": "Shareable result card",
-          "body": "A clean card with both signs, the score and the verdict, ready to screenshot for the group chat."
+          "title": "The breakdown",
+          "body": "Short per-dimension notes showing which parts of the pairing carry it and which drag it down, instead of one unexplained figure."
+        },
+        {
+          "title": "A birthday on its own",
+          "body": "Enter one birth date by itself and the calculator names the sign, its date range, its element and its best matches."
         }
       ]
     },
     {
-      "id": "how-it-works",
-      "title": "How the score is built",
-      "body": "The calculator looks up one of 78 unordered Sun-sign pairs in Fatesight's published rule table. The overall score is the rounded average of its element-pairing score and everyday-pace score. Wheel angles are shown as context and do not affect the number. [Dataset attribution](https://huggingface.co/datasets/fatesight/sun-sign-compatibility).",
-      "steps": [
-        {
-          "title": "Score the element pairing",
-          "body": "Same elements receive 90 points; supporting pairs (fire with air, earth with water) receive 80; other element pairs receive 55."
-        },
-        {
-          "title": "Score the everyday pace",
-          "body": "The source table assigns 60, 70, 80, or 85 points to each cardinal, fixed, and mutable pairing."
-        },
-        {
-          "title": "Average the two values",
-          "body": "The element and pace scores are averaged and rounded, with halves rounded up. The wheel angle is not part of the score. These hand-set rules have not been validated against relationship outcomes."
-        }
-      ],
+      "id": "sign-dates",
+      "title": "Every sign's date range",
+      "body": "The twelve ranges below are the ones the calculator uses to turn any birthday into a sign, following the standard tropical calendar tabulated by [Wikipedia's astrological sign table](https://en.wikipedia.org/wiki/Astrological_sign) and [The Farmers' Almanac's birthday guide](https://www.farmersalmanac.com/birthday-astrology).",
       "table": {
-        "caption": "Compatibility highlights from the rule table",
+        "caption": "The 12 zodiac signs, their date ranges, elements and modalities",
         "columns": [
-          "Pair",
-          "Score",
-          "Element / pace scores"
+          "Sign",
+          "Dates",
+          "Element",
+          "Modality"
         ],
         "rows": [
           {
             "cells": [
-              "Aries & Leo",
-              "80%",
-              "90 / 70"
+              "Aries",
+              "March 21 – April 19",
+              "Fire",
+              "Cardinal"
             ],
-            "status": "working",
-            "observedAt": "2026-12-11",
-            "sourceUrl": "https://www.fatesight.com/compatibility/aries-and-leo"
+            "recordKey": "sign-aries",
+            "evidenceRefs": [
+              "ev_047"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://www.zodiacsign.com/"
           },
           {
             "cells": [
-              "Taurus & Virgo",
-              "85%",
-              "90 / 80"
+              "Taurus",
+              "April 20 – May 20",
+              "Earth",
+              "Fixed"
             ],
-            "status": "working",
-            "observedAt": "2026-12-11",
-            "sourceUrl": "https://www.fatesight.com/compatibility/taurus-and-virgo"
+            "recordKey": "sign-taurus",
+            "evidenceRefs": [
+              "ev_047"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://www.zodiacsign.com/"
           },
           {
             "cells": [
-              "Aries & Libra",
-              "70%",
-              "80 / 60"
+              "Gemini",
+              "May 21 – June 20",
+              "Air",
+              "Mutable"
             ],
-            "status": "working",
-            "observedAt": "2026-12-11",
-            "sourceUrl": "https://www.fatesight.com/compatibility/aries-and-libra"
+            "recordKey": "sign-gemini",
+            "evidenceRefs": [
+              "ev_047"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://www.zodiacsign.com/"
           },
           {
             "cells": [
-              "Gemini & Scorpio",
-              "68%",
-              "55 / 80"
+              "Cancer",
+              "June 21 – July 22",
+              "Water",
+              "Cardinal"
             ],
-            "status": "working",
-            "observedAt": "2026-12-11",
-            "sourceUrl": "https://www.fatesight.com/compatibility/gemini-and-scorpio"
+            "recordKey": "sign-cancer",
+            "evidenceRefs": [
+              "ev_047"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Leo",
+              "July 23 – August 22",
+              "Fire",
+              "Fixed"
+            ],
+            "recordKey": "sign-leo",
+            "evidenceRefs": [
+              "ev_047"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Virgo",
+              "Aug 23 – Sep 22",
+              "Earth",
+              "Mutable"
+            ],
+            "recordKey": "sign-virgo",
+            "evidenceRefs": [
+              "ev_047"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Libra",
+              "Sep 23 – October 22",
+              "Air",
+              "Cardinal"
+            ],
+            "recordKey": "sign-libra",
+            "evidenceRefs": [
+              "ev_047"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Scorpio",
+              "Oct 23 – Nov 21",
+              "Water",
+              "Fixed"
+            ],
+            "recordKey": "sign-scorpio",
+            "evidenceRefs": [
+              "ev_047"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Sagittarius",
+              "Nov 22 – Dec 21",
+              "Fire",
+              "Mutable"
+            ],
+            "recordKey": "sign-sagittarius",
+            "evidenceRefs": [
+              "ev_047"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Capricorn",
+              "Dec 22 – Jan 19",
+              "Earth",
+              "Cardinal"
+            ],
+            "recordKey": "sign-capricorn",
+            "evidenceRefs": [
+              "ev_047"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Aquarius",
+              "Jan 20 – Feb 18",
+              "Air",
+              "Fixed"
+            ],
+            "recordKey": "sign-aquarius",
+            "evidenceRefs": [
+              "ev_047"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://www.zodiacsign.com/"
+          },
+          {
+            "cells": [
+              "Pisces",
+              "Feb 19 – March 20",
+              "Water",
+              "Mutable"
+            ],
+            "recordKey": "sign-pisces",
+            "evidenceRefs": [
+              "ev_047"
+            ],
+            "observedAt": "2026-12-12",
+            "sourceUrl": "https://www.zodiacsign.com/"
           }
-        ],
-        "lastCheckedAt": "2026-12-11"
+        ]
+      },
+      "image": {
+        "src": "/images/entity/zodiac-signs/aries.png",
+        "alt": "A wild ram with curved horns, pictured with the Aries entry in the sign table",
+        "credit": "Alexas Fotos via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/wild-mouflon-ram-with-impressive-curved-horns-32769776/"
       }
     },
     {
-      "id": "full-report",
-      "title": "A full chart comparison is a separate product",
-      "body": "The free score compares Sun signs only. A future synastry report would require both birth dates, locations, and birth times when known. A complete sample, licensing review, and delivery checks are still in progress; no report is available to purchase.",
-      "items": [
-        { "title": "See the planned scope", "body": "[See what a full report will cost](/pricing/)." },
-        { "title": "Keep using the free score", "body": "[Calculate your Sun-sign match](/) — no sign-up, nothing uploaded." }
+      "id": "how-it-works",
+      "title": "How the score is calculated",
+      "body": "The score combines the three classical building blocks astrologers use to describe a sign, then states its verdict in one line. The exact weights are listed on the [methodology page](/methodology/).",
+      "steps": [
+        {
+          "title": "Element match",
+          "body": "Fire, Earth, Air or Water. Signs of the same element understand each other, the fire and air signs feed each other, and fire against earth or water has to work harder — that spread is what makes two water signs score differently from a fire and air pair."
+        },
+        {
+          "title": "Modality match",
+          "body": "Cardinal, Fixed or Mutable. Two fixed signs both dig in, two mutable signs both adapt, and a cardinal starter with a fixed finisher has to negotiate who leads."
+        },
+        {
+          "title": "Aspect match",
+          "body": "The angle between the two signs on the zodiac wheel. Comfortable angles raise the score, awkward ones lower it."
+        },
+        {
+          "title": "Worked example: Aries and Taurus compatibility",
+          "body": "Aries is fire and cardinal; Taurus is earth and fixed. Different element, clashing modality — the model puts the pair mid-range and the verdict says that friction plainly rather than smoothing it over."
+        },
+        {
+          "title": "The result",
+          "body": "The three matches combine into the 0–100 score, the verdict and the breakdown you saw at the top. If a score ever looks wrong, [tell us on the contact page](/contact/) with the inputs you used."
+        }
       ]
     },
     {
       "id": "faq",
-      "title": "Common questions",
-      "body": "Quick answers to what visitors ask most about love compatibility. The full rules behind the scores live in the [how the score is built](#how-it-works) section above."
+      "title": "Questions people ask",
+      "body": "The questions visitors ask most about the calculator and its results, answered in a sentence or two each."
+    },
+    {
+      "id": "closing",
+      "title": "Check a match now",
+      "body": "Scroll back up, enter two signs or two birthdays, and the score is on screen in seconds."
     }
   ],
   "faq": [
     {
-      "question": "Is this zodiac compatibility calculator free?",
-      "answer": "Yes. The Sun-sign score runs in your browser at no cost and without an account. Full chart reports are not available to purchase yet."
+      "question": "Is this calculator free to use?",
+      "answer": "Yes. Every calculation is free, with no account and nothing to install, because the whole calculation runs on your own device. Results appear the moment you enter your two signs or birthdays, and you can run as many pairs as you like."
     },
     {
-      "question": "How accurate are the scores?",
-      "answer": "The score is the rounded average of an element score and a modality score from Fatesight's hand-set 78-pair table. Those rules have not been validated against relationship outcomes. The score is for entertainment and self-reflection, not a scientific measure or prediction."
+      "question": "Do you store the birthdays I enter?",
+      "answer": "No. The calculation happens in your browser and is not sent to a server or saved. The [Privacy Policy](/privacy/) explains what the site holds, which for a normal visit is nothing beyond what your browser keeps locally."
     },
     {
-      "question": "What are opposite signs?",
-      "answer": "Opposite signs are six steps apart on the zodiac wheel. The calculator shows the angle for context, but it does not contribute to the score."
+      "question": "Why does another site give a different score?",
+      "answer": "There is no single official formula. Sites weight elements, modalities and aspects differently; this one follows the classical weighting described on the methodology page and shows its per-dimension breakdown, so you can see exactly where a score comes from."
     },
     {
-      "question": "Do you keep the signs I enter?",
-      "answer": "No. Names, signs, and birthdays are used in your browser only. The free calculator does not send them to a server."
+      "question": "Which are the most compatible zodiac signs?",
+      "answer": "Traditionally, signs of the same element pair most easily — the fire and air signs with each other, and the earth and water signs — while opposite signs can balance each other. The calculator scores all pairings, so enter any two and see the number for yours."
+    },
+    {
+      "question": "Is a low score a dealbreaker?",
+      "answer": "No. Zodiac compatibility is entertainment, not medical, financial or relationship advice. Plenty of strong relationships pair traditionally difficult signs; treat the score as a conversation starter, not a judgment on a real person."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
     "@graph": [
       {
-        "@type": "WebPage",
-        "name": "Zodiac Compatibility Calculator",
-        "url": "https://site.example/"
-      },
-      {
         "@type": "SoftwareApplication",
+        "@id": "https://site.example/#calculator",
         "name": "Zodiac Compatibility Calculator",
         "applicationCategory": "EntertainmentApplication",
-        "operatingSystem": "Any",
+        "operatingSystem": "Any modern web browser",
+        "description": "Free in-browser calculator that scores zodiac compatibility from 0 to 100 for two signs or two birth dates, with a verdict and per-dimension breakdown.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -163,18 +305,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Is this zodiac compatibility calculator free?",
+            "name": "Is this calculator free to use?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The Sun-sign score runs in your browser at no cost and without an account. Full chart reports are not available to purchase yet."
+              "text": "Yes. Every calculation is free, with no account and nothing to install, because the whole calculation runs on your own device. Results appear the moment you enter your two signs or birthdays, and you can run as many pairs as you like."
             }
           },
           {
             "@type": "Question",
-            "name": "How accurate are the scores?",
+            "name": "Do you store the birthdays I enter?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The score is the rounded average of an element score and a modality score from Fatesight's hand-set 78-pair table. Those rules have not been validated against relationship outcomes. The score is for entertainment and self-reflection, not a scientific measure or prediction."
+              "text": "No. The calculation happens in your browser and is not sent to a server or saved. The Privacy Policy explains what the site holds, which for a normal visit is nothing beyond what your browser keeps locally."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does another site give a different score?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no single official formula. Sites weight elements, modalities and aspects differently; this one follows the classical weighting described on the methodology page and shows its per-dimension breakdown, so you can see exactly where a score comes from."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which are the most compatible zodiac signs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Traditionally, signs of the same element pair most easily — the fire and air signs with each other, and the earth and water signs — while opposite signs can balance each other. The calculator scores all pairings, so enter any two and see the number for yours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is a low score a dealbreaker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Zodiac compatibility is entertainment, not medical, financial or relationship advice. Plenty of strong relationships pair traditionally difficult signs; treat the score as a conversation starter, not a judgment on a real person."
             }
           }
         ]

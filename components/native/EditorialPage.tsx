@@ -13,7 +13,14 @@ function SectionTable({ table }: { table: NonNullable<PageSection["table"]> }) {
         <tbody>{table.rows.map((row, index) => (
           <tr key={row.recordKey ?? index}>
             <th scope="row">{row.cells[0]}</th>
-            {row.cells.slice(1).map((cell, cellIndex) => <td key={cellIndex}>{cell}</td>)}
+            {row.cells.slice(1).map((cell, cellIndex) => (
+              <td key={cellIndex}>
+                {cell}
+                {cellIndex === row.cells.length - 2 && row.sourceUrl ? (
+                  <> <a href={row.sourceUrl}>source</a></>
+                ) : null}
+              </td>
+            ))}
           </tr>
         ))}</tbody>
       </table>
