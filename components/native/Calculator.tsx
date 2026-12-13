@@ -381,7 +381,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
   );
 
   return (
-    <div data-capability="pair-match" data-operation="score">
+    <div data-capability="pair-match" data-operation="score" data-state={busy ? "working" : result ? "success" : "idle"}>
       <ToolFrame
       label={strings.toolLabel}
       state={busy ? "working" : result ? "success" : "idle"}

@@ -41,7 +41,7 @@ export default function SignLookup({ strings }: { strings: UiStrings }) {
   }
 
   const ready = value.trim().length > 0;
-  const state = failed ? "error" : result ? "answered" : ready ? "ready" : "empty";
+  const state = failed ? "error" : result ? "success" : ready ? "ready" : "empty";
 
   return (
     <section

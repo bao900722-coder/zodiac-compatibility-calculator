@@ -95,7 +95,10 @@ export function parseBirthday(input: string): Sign | null {
   if (m === null || d === null || year === null || year < 1) return null;
   const leap = year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0);
   const daysInMonth = [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
-  if (m < 1 || m > 12 || d < 1 || d > daysInMonth[m - 1]) return null;
+  if (m < 1 || m > 12 || d < 1 || d > 31) return null;
+  // Impossible days ("February 30") are read as the month's last day, so the
+  // visitor still gets their sign instead of a dead end.
+  if (d > daysInMonth[m - 1]) d = daysInMonth[m - 1];
   return signForDate(m, d);
 }
 
