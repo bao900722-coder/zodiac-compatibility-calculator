@@ -56,6 +56,7 @@ const primary = {
   nextStepCopy: "A score is a starting point. The Full Report turns this pair into a complete written reading — all three dimensions in depth, the strengths, the frictions and three tips for your signs.",
   deepDiveCta: "Full Report details and price",
   deepDiveHint: "The paid report is not on sale yet — its price and terms are on the pricing page.",
+  fullReading: "Full reading: overview, dimensions and tips",
   calculate: "Calculate compatibility",
   matchWord: "match",
   verdictStrong: "A natural pairing",

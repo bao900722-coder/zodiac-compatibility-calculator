@@ -252,6 +252,15 @@
 }
 
 /* ---------- The calculator (inside the white tool card) ---------- */
+.zdc-fold > summary {
+  list-style: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--accent-strong, #e7b04a);
+  padding: 4px 0;
+}
+.zdc-fold > summary::-webkit-details-marker { display: none; }
+.zdc-fold[open] > summary { margin-bottom: 8px; }
 
 .zdc-form {
   display: grid;
@@ -386,8 +395,8 @@
 }
 .zdc-well {
   display: grid;
-  grid-template-columns: minmax(240px, 300px) 1fr;
-  gap: clamp(20px, 3vw, 44px);
+  grid-template-columns: minmax(200px, 214px) 1fr;
+  gap: clamp(20px, 2.5vw, 36px);
   align-items: start;
   animation: zdc-arrive 0.28s ease-out;
 }
@@ -397,7 +406,7 @@
 .zdc-answer {
   min-width: 0;
   display: grid;
-  gap: 14px;
+  gap: 10px;
 }
 .zdc-pair {
   margin: 0;
@@ -630,7 +639,7 @@
 /* The wheel */
 .zdc-ring {
   width: 100%;
-  max-width: 300px;
+  max-width: 214px;
   height: auto;
 }
 .zdc-ring-track {

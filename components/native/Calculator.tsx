@@ -464,7 +464,23 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
                 </div>
                 <p className="zdc-aspect">{strings.wheelContext}: {result.aspect.name} ({result.aspect.degrees}°), {strings.wheelNotScored}.</p>
                 <p className="zdc-reading">{result.reading}</p>
-                <section className="zdc-story-section" aria-labelledby="zdc-overview-title">
+                <div className="zdc-actions">
+                  <button type="button" className="ss-secondary" onClick={() => void copy()}>
+                    {copied ? strings.copied : strings.copyResult}
+                  </button>
+                  <button type="button" className="ss-secondary" onClick={() => void download()}>
+                    {strings.downloadCard}
+                  </button>
+                  {resultOnly ? (
+                    <a className="ss-link" href="/">{strings.calculateAnother}</a>
+                  ) : (
+                    <button type="button" className="ss-link" onClick={reset}>{strings.startOver}</button>
+                  )}
+                </div>
+                {notice ? <p className="zdc-notice" role="status">{notice}</p> : null}
+                <details className="zdc-fold">
+                  <summary>{strings.fullReading}</summary>
+                  <section className="zdc-story-section" aria-labelledby="zdc-overview-title">
                   <h3 id="zdc-overview-title">{strings.overviewTitle}</h3>
                   {interpretation?.overview.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
                 </section>
@@ -521,21 +537,8 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
                     </section>
                   ))}
                 </div>
-                <div className="zdc-actions">
-                  <button type="button" className="ss-secondary" onClick={() => void copy()}>
-                    {copied ? strings.copied : strings.copyResult}
-                  </button>
-                  <button type="button" className="ss-secondary" onClick={() => void download()}>
-                    {strings.downloadCard}
-                  </button>
-                  {resultOnly ? (
-                    <a className="ss-link" href="/">{strings.calculateAnother}</a>
-                  ) : (
-                    <button type="button" className="ss-link" onClick={reset}>{strings.startOver}</button>
-                  )}
-                </div>
-                {notice ? <p className="zdc-notice" role="status">{notice}</p> : null}
-              </div>
+              </details>
+            </div>
             </div>
           ) : resultOnly && resultLoaded ? (
             <div className="zdc-result-empty">
