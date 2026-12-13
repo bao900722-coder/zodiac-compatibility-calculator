@@ -1,8 +1,8 @@
 {
-  "/images/entity/zodiac-signs/aries.png": {
-    "src": "/images/derived/share/entity/zodiac-signs/aries.77267e30.1200x630.jpg",
+  "/images/entity/zodiac-signs/taurus.png": {
+    "src": "/images/derived/share/entity/zodiac-signs/taurus.e802942d.1200x630.jpg",
     "width": 1200,
     "height": 630,
-    "sha": "77267e30e7e6854220f75e1da7a51ea559b1554d53300a311af69da119b1760e"
+    "sha": "e802942d0eea9fa9db5f2bab720a9bc8b72f237e93e56ce34e870a60c4c32089"
   }
 }

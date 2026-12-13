@@ -50,7 +50,7 @@ function RuleTable({ table }: { table: NonNullable<HomeSection["table"]> }) {
                     {index === row.cells.length - 2 && row.sourceUrl ? (
                       <>
                         {" "}
-                        <a href={row.sourceUrl}>source</a>
+                        <a className="ss-source" href={row.sourceUrl}>source</a>
                       </>
                     ) : null}
                   </td>
@@ -85,9 +85,12 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
         ) : null}
         {sections.map((section) => {
           if (section.id === "faq") {
+            const faqItems = section.items?.length
+              ? section.items.map((item) => ({ question: item.title, answer: item.body }))
+              : faq;
             return (
               <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
-                <Faq items={faq} />
+                <Faq items={faqItems} />
                 <p className="back-tool">
                   <a href="#tool">{strings.backToTool}</a>
                 </p>

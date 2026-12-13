@@ -1,1 +1,288 @@
-{}
+{
+  "/images/entity/zodiac-signs/aquarius.png": {
+    "width": 946,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/entity/zodiac-signs/aquarius.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/aquarius.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/entity/zodiac-signs/aries.png": {
+    "width": 1880,
+    "height": 1253,
+    "variants": [
+      {
+        "src": "/images/derived/entity/zodiac-signs/aries.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/aries.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/aries.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/aries.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/aries.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/aries.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/entity/zodiac-signs/cancer.png": {
+    "width": 1880,
+    "height": 1253,
+    "variants": [
+      {
+        "src": "/images/derived/entity/zodiac-signs/cancer.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/cancer.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/cancer.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/cancer.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/cancer.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/cancer.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/entity/zodiac-signs/capricorn.png": {
+    "width": 1880,
+    "height": 1253,
+    "variants": [
+      {
+        "src": "/images/derived/entity/zodiac-signs/capricorn.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/capricorn.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/capricorn.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/capricorn.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/capricorn.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/capricorn.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/entity/zodiac-signs/gemini.png": {
+    "width": 868,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/entity/zodiac-signs/gemini.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/gemini.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/entity/zodiac-signs/leo.png": {
+    "width": 1880,
+    "height": 1253,
+    "variants": [
+      {
+        "src": "/images/derived/entity/zodiac-signs/leo.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/leo.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/leo.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/leo.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/leo.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/leo.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/entity/zodiac-signs/libra.png": {
+    "width": 867,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/entity/zodiac-signs/libra.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/libra.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/entity/zodiac-signs/pisces.png": {
+    "width": 731,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/entity/zodiac-signs/pisces.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/pisces.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/entity/zodiac-signs/sagittarius.png": {
+    "width": 975,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/entity/zodiac-signs/sagittarius.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/sagittarius.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/sagittarius.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/sagittarius.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/entity/zodiac-signs/taurus.png": {
+    "width": 1624,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/entity/zodiac-signs/taurus.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/taurus.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/taurus.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/taurus.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/taurus.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/taurus.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/entity/zodiac-signs/virgo.png": {
+    "width": 867,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/entity/zodiac-signs/virgo.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/entity/zodiac-signs/virgo.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  }
+}

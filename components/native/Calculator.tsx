@@ -368,6 +368,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
       }
     >
       <input
+        className="ss-field"
         id={id}
         type="text"
         data-tool-input={hook}
@@ -400,23 +401,23 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
             {entryMode === "sign" ? <>
               <div className="zdc-person">
                 <label htmlFor="zdc-name-a">{strings.yourName}</label>
-                <input id="zdc-name-a" type="text" autoComplete="given-name" value={nameA} onChange={(event) => setNameA(event.target.value)} />
+                <input id="zdc-name-a" className="ss-field" type="text" autoComplete="given-name" value={nameA} onChange={(event) => setNameA(event.target.value)} />
                 {signField("a", "zdc-sign-a", "person-a", strings.yourSign, a, (event) => setA(event.target.value))}
               </div>
               <div className="zdc-person">
                 <label htmlFor="zdc-name-b">{strings.theirName}</label>
-                <input id="zdc-name-b" type="text" autoComplete="off" value={nameB} onChange={(event) => setNameB(event.target.value)} />
+                <input id="zdc-name-b" className="ss-field" type="text" autoComplete="off" value={nameB} onChange={(event) => setNameB(event.target.value)} />
                 {signField("b", "zdc-sign-b", "person-b", strings.theirSign, b, (event) => setB(event.target.value))}
               </div>
             </> : <>
               <div className="zdc-person">
                 <label htmlFor="zdc-name-a">{strings.yourName}</label>
-                <input id="zdc-name-a" type="text" autoComplete="given-name" value={nameA} onChange={(event) => setNameA(event.target.value)} />
+                <input id="zdc-name-a" className="ss-field" type="text" autoComplete="given-name" value={nameA} onChange={(event) => setNameA(event.target.value)} />
                 {birthField("a", "zdc-birth-a", "birthday-a", strings.orYourBirthday, birthA, badA, derivedA, (raw) => setBirth("a", raw))}
               </div>
               <div className="zdc-person">
                 <label htmlFor="zdc-name-b">{strings.theirName}</label>
-                <input id="zdc-name-b" type="text" autoComplete="off" value={nameB} onChange={(event) => setNameB(event.target.value)} />
+                <input id="zdc-name-b" className="ss-field" type="text" autoComplete="off" value={nameB} onChange={(event) => setNameB(event.target.value)} />
                 {birthField("b", "zdc-birth-b", "birthday-b", strings.orTheirBirthday, birthB, badB, derivedB, (raw) => setBirth("b", raw))}
               </div>
             </>}
@@ -433,6 +434,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
         </div>
       ) : undefined}
       result={
+        (result || (resultOnly && resultLoaded)) ? (
         <div className="zdc-result" aria-live="polite">
           {result ? (
             <div className="zdc-well" data-tool-output>
@@ -528,6 +530,7 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
             </div>
           ) : null}
         </div>
+        ) : undefined
       }
     />
     </div>

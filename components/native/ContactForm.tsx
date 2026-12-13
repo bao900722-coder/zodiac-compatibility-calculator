@@ -44,15 +44,15 @@ export default function ContactForm({ language }: { language: string }) {
     <form data-shipsite-contact className="zdc-contact-form" onSubmit={send}>
       <div className="zdc-form-row">
         <label htmlFor="contact-name">{t.contactNameLabel}</label>
-        <input id="contact-name" name="name" type="text" autoComplete="name" />
+        <input id="contact-name" name="name" type="text" className="ss-field" autoComplete="name" />
       </div>
       <div className="zdc-form-row">
         <label htmlFor="contact-email">{t.contactEmailLabel}</label>
-        <input id="contact-email" name="email" type="email" required autoComplete="email" />
+        <input id="contact-email" name="email" type="email" required className="ss-field" autoComplete="email" />
       </div>
       <div className="zdc-form-row">
         <label htmlFor="contact-message">{t.contactMessageLabel}</label>
-        <textarea id="contact-message" name="message" rows={6} required />
+        <textarea id="contact-message" name="message" rows={6} required className="ss-field" />
       </div>
       <div>
         <button type="submit" className="ss-primary" disabled={sending} aria-busy={sending}>

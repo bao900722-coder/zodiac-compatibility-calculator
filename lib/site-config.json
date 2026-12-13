@@ -302,6 +302,22 @@
   {
     "label": "Calculator",
     "href": "/"
+  },
+  {
+    "label": "Compatibility",
+    "href": "/compatibility/"
+  },
+  {
+    "label": "Methodology",
+    "href": "/methodology/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  },
+  {
+    "label": "Contact",
+    "href": "/contact/"
   }
 ],
   "navGroups": [

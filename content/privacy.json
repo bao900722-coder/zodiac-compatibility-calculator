@@ -49,6 +49,11 @@
       "id": "your-rights",
       "title": "Your choices and requests",
       "body": "You can use the site without giving us anything. If you have written to us and want that message deleted, send a deletion request through the contact form from the same address and we will remove it. Questions about this policy go through the same form."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {

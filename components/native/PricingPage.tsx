@@ -1,4 +1,4 @@
-import { Faq, Section } from "../Layout";
+import { Faq, Points, Section } from "../Layout";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
 import PaymentsNote from "./PaymentsNote";
 import { renderCopy } from "@/lib/render-copy";
@@ -97,6 +97,9 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
         {rest.map((section) => (
           <Section key={section.id} id={section.id} title={section.title} lead={section.table ? undefined : section.body || undefined}>
             {section.table ? <ComparisonTable table={section.table} /> : null}
+            {section.items?.length ? (
+              <Points items={section.items.map((item) => ({ title: item.title, text: renderCopy(item.body), key: item.title }))} />
+            ) : null}
           </Section>
         ))}
         {content.faq?.length ? (
