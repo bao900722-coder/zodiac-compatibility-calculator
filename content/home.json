@@ -12,7 +12,7 @@
   ],
   "sections": [
     {
-      "id": "tool",
+      "id": "result-gives",
       "title": "What the result gives you",
       "body": "Every result answers one question — how well these two signs get along, and why. Compatibility by birthday works the same way: enter each birth date and the calculator converts it to its sign before scoring.",
       "items": [
@@ -227,27 +227,19 @@
     {
       "id": "how-it-works",
       "title": "How the score is calculated",
-      "body": "The score combines the three classical building blocks astrologers use to describe a sign, then states its verdict in one line. The exact weights are listed on the [methodology page](/methodology/).",
+      "body": "The score combines the three classical building blocks astrologers use to describe a sign. The exact weights and a worked example are on the [methodology page](/methodology/).",
       "steps": [
         {
           "title": "Element match",
-          "body": "Fire, Earth, Air or Water. Signs of the same element understand each other, the fire and air signs feed each other, and fire against earth or water has to work harder — that spread is what makes two water signs score differently from a fire and air pair."
+          "body": "Fire, Earth, Air or Water. Same-element signs understand each other; fire and air feed each other; fire against earth or water works harder."
         },
         {
           "title": "Modality match",
-          "body": "Cardinal, Fixed or Mutable. Two fixed signs both dig in, two mutable signs both adapt, and a cardinal starter with a fixed finisher has to negotiate who leads."
+          "body": "Cardinal, Fixed or Mutable. Two fixed signs dig in, two mutable signs adapt, and a cardinal starter with a fixed finisher negotiates who leads."
         },
         {
           "title": "Aspect match",
-          "body": "The angle between the two signs on the zodiac wheel. Comfortable angles raise the score, awkward ones lower it."
-        },
-        {
-          "title": "Worked example: Aries and Taurus compatibility",
-          "body": "Aries is fire and cardinal; Taurus is earth and fixed. Different element, clashing modality — the model puts the pair mid-range and the verdict says that friction plainly rather than smoothing it over."
-        },
-        {
-          "title": "The result",
-          "body": "The three matches combine into the 0–100 score, the verdict and the breakdown you saw at the top. If a score ever looks wrong, [tell us on the contact page](/contact/) with the inputs you used."
+          "body": "The angle between the two signs on the zodiac wheel: comfortable angles raise the score, awkward ones lower it."
         }
       ]
     },
@@ -259,7 +251,11 @@
     {
       "id": "closing",
       "title": "Check a match now",
-      "body": "Scroll back up, enter two signs or two birthdays, and the score is on screen in seconds."
+      "body": "Enter two signs or two birthdays — the score is on screen in seconds.",
+      "cta": {
+        "label": "Calculate compatibility",
+        "href": "#tool"
+      }
     }
   ],
   "faq": [
