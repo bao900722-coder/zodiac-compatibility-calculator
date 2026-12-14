@@ -2,11 +2,11 @@
   "title": "Aries and Taurus Compatibility: Score & Analysis",
   "description": "Get a real Aries-Taurus compatibility score from our 78-pair rules table, see strengths and friction points, and verify it instantly in the calculator.",
   "h1": "Are Aries and Taurus Compatible?",
-  "heroText": "Yes — with work. Aries and Taurus are a fire-meets-earth pair: our 78-pair rules table scores them as a demanding but workable match, not an easy one. The calculator below shows the live score and element analysis for Aries × Taurus right now, and you can swap in any two signs to check your own pairing.",
+  "heroText": "Yes — with work. Aries and Taurus are a fire-meets-earth pair: our 78-pair rules table scores them as a demanding but workable match, not an easy one. The free calculator opens preloaded with Aries and Taurus, so you can see the live score and element analysis for this pair — and swap in any two signs to check your own pairing.",
   "ctas": [
     {
       "label": "Calculate your match score",
-      "href": "/compatibility/aries-and-taurus/#calculator",
+      "href": "/?sign1=aries&sign2=taurus",
       "primary": true
     }
   ],
@@ -14,7 +14,7 @@
     {
       "id": "calculator",
       "title": "Check the Aries-Taurus score live",
-      "body": "The calculator is preloaded with Aries and Taurus. You get the score, a one-sentence verdict and the per-dimension breakdown immediately — no sign-up, nothing stored. To verify any other pairing, just swap the signs and calculate again."
+      "body": "The calculator lives on the [home tool page](/?sign1=aries&sign2=taurus) and this link opens it already set to Aries and Taurus: you get the score, a one-sentence verdict and the per-dimension breakdown immediately — no sign-up, nothing stored. To verify any other pairing, just swap the signs and calculate again."
     },
     {
       "id": "score-explained",
@@ -87,13 +87,13 @@
     {
       "id": "next",
       "title": "Check any other pair",
-      "body": "This page is one entry of the site's 78-pair rules table. To see how any two signs score — including your own pairing — scroll back up to the calculator, swap the signs and calculate. For every pair at a glance, browse the full chart on the [compatibility page](/compatibility/)."
+      "body": "This page is one entry of the site's 78-pair rules table. To see how any two signs score — including your own pairing — open the [calculator](/?sign1=aries&sign2=taurus), swap the signs and calculate. For every pair at a glance, browse the full chart on the [compatibility page](/compatibility/)."
     }
   ],
   "faq": [
     {
       "question": "Are Aries and Taurus compatible?",
-      "answer": "They are a workable, demanding match rather than an easy one. Fire against earth scores low on element complement, while the cardinal-fixed and neighbor-sign dimensions land in the middle, so the pair's total score is middling. Use the calculator on this page for the live number and the one-sentence verdict."
+      "answer": "They are a workable, demanding match rather than an easy one. Fire against earth scores low on element complement, while the cardinal-fixed and neighbor-sign dimensions land in the middle, so the pair's total score is middling. Use the [free calculator](/?sign1=aries&sign2=taurus) for the live number and the one-sentence verdict."
     },
     {
       "question": "How is the compatibility score calculated?",
