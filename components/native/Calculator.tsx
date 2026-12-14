@@ -504,7 +504,7 @@ export default function Calculator({ strings, brand, resultOnly = false, initial
           </div>
         </div>
       ) : undefined}
-      result={result || (resultOnly && resultLoaded) ? (
+      result={result ? (
         <div className="zdc-result" aria-live="polite">
           {result ? (
             <div className="zdc-well" data-tool-output>
@@ -601,7 +601,11 @@ export default function Calculator({ strings, brand, resultOnly = false, initial
               <p>{strings.resultPageEmpty}</p>
               <a className="zdc-next-primary" href="/">{strings.calculateAnother}</a>
             </div>
-          ) : null}
+          ) : resultOnly ? null : (
+            <div className="zdc-result" aria-live="polite">
+              <p className="zdc-idle">{strings.resultPlaceholder}</p>
+            </div>
+          )}
         </div>
       ) : undefined}
     />

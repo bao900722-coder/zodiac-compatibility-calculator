@@ -110,6 +110,7 @@ const primary = {
   calculateNeed: "Pick both signs",
   calculateNeedBirthday: "Enter both birthdays",
   working: "Reading the wheel…",
+  resultPlaceholder: "Your score and reading for the two signs you pick will appear here.",
   startOver: "Start over",
   downloadCard: "Download card",
   copyFailed: "Copy didn't work — select the result text and copy it by hand.",
