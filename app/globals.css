@@ -291,8 +291,9 @@
   color: var(--text-on-surface);
 }
 .zdc-mode-btn.is-active {
-  background: var(--accent);
-  color: var(--on-accent);
+  background: var(--paper);
+  color: var(--accent-strong, #98494C);
+  box-shadow: 0 1px 3px rgba(41, 34, 30, 0.12);
 }
 .zdc-mode-btn:focus-visible {
   outline: 2px solid var(--accent);
