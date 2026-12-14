@@ -66,6 +66,7 @@ const primary = {
   copyResult: "Copy result",
   copied: "Copied",
   backToTool: "Calculate another match",
+  pairClosingLine: "Convinced by the read? Score your own pair in the calculator — free, in seconds, no sign-up.",
   ariaResult: "{a} and {b}: {score}% match, {aspect} aspect.",
   derivedSign: "→ {sign}",
   moreOptions: "More options",

@@ -1,4 +1,4 @@
-import { Faq, HeroTool, Points, Section } from "../Layout";
+import { Closing, Faq, HeroTool, Points, Section } from "../Layout";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
 import Calculator from "./Calculator";
 import { uiStringsFor } from "@/lib/ui-strings";
@@ -53,6 +53,12 @@ function ContentSections({ content }: { content: PageContent }) {
         );
       })}
       {content.faq?.length ? <Section id="faq" title="Common questions"><Faq items={content.faq} /></Section> : null}
+      <Closing
+        id="closing"
+        title="Score your pair"
+        line={strings.pairClosingLine}
+        action={<a className="ss-primary" href="#calculator">{strings.calculate}</a>}
+      />
     </>
   );
 }
