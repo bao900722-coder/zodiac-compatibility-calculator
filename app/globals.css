@@ -1190,3 +1190,14 @@ main .ss-secondary {
 .zdc-matrix-cell.band-mixed a { color: #d9a76a; }
 .zdc-matrix-cell.band-challenging a { color: #cf8f8f; }
 .zdc-matrix-score { font-variant-numeric: tabular-nums; }
+.ss-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
