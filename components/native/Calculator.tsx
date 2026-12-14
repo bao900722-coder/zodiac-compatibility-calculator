@@ -185,6 +185,7 @@ export default function Calculator({ strings, brand, resultOnly = false, initial
   const [birthB, setBirthB] = useState("");
   const [badA, setBadA] = useState(false);
   const [badB, setBadB] = useState(false);
+  const [entryMode, setEntryMode] = useState<"sign" | "birth">("sign");
   const [result, setResult] = useState<PairResult | null>(() =>
     // Pair pages (autoRun) render their fixed pair's real score on the server,
     // so the preloaded result is in the HTML before any script runs.
@@ -325,6 +326,7 @@ export default function Calculator({ strings, brand, resultOnly = false, initial
     setBirthB("");
     setBadA(false);
     setBadB(false);
+    setEntryMode("sign");
     setCopied(false);
     setNotice(null);
   };
@@ -345,6 +347,7 @@ export default function Calculator({ strings, brand, resultOnly = false, initial
     setNotice(null);
     setA("leo");
     setB("aquarius");
+    setEntryMode("birth");
   };
 
   const notReady = !a || !b;
@@ -425,14 +428,38 @@ export default function Calculator({ strings, brand, resultOnly = false, initial
             if (event.key === "Enter") run();
           }}
         >
+          <div className="zdc-mode-toggle" role="group" aria-label={strings.toolLabel}>
+            <button
+              type="button"
+              className={`zdc-mode-btn${entryMode === "sign" ? " is-active" : ""}`}
+              aria-pressed={entryMode === "sign"}
+              onClick={() => setEntryMode("sign")}
+            >
+              {strings.entryModeSign}
+            </button>
+            <button
+              type="button"
+              className={`zdc-mode-btn${entryMode === "birth" ? " is-active" : ""}`}
+              aria-pressed={entryMode === "birth"}
+              onClick={() => setEntryMode("birth")}
+            >
+              {strings.entryModeBirth}
+            </button>
+          </div>
           <Fields className="zdc-people">
             <div className="zdc-person">
-              {signField("a", "zdc-sign-a", "sign-a", strings.yourSign, a, (event) => setA(event.target.value))}
-              {birthField("a", "zdc-birth-a", "date-a", strings.orYourBirthday, birthA, badA, derivedA, (raw) => setBirth("a", raw))}
+              {entryMode === "sign" ? (
+                signField("a", "zdc-sign-a", "sign-a", strings.yourSign, a, (event) => setA(event.target.value))
+              ) : (
+                birthField("a", "zdc-birth-a", "date-a", strings.orYourBirthday, birthA, badA, derivedA, (raw) => setBirth("a", raw))
+              )}
             </div>
             <div className="zdc-person">
-              {signField("b", "zdc-sign-b", "sign-b", strings.theirSign, b, (event) => setB(event.target.value))}
-              {birthField("b", "zdc-birth-b", "date-b", strings.orTheirBirthday, birthB, badB, derivedB, (raw) => setBirth("b", raw))}
+              {entryMode === "sign" ? (
+                signField("b", "zdc-sign-b", "sign-b", strings.theirSign, b, (event) => setB(event.target.value))
+              ) : (
+                birthField("b", "zdc-birth-b", "date-b", strings.orTheirBirthday, birthB, badB, derivedB, (raw) => setBirth("b", raw))
+              )}
             </div>
           </Fields>
           <details className="zdc-more">

@@ -70,6 +70,8 @@ const primary = {
   derivedSign: "→ {sign}",
   moreOptions: "More options",
   signPlaceholder: "Choose a sign",
+  entryModeSign: "By zodiac sign",
+  entryModeBirth: "By birth date",
   useBirthdates: "Use birth dates instead",
   useSigns: "Use zodiac signs instead",
   modeHint: "Enter birth dates if you don't know the sign",
