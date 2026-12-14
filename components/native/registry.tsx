@@ -27,7 +27,6 @@ export type NativeRouteProps = {
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/compatibility/": CompatibilityChartPage,
-  "/chinese-zodiac-compatibility/": EditorialPage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/methodology/": EditorialPage,

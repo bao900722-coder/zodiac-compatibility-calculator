@@ -8,11 +8,6 @@
       "label": "Calculate your match score",
       "href": "/",
       "primary": true
-    },
-    {
-      "label": "Try the Chinese zodiac calculator",
-      "href": "/chinese-zodiac-compatibility/",
-      "primary": false
     }
   ],
   "sections": [

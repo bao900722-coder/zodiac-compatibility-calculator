@@ -178,6 +178,10 @@ export default {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const requestPath = new URL(request.url).pathname;
+    if (requestPath === "/chinese-zodiac-compatibility" || requestPath === "/chinese-zodiac-compatibility/") {
+      const target = new URL("/", request.url).toString();
+      return new Response(null, { status: 301, headers: { Location: target, "Cache-Control": "public, max-age=31536000" } });
+    }
     if (requestPath === "/api" || requestPath.startsWith("/api/")) {
       return applyApiHeaders(request, await handleApi(request, env, ctx), env);
     }

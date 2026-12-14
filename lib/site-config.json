@@ -70,35 +70,7 @@
       "copyContractRef": "copy:1d26015e24add7a33182a1200476f1c0c20b76440277a9038c10413fd5c8a1c8",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-13"
-    },
-    {
-      "path": "/chinese-zodiac-compatibility/",
-      "contentKey": "chinese-zodiac",
-      "title": "Chinese Zodiac Compatibility Calculator – Animal Signs",
-      "description": "How Chinese zodiac compatibility works: the twelve animals, their trines and elements, and the traditional match rating this site's animal-pair calculator is being built on.",
-      "index": true,
-      "canonical": "/chinese-zodiac-compatibility/",
-      "navLabel": "Chinese Zodiac",
-      "role": "tool",
-      "routeArchetype": "article_guide",
-      "indexPolicy": "index",
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/chinese-zodiac-compatibility/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "b42b313a4350cb151c06d545673c129ae0d7f7ecb8299d338899346c2499bbd5",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_context",
-        "follow_contextual_cta"
-      ],
-      "copyContractRef": "copy:f26e5bdd1b426a701a07fdae4258ef848c3c7a1bd019e43a00fb97ece12f7b54",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-12-13"
+      "lastModified": "2026-12-15"
     },
     {
       "path": "/contact/",
@@ -211,7 +183,7 @@
       "copyContractRef": "copy:f5bb4f0356ce2c9f111c3d4ab09de53d0dbbcc641095b662a3db2b76b979aeab",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-13"
+      "lastModified": "2026-12-15"
     },
     {
       "path": "/cookies/",
@@ -310,10 +282,6 @@
         {
           "label": "How It Works",
           "href": "/methodology/"
-        },
-        {
-          "label": "Chinese Zodiac",
-          "href": "/chinese-zodiac-compatibility/"
         },
         {
           "label": "Compatibility Chart",
@@ -607,50 +575,6 @@
             "type": "actions",
             "variant": "one quiet link into the home tool",
             "source": "limits"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/chinese-zodiac-compatibility/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "tool",
-            "variant": "the home's real calculator, same sign selects and gold aspec",
-            "emphasis": "lead",
-            "capability": "pair-match"
-          },
-          {
-            "type": "stack",
-            "children": [
-              {
-                "type": "cards",
-                "variant": "twelve animal cards grouped by trine, code-drawn marks",
-                "source": "animals"
-              }
-            ]
-          },
-          {
-            "type": "stack",
-            "children": [
-              {
-                "type": "prose",
-                "variant": "trine groups, fixed elements and opposition explained on the",
-                "source": "how-it-works"
-              }
-            ]
-          },
-          {
-            "type": "actions",
-            "variant": "one button reading the tool's own verb, anchored to the tool",
-            "source": "tool"
           },
           {
             "type": "footer"
@@ -1873,10 +1797,6 @@
         {
           "label": "How It Works",
           "href": "/methodology/"
-        },
-        {
-          "label": "Chinese Zodiac",
-          "href": "/chinese-zodiac-compatibility/"
         },
         {
           "label": "Compatibility Chart",
