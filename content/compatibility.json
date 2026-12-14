@@ -2,7 +2,7 @@
   "title": "Zodiac Compatibility Chart – All 78 Sign Pairings",
   "description": "See every zodiac match at a glance: a full compatibility chart of all 78 sun-sign pairs, scored 0–100 by the same engine as our free calculator.",
   "h1": "Zodiac Compatibility Chart: All 78 Sign Pairings",
-  "heroText": "The complete [zodiac compatibility](/) chart: a 0–100 match score for every unique pairing of the 12 sun signs — 78 pairs in total, computed by the same engine behind the free calculator on the homepage. Each cell links straight into the calculator with that pair preselected, where you get the full score breakdown and a shareable conclusion.",
+  "heroText": "This page is the complete [zodiac compatibility](/) chart: the match score for every unique pairing of the 12 sun signs — 78 pairs in total, since a pairing like Aries–Leo and Leo–Aries counts once. Every score is computed by the site's own engine from elements, modalities and aspects — the same engine behind the free calculator on the homepage — so the number you see here is the number the tool returns. Each cell links straight into the calculator with that pair preselected, so you can run the pairing and get the full score breakdown and a shareable conclusion.",
   "ctas": [
     {
       "label": "Calculate your own match score",
@@ -33,22 +33,12 @@
     {
       "id": "how-to-read",
       "title": "How to read the chart",
-      "body": "Every cell holds one number, 0–100: the higher it sits, the more easily the two signs' styles fit together. The score you see is exactly what the calculator returns — open any cell for the one-sentence verdict, the per-dimension breakdown and a conclusion you can copy and share.",
-      "items": [
-        {
-          "title": "What drives each score",
-          "body": "Three classical dimensions: elements (fire pairs with air, earth with water), modalities (same-modality pairs drop, cardinal with mutable rises) and the aspect angle (trines and sextiles highest, squares lowest). [The full scoring method, with a worked example](/methodology/), explains each one."
-        },
-        {
-          "title": "Scanning for the strongest and weakest cells",
-          "body": "Strongest rows stack complementary elements with differing modalities; the weakest cells are the squares — clashing elements or same element with clashing modality. If a cell surprises you, open it in the calculator to see which dimension moved the score."
-        }
-      ]
+      "body": "Every cell holds a single number from 0 to 100, and that number is the whole story of the cell: the higher it sits, the more easily the two signs' styles fit together on the three classical dimensions. Nothing else is hidden behind it — the score you see in the matrix is exactly what the calculator returns, and the calculator adds the detail this page leaves out: a one-sentence verdict, the per-dimension breakdown, and a conclusion you can copy and share.\n\nThree dimensions drive each score. Element compatibility is the biggest lever: fire signs (Aries, Leo, Sagittarius) feed fire and pair smoothly with air signs (Gemini, Libra, Aquarius), while earth signs (Taurus, Virgo, Capricorn) steady earth and pair smoothly with water signs (Cancer, Scorpio, Pisces). Fire against earth, or air against water, scores lowest on this dimension. Modality comes next: the cardinal, fixed and mutable signs describe how each sign starts and holds a course. Two cardinals both want to lead and two fixed signs both refuse to move, so same-modality pairs drop; a cardinal with a mutable sign flexes around each other and rises. Finally, the aspect — the angle between the two signs on the wheel — tips the balance: trines and sextiles score highest, squares lowest, and oppositions land in between as strong but demanding.\n\nTo spot the strongest rows, scan for cells where the elements complement and the modalities differ — those combinations stack high on all three dimensions. The weakest cells are the squares: same element but clashing modality, or clashing elements at a square angle. When a cell surprises you against the pattern, open it in the calculator to see which dimension pulled the score up or down."
     },
     {
       "id": "cross-reference",
       "title": "How this chart relates to the rest of the site",
-      "body": "This matrix is [sun sign compatibility](/) laid out all at once — the same pairing logic the homepage calculator applies one pair at a time. Why a cell scores the way it does is documented on the [methodology page](/methodology/); beyond western sun signs, the [Chinese zodiac compatibility calculator](/chinese-zodiac-compatibility/) runs the same direct-answer approach on the 12 Chinese zodiac animals."
+      "body": "This matrix is the complete view of [sun sign compatibility](/) — the same pairing logic the homepage calculator applies one pair at a time, laid out all at once. If you want to understand why a cell scores the way it does, the element groupings above are the first place to look: the chart's strongest blocks trace directly to the fire–air and earth–water friendships, and its weakest to the fire–earth and air–water clashes. The full scoring method, including the exact aspect angles and the worked example, is documented on the [methodology page](/methodology/). And if you want to go beyond the western sun signs entirely, the [Chinese zodiac compatibility calculator](/chinese-zodiac-compatibility/) runs the same direct-answer approach on the 12 Chinese zodiac animals."
     },
     {
       "id": "sources",
