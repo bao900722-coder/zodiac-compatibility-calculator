@@ -4,26 +4,26 @@
 /* Compatibility aliases: the recipe sheet loads beside this one; anything it
    does not define resolves to the literal here, so no rule paints nothing. */
 :root {
-  --text-muted: var(--muted, #A7B4C4);
-  --muted-on-surface: #A7B4C4;
-  --line: #22304A;
-  --line-on-surface: #2A3854;
-  --accent-soft: rgba(217, 164, 63, 0.14);
-  --accent-line: rgba(217, 164, 63, 0.45);
-  --accent-ink: var(--on-accent, #1A1206);
-  --on-accent: #1A1206;
+  --text-muted: var(--muted, #75675E);
+  --muted-on-surface: #75675E;
+  --line: #E4D8CB;
+  --line-on-surface: #E4D8CB;
+  --accent-soft: rgba(180, 91, 93, 0.14);
+  --accent-line: rgba(180, 91, 93, 0.45);
+  --accent-ink: var(--on-accent, #FFFFFF);
+  --on-accent: #FFFFFF;
   --ok: #7C9A5A;
-  --warn: #D9A43F;
-  --bad: #C25B4A;
+  --warn: #C08552;
+  --bad: #A12830;
   --ok-soft: rgba(124, 154, 90, 0.12);
   --ok-line: rgba(124, 154, 90, 0.4);
-  --warn-soft: rgba(217, 164, 63, 0.12);
-  --warn-line: rgba(217, 164, 63, 0.4);
-  --bad-soft: rgba(194, 91, 74, 0.1);
-  --bad-line: rgba(194, 91, 74, 0.4);
+  --warn-soft: rgba(192, 133, 82, 0.12);
+  --warn-line: rgba(192, 133, 82, 0.4);
+  --bad-soft: rgba(161, 40, 48, 0.1);
+  --bad-line: rgba(161, 40, 48, 0.4);
 }
 
-/* This site's stylesheet (Ephemeris Bench look: a night-field ground, one
+/* This site's stylesheet (warm paper ground, one
    white working card, gold accents). The geometry is the platform's:
    app/frame.css sets the page's lines, spacing and type scale; the recipe
    (components/native/recipe-styles.ts) links the palette variables in every
@@ -42,9 +42,9 @@
   --radius-control: var(--radius);
 }
 
-/* Ink follows the ground: the recipe paints every heading with the night
+/* Ink follows the ground: the recipe paints every heading in ink;
    field's ink, so headings inside the white working surfaces read 1.09:1.
-   Headings inherit their container's ink instead; the body keeps the night
+   Headings inherit their container's ink instead; the body keeps the warm
    field's own, and every container painted with a light surface names the
    surface ink it wants. */
 :root :is(h1, h2, h3, h4, h5, h6) {
@@ -68,14 +68,14 @@
 
 :root {
   /* aliases the theme block and pages refer to */
-  --muted: #A7B4C4;
-  --muted-on-surface: #A7B4C4;
-  --line-soft: #2A3854;
-  --ground-deep: #0A111E;
-  --error: #B3473D;
+  --muted: #75675E;
+  --muted-on-surface: #75675E;
+  --line-soft: #E4D8CB;
+  --ground-deep: #EDE3D8;
+  --error: #A12830;
 }
 
-/* ---------- Chrome: header and footer sit on the night field ---------- */
+/* ---------- Chrome: header and footer sit on the warm paper ground ---------- */
 
 .ss-header {
   background: var(--background);
@@ -118,7 +118,7 @@
   gap: 8px;
 }
 .ss-footer h2 {
-  font-family: "Hanken Grotesk", "Segoe UI", sans-serif;
+  font-family: "Instrument Sans", "Segoe UI", sans-serif;
   font-size: 0.95rem;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -139,7 +139,7 @@
   top: 16px;
 }
 
-/* ---------- Below the tool: reading sections on the night field ---------- */
+/* ---------- Below the tool: reading sections on the warm paper ground ---------- */
 
 .home-ctas {
   display: flex;
@@ -182,12 +182,12 @@
 .zdc-editorial-table td {
   text-align: left;
   padding: 12px 16px;
-  border-bottom: 1px solid rgba(242, 245, 249, 0.12);
+  border-bottom: 1px solid #E4D8CB;
   vertical-align: top;
 }
 .zdc-table thead th,
 .zdc-editorial-table thead th {
-  background: #24355A;
+  background: var(--surface-alt);
   font-weight: 600;
   color: var(--text);
 }
@@ -242,7 +242,7 @@
 .zdc-steps h3 {
   margin: 0 0 6px;
   font-size: 1.15rem;
-  font-family: "Hanken Grotesk", "Segoe UI", sans-serif;
+  font-family: "Instrument Sans", "Segoe UI", sans-serif;
   font-weight: 700;
   color: var(--text);
 }
@@ -256,7 +256,7 @@
   list-style: none;
   cursor: pointer;
   font-weight: 600;
-  color: var(--accent-strong, #e7b04a);
+  color: var(--accent-strong, #98494C);
   padding: 4px 0;
 }
 .zdc-fold > summary::-webkit-details-marker { display: none; }
@@ -279,7 +279,7 @@
   cursor: pointer;
 }
 .zdc-mode-toggle:hover {
-  border-color: #8FA0B4;
+  border-color: #29221E;
   color: var(--text-on-surface);
 }
 .zdc-mode-toggle.is-active {
@@ -313,7 +313,7 @@
 }
 .zdc-person > input:hover,
 .zdc-form select:hover {
-  border-color: #8FA0B4;
+  border-color: #29221E;
 }
 /* Styled select: no browser chrome, one self-drawn arrow */
 .zdc-form select {
@@ -348,7 +348,7 @@
 }
 .zdc-form .ss-field-select,
 .zdc-form select {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23A7B4C4' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%2375675E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 14px center;
 }
@@ -427,7 +427,7 @@
   max-width: 380px;
 }
 .zdc-score-breakdown > div {
-  background: #24355A;
+  background: var(--surface-alt);
   border-radius: var(--radius);
   padding: 12px 16px;
 }
@@ -454,7 +454,7 @@
 .zdc-story-section h3,
 .zdc-dimensions h3 {
   margin: 0 0 6px;
-  font-family: "Hanken Grotesk", "Segoe UI", sans-serif;
+  font-family: "Instrument Sans", "Segoe UI", sans-serif;
   font-weight: 700;
   font-size: 1.05rem;
   color: var(--text-on-surface);
@@ -583,7 +583,7 @@
 
 /* Next-step offer: the one accent surface in the result. */
 .zdc-next-step {
-  background: #14213A;
+  background: var(--surface-alt);
   color: var(--text);
   border-radius: var(--radius-lg);
   padding: 20px 24px;
@@ -634,7 +634,7 @@
   gap: 18px;
 }
 .zdc-dimension-reading {
-  background: #24355A;
+  background: var(--surface-alt);
   border-radius: var(--radius-lg);
   padding: 18px 22px;
   max-width: 68ch;
@@ -647,7 +647,7 @@
 }
 .zdc-dimension-reading h3 {
   margin: 0;
-  font-family: "Hanken Grotesk", "Segoe UI", sans-serif;
+  font-family: "Instrument Sans", "Segoe UI", sans-serif;
   font-weight: 700;
   font-size: 1.02rem;
   color: var(--text-on-surface);
@@ -669,17 +669,17 @@
 .zdc-takeaway {
   border-radius: var(--radius-lg);
   padding: 16px 20px;
-  background: #24355A;
+  background: var(--surface-alt);
 }
 .zdc-takeaway.is-challenge {
-  background: #2E2438;
+  background: #F2E0DB;
 }
 .zdc-takeaway.is-tip {
-  background: #2E2A1C;
+  background: #F0E6D2;
 }
 .zdc-takeaway h3 {
   margin: 0 0 8px;
-  font-family: "Hanken Grotesk", "Segoe UI", sans-serif;
+  font-family: "Instrument Sans", "Segoe UI", sans-serif;
   font-weight: 700;
   font-size: 1rem;
   color: var(--text-on-surface);
@@ -916,7 +916,7 @@
   margin: 0;
 }
 
-/* Quiet text links on the night field (kit's ss-link is tuned for light) */
+/* Quiet text links on the warm ground (kit's ss-link is tuned for light) */
 main .ss-link {
   color: var(--accent);
   text-decoration: underline;
@@ -1005,7 +1005,7 @@ main .ss-secondary {
 }
 .zdc-lookup-form input:hover { border-color: var(--accent-deep, #a97b1f); }
 .zdc-lookup-form input:focus-visible {
-  outline: 2px solid var(--accent, #e7b04a);
+  outline: 2px solid var(--accent, #98494C);
   outline-offset: 1px;
 }
 .zdc-lookup-btn {
@@ -1024,7 +1024,7 @@ main .ss-secondary {
 }
 .zdc-lookup-btn:active { background: var(--surface-alt-2, #eef3f2); }
 .zdc-lookup-btn:focus-visible {
-  outline: 2px solid var(--accent, #e7b04a);
+  outline: 2px solid var(--accent, #98494C);
   outline-offset: 1px;
 }
 .zdc-example-row {
@@ -1048,7 +1048,7 @@ main .ss-secondary {
   cursor: pointer;
 }
 .zdc-example-link:hover { color: var(--text, #14302f); }
-.zdc-example-link:focus-visible { outline: 2px solid var(--accent, #e7b04a); outline-offset: 2px; }
+.zdc-example-link:focus-visible { outline: 2px solid var(--accent, #98494C); outline-offset: 2px; }
 .zdc-example-credit {
   color: var(--text-muted, #5b6b6e);
   font-size: 0.84rem;
@@ -1097,7 +1097,7 @@ main .ss-secondary {
 .zdc-matrix-table td {
   padding: 8px 9px;
   text-align: center;
-  border-bottom: 1px solid rgba(242, 245, 249, 0.08);
+  border-bottom: 1px solid #E4D8CB;
 }
 .zdc-matrix-table tbody th {
   text-align: left;
@@ -1137,9 +1137,9 @@ main .ss-secondary {
   text-decoration: none;
   font-weight: 600;
 }
-.zdc-matrix-cell a:hover { background: rgba(231, 176, 74, 0.14); }
-.zdc-matrix-cell.band-strong a { color: #8fd0a4; }
-.zdc-matrix-cell.band-workable a { color: #d9c56a; }
+.zdc-matrix-cell a:hover { background: rgba(180, 91, 93, 0.12); }
+.zdc-matrix-cell.band-strong a { color: #81ca98; }
+.zdc-matrix-cell.band-workable a { color: #d2ba4e; }
 .zdc-matrix-cell.band-mixed a { color: #d9a76a; }
 .zdc-matrix-cell.band-challenging a { color: #cf8f8f; }
 .zdc-matrix-score { font-variant-numeric: tabular-nums; }
