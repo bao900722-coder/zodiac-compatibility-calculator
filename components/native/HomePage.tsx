@@ -1,15 +1,17 @@
-import { HeroTool, Section, Faq, Points } from "../Layout";
+import { HeroTool, Section, Faq, Points, Closing } from "../Layout";
 import { SiteHeader, SiteFooter } from "../site/SiteChrome";
 import Calculator from "./Calculator";
 import SignLookup from "./SignLookup";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { renderCopy } from "@/lib/render-copy";
+import { computePair } from "@/lib/match";
 import type { NativeRouteProps } from "./registry";
 
 type HomeSection = {
   id: string;
   title: string;
   body?: string;
+  cta?: { label: string; href: string };
   items?: { title: string; body: string }[];
   steps?: { title: string; body: string }[];
   table?: {
@@ -65,6 +67,40 @@ function RuleTable({ table }: { table: NonNullable<HomeSection["table"]> }) {
   );
 }
 
+/** The product's own result, drawn in code: the calculator's real output for one pair. */
+function ScoreFigure() {
+  const pair = computePair("aries", "taurus");
+  if (!pair) return null;
+  const bars = [
+    { label: "Overall match", value: pair.score },
+    { label: "Temperament", value: pair.temperamentScore },
+    { label: "Everyday pace", value: pair.paceScore },
+  ];
+  return (
+    <figure className="zdc-scorefig">
+      <figcaption>The calculator's actual output for Aries &amp; Taurus: a mid-range score, with the friction said plainly.</figcaption>
+      <div className="zdc-scorefig-bars">
+        {bars.map((bar) => (
+          <div key={bar.label} className="zdc-scorefig-row">
+            <span className="zdc-scorefig-label">{bar.label}</span>
+            <span
+              className="zdc-scorefig-track"
+              role="meter"
+              aria-label={bar.label}
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-valuenow={bar.value}
+            >
+              <span style={{ width: `${bar.value}%` }} />
+            </span>
+            <strong className="zdc-scorefig-value">{bar.value}</strong>
+          </div>
+        ))}
+      </div>
+    </figure>
+  );
+}
+
 export default function HomePage({ route, content, config }: NativeRouteProps) {
   const strings = uiStringsFor(config.language || "en");
   const sections = (content.sections ?? []) as HomeSection[];
@@ -76,7 +112,6 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
       <main id="main">
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <Calculator strings={strings} brand={config.brandName} />
-          <SignLookup strings={strings} />
         </HeroTool>
         {ctas.length ? (
           <p className="home-ctas">
@@ -96,6 +131,21 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
               </Section>
             );
           }
+          if (section.cta) {
+            return (
+              <Closing
+                key={section.id}
+                id={section.id}
+                title={section.title}
+                line={section.body}
+                action={
+                  <a className="ss-primary" href={section.cta.href}>
+                    {section.cta.label}
+                  </a>
+                }
+              />
+            );
+          }
           return (
             <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
               {section.steps?.length ? (
@@ -109,9 +159,11 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                 </ol>
               ) : null}
               {section.table ? <RuleTable table={section.table} /> : null}
+              {section.id === "sign-dates" ? <SignLookup strings={strings} /> : null}
               {section.items?.length ? (
                 <Points items={section.items.map((item) => ({ title: item.title, text: item.body }))} />
               ) : null}
+              {section.id === "result-gives" ? <ScoreFigure /> : null}
             </Section>
           );
         })}

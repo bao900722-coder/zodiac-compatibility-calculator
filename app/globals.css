@@ -493,6 +493,84 @@
   font-size: 0.88rem;
   color: var(--muted-on-surface);
 }
+.zdc-scorefig {
+  margin: 24px 0 0;
+}
+.zdc-scorefig figcaption {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.zdc-scorefig-bars {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.zdc-scorefig-row {
+  display: grid;
+  grid-template-columns: 140px 1fr 44px;
+  align-items: center;
+  gap: 12px;
+}
+.zdc-scorefig-label {
+  font-size: 0.92rem;
+  color: var(--text);
+}
+.zdc-scorefig-track {
+  display: block;
+  height: 9px;
+  background: var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.zdc-scorefig-track > span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  border-radius: 999px;
+}
+.zdc-scorefig-value {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.zdc-more {
+  margin: 14px 0 0;
+}
+.zdc-more > summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--muted);
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.zdc-more > summary::-webkit-details-marker {
+  display: none;
+}
+.zdc-more > summary::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted);
+  transform: rotate(-45deg);
+}
+.zdc-more[open] > summary::before {
+  transform: rotate(45deg);
+}
+.zdc-more[open] > summary {
+  margin-bottom: 10px;
+}
+.zdc-more-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 640px) {
+  .zdc-more-grid {
+    grid-template-columns: 1fr;
+  }
+}
 .zdc-credit {
   margin: 0;
   font-size: 0.85rem;
