@@ -268,12 +268,27 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/compatibility/",
+      "contentKey": "compatibility",
+      "role": "directory",
+      "title": "Zodiac Compatibility Chart – All 78 Sign Pairings",
+      "description": "See every zodiac match at a glance: a full compatibility chart of all 78 sun-sign pairs, scored 0–100 by the same engine as our free calculator.",
+      "index": true,
+      "navLabel": "Compatibility Chart",
+      "lastModified": "2026-12-14",
+      "canonical": "/compatibility/"
     }
   ],
   "nav": [
     {
       "label": "Home",
       "href": "/"
+    },
+    {
+      "label": "Compatibility Chart",
+      "href": "/compatibility/"
     },
     {
       "label": "How It Works",
@@ -299,6 +314,10 @@
         {
           "label": "Chinese Zodiac",
           "href": "/chinese-zodiac-compatibility/"
+        },
+        {
+          "label": "Compatibility Chart",
+          "href": "/compatibility/"
         }
       ]
     }
@@ -1858,6 +1877,10 @@
         {
           "label": "Chinese Zodiac",
           "href": "/chinese-zodiac-compatibility/"
+        },
+        {
+          "label": "Compatibility Chart",
+          "href": "/compatibility/"
         }
       ]
     },

@@ -12,6 +12,7 @@ import PricingPage from "./PricingPage";
 import PrivacyPage from "./PrivacyPage";
 import RefundPage from "./RefundPage";
 import TermsPage from "./TermsPage";
+import CompatibilityChartPage from "./CompatibilityChartPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -25,6 +26,7 @@ export type NativeRouteProps = {
 
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
+  "/compatibility/": CompatibilityChartPage,
   "/chinese-zodiac-compatibility/": EditorialPage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,

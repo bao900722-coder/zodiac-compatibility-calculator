@@ -1009,3 +1009,59 @@ main .ss-secondary {
 @media (max-width: 640px) {
   .zdc-lookup-result { grid-template-columns: 1fr; }
 }
+
+/* ---------- The 12x12 compatibility chart (/compatibility/) ---------- */
+.zdc-matrix-table table {
+  font-size: 0.92rem;
+  border-spacing: 0;
+}
+.zdc-matrix-table th,
+.zdc-matrix-table td {
+  padding: 8px 9px;
+  text-align: center;
+  border-bottom: 1px solid rgba(242, 245, 249, 0.08);
+}
+.zdc-matrix-table tbody th {
+  text-align: left;
+  white-space: nowrap;
+}
+.zdc-matrix-table thead th {
+  font-weight: 600;
+  font-size: 0.82rem;
+}
+.zdc-el-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 7px;
+  flex: none;
+}
+.zdc-el-dot.zdc-el-fire { background: #d97a4a; }
+.zdc-el-dot.zdc-el-earth { background: #7fa86a; }
+.zdc-el-dot.zdc-el-air { background: #d9b45c; }
+.zdc-el-dot.zdc-el-water { background: #6a95c4; }
+.zdc-matrix-name {
+  font-weight: 600;
+  color: var(--text);
+}
+.zdc-matrix-dates {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 0.74rem;
+}
+.zdc-matrix-cell a {
+  display: block;
+  padding: 6px 4px;
+  border-radius: 6px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+.zdc-matrix-cell a:hover { background: rgba(231, 176, 74, 0.14); }
+.zdc-matrix-cell.band-strong a { color: #8fd0a4; }
+.zdc-matrix-cell.band-workable a { color: #d9c56a; }
+.zdc-matrix-cell.band-mixed a { color: #d9a76a; }
+.zdc-matrix-cell.band-challenging a { color: #cf8f8f; }
+.zdc-matrix-score { font-variant-numeric: tabular-nums; }

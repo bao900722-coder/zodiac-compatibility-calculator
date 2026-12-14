@@ -1,0 +1,60 @@
+{
+  "title": "Zodiac Compatibility Chart – All 78 Sign Pairings",
+  "description": "See every zodiac match at a glance: a full compatibility chart of all 78 sun-sign pairs, scored 0–100 by the same engine as our free calculator.",
+  "h1": "Zodiac Compatibility Chart: All 78 Sign Pairings",
+  "heroText": "This page is the complete [zodiac compatibility](/) chart: the match score for every unique pairing of the 12 sun signs — 78 pairs in total, since a pairing like Aries–Leo and Leo–Aries counts once. Every score is computed by the site's own engine from elements, modalities and aspects — the same engine behind the free calculator on the homepage — so the number you see here is the number the tool returns. Each cell links straight into the calculator with that pair preselected, so you can run the pairing and get the full score breakdown and a shareable conclusion.",
+  "ctas": [
+    {
+      "label": "Calculate your own match score",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the full scoring method",
+      "href": "/methodology/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "matrix",
+      "title": "The full 12×12 compatibility matrix",
+      "body": "The chart below is a full 12×12 grid: every sign against every sign, with the 0–100 love compatibility score in each cell. The diagonal is where a sign meets itself, leaving 78 unique pairings; mirror cells are shown only so the table reads naturally from either direction. Each sign's date range is listed beside its row, so the same table doubles as a [zodiac signs dates](/methodology/) reference. Tap any cell to open the calculator with that pair preselected and see the per-dimension breakdown.",
+      "items": [
+        {
+          "title": "How to open a pair",
+          "body": "Every cell is a live link. Aries–Leo, for example, opens the calculator preloaded with that pairing at [/?sign1=aries&sign2=leo](/?sign1=aries&sign2=leo), ready to return the score, verdict and shareable result."
+        },
+        {
+          "title": "Reading the grid fast",
+          "body": "Rows share their sign's element color, so the strongest blocks — fire with air, earth with water — are visible at a glance. Try [Taurus and Pisces](/?sign1=taurus&sign2=pisces) for a high-scoring earth–water cell, or [Gemini and Scorpio](/?sign1=gemini&sign2=scorpio) for a demanding air–water one."
+        }
+      ]
+    },
+    {
+      "id": "how-to-read",
+      "title": "How to read the chart",
+      "body": "Every cell holds a single number from 0 to 100, and that number is the whole story of the cell: the higher it sits, the more easily the two signs' styles fit together on the three classical dimensions. Nothing else is hidden behind it — the score you see in the matrix is exactly what the calculator returns, and the calculator adds the detail this page leaves out: a one-sentence verdict, the per-dimension breakdown, and a conclusion you can copy and share.\n\nThree dimensions drive each score. Element compatibility is the biggest lever: fire signs (Aries, Leo, Sagittarius) feed fire and pair smoothly with air signs (Gemini, Libra, Aquarius), while earth signs (Taurus, Virgo, Capricorn) steady earth and pair smoothly with water signs (Cancer, Scorpio, Pisces). Fire against earth, or air against water, scores lowest on this dimension. Modality comes next: the cardinal, fixed and mutable signs describe how each sign starts and holds a course. Two cardinals both want to lead and two fixed signs both refuse to move, so same-modality pairs drop; a cardinal with a mutable sign flexes around each other and rises. Finally, the aspect — the angle between the two signs on the wheel — tips the balance: trines and sextiles score highest, squares lowest, and oppositions land in between as strong but demanding.\n\nTo spot the strongest rows, scan for cells where the elements complement and the modalities differ — those combinations stack high on all three dimensions. The weakest cells are the squares: same element but clashing modality, or clashing elements at a square angle. When a cell surprises you against the pattern, open it in the calculator to see which dimension pulled the score up or down."
+    },
+    {
+      "id": "cross-reference",
+      "title": "How this chart relates to the rest of the site",
+      "body": "This matrix is the complete view of [sun sign compatibility](/) — the same pairing logic the homepage calculator applies one pair at a time, laid out all at once. If you want to understand why a cell scores the way it does, the element groupings above are the first place to look: the chart's strongest blocks trace directly to the fire–air and earth–water friendships, and its weakest to the fire–earth and air–water clashes. The full scoring method, including the exact aspect angles and the worked example, is documented on the [methodology page](/methodology/). And if you want to go beyond the western sun signs entirely, the [Chinese zodiac compatibility calculator](/chinese-zodiac-compatibility/) runs the same direct-answer approach on the 12 Chinese zodiac animals."
+    },
+    {
+      "id": "sources",
+      "title": "Where the data comes from",
+      "body": "The date ranges and the classical correspondences behind the engine — elements, modalities and aspects — come from publicly available astrology references, released under a CC BY 4.0 license and credited exactly as on the calculator page. The scores themselves are computed fresh by the site's own engine; nothing on this page is quoted from another compatibility site."
+    },
+    {
+      "id": "disclaimer",
+      "title": "A note on what these scores are",
+      "body": "All scores on this chart are for entertainment and curiosity. They describe how two sun signs fit together in classical astrology — not the state of any real relationship — and they are never relationship, medical or financial advice. For the fun of it, pick two cells and compare notes with the other person."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does the grid show each pairing twice?",
+      "answer": "Only so the 12×12 table reads naturally whichever sign you start from. The mirror cells contain the same score for the same pair, and a sign paired with itself sits on the diagonal — so the unique pairings number 78."
+    }
+  ]
+}
