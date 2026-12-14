@@ -547,6 +547,38 @@
   font-variant-numeric: tabular-nums;
   text-align: right;
 }
+.zdc-aspectwheel {
+  margin: 24px auto 0;
+  max-width: 320px;
+  text-align: center;
+}
+.zdc-aspectwheel svg {
+  display: block;
+  margin: 12px auto 0;
+  max-width: 100%;
+  height: auto;
+}
+.zdc-aspectwheel figcaption {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.zdc-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+  margin: 10px 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.zdc-legend i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
 .zdc-more {
   margin: 14px 0 0;
 }
