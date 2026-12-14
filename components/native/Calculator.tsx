@@ -177,8 +177,8 @@ async function drawCard(pair: PairResult, strings: UiStrings, brand: string | un
 }
 
 export default function Calculator({ strings, brand, resultOnly = false, initialA = "", initialB = "", autoRun = false }: { strings: UiStrings; brand?: string; resultOnly?: boolean; initialA?: string; initialB?: string; autoRun?: boolean }) {
-  const [a, setA] = useState(initialA);
-  const [b, setB] = useState(initialB);
+  const [a, setA] = useState(initialA || "leo");
+  const [b, setB] = useState(initialB || "aries");
   const [nameA, setNameA] = useState("");
   const [nameB, setNameB] = useState("");
   const [birthA, setBirthA] = useState("");
