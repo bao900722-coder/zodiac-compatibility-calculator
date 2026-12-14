@@ -176,7 +176,7 @@ async function drawCard(pair: PairResult, strings: UiStrings, brand: string | un
   return new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png"));
 }
 
-export default function Calculator({ strings, brand, resultOnly = false, initialA = "leo", initialB = "aries", autoRun = false }: { strings: UiStrings; brand?: string; resultOnly?: boolean; initialA?: string; initialB?: string; autoRun?: boolean }) {
+export default function Calculator({ strings, brand, resultOnly = false, initialA = "", initialB = "", autoRun = false }: { strings: UiStrings; brand?: string; resultOnly?: boolean; initialA?: string; initialB?: string; autoRun?: boolean }) {
   const [a, setA] = useState(initialA);
   const [b, setB] = useState(initialB);
   const [nameA, setNameA] = useState("");
@@ -258,6 +258,9 @@ export default function Calculator({ strings, brand, resultOnly = false, initial
 
   const setBirth = (side: "a" | "b", raw: string) => {
     const text = raw.trim();
+    // A birth date arriving in sign mode (typed, autofilled or restored)
+    // switches the tool to birth mode: the field becomes visible at once.
+    if (text) setEntryMode("birth");
     if (side === "a") {
       setBirthA(raw);
       if (!text) { setBadA(false); return; }
@@ -448,18 +451,20 @@ export default function Calculator({ strings, brand, resultOnly = false, initial
           </div>
           <Fields className="zdc-people">
             <div className="zdc-person">
-              {entryMode === "sign" ? (
-                signField("a", "zdc-sign-a", "sign-a", strings.yourSign, a, (event) => setA(event.target.value))
-              ) : (
-                birthField("a", "zdc-birth-a", "date-a", strings.orYourBirthday, birthA, badA, derivedA, (raw) => setBirth("a", raw))
-              )}
+              <div className={`zdc-pane${entryMode === "sign" ? "" : " zdc-off"}`}>
+                {signField("a", "zdc-sign-a", "sign-a", strings.yourSign, a, (event) => setA(event.target.value))}
+              </div>
+              <div className={`zdc-pane${entryMode === "birth" ? "" : " zdc-off"}`}>
+                {birthField("a", "zdc-birth-a", "date-a", strings.orYourBirthday, birthA, badA, derivedA, (raw) => setBirth("a", raw))}
+              </div>
             </div>
             <div className="zdc-person">
-              {entryMode === "sign" ? (
-                signField("b", "zdc-sign-b", "sign-b", strings.theirSign, b, (event) => setB(event.target.value))
-              ) : (
-                birthField("b", "zdc-birth-b", "date-b", strings.orTheirBirthday, birthB, badB, derivedB, (raw) => setBirth("b", raw))
-              )}
+              <div className={`zdc-pane${entryMode === "sign" ? "" : " zdc-off"}`}>
+                {signField("b", "zdc-sign-b", "sign-b", strings.theirSign, b, (event) => setB(event.target.value))}
+              </div>
+              <div className={`zdc-pane${entryMode === "birth" ? "" : " zdc-off"}`}>
+                {birthField("b", "zdc-birth-b", "date-b", strings.orTheirBirthday, birthB, badB, derivedB, (raw) => setBirth("b", raw))}
+              </div>
             </div>
           </Fields>
           <details className="zdc-more">

@@ -308,6 +308,9 @@
   gap: 4px;
   align-content: start;
 }
+.zdc-pane.zdc-off {
+  display: none;
+}
 .zdc-person > label {
   font-weight: 600;
   color: var(--text-on-surface);
