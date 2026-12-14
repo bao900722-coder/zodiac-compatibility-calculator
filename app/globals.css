@@ -1138,8 +1138,8 @@ main .ss-secondary {
   font-weight: 600;
 }
 .zdc-matrix-cell a:hover { background: rgba(180, 91, 93, 0.12); }
-.zdc-matrix-cell.band-strong a { color: #8fd0a4; }
-.zdc-matrix-cell.band-workable a { color: #d9c56a; }
+.zdc-matrix-cell.band-strong a { color: #81ca98; }
+.zdc-matrix-cell.band-workable a { color: #d2ba4e; }
 .zdc-matrix-cell.band-mixed a { color: #d9a76a; }
 .zdc-matrix-cell.band-challenging a { color: #cf8f8f; }
 .zdc-matrix-score { font-variant-numeric: tabular-nums; }
