@@ -1,6 +1,5 @@
-import { Closing, Faq, HeroTool, Points, Section } from "../Layout";
+import { Closing, Faq, Points, Section } from "../Layout";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
-import Calculator from "./Calculator";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { renderCopy } from "@/lib/render-copy";
 import type { PageContent, PageSection } from "@/lib/content";
@@ -30,14 +29,15 @@ function ContentSections({ content }: { content: PageContent }) {
   const strings = uiStringsFor("en");
   return (
     <>
+      <Section id="intro" level={1} title={content.h1} lead={content.heroText} />
       {(content.sections ?? []).map((section) => {
-        // The tool section itself becomes the page's first screen: the preloaded
-        // calculator, ready with this pair's real score.
+        // The guide hands the reader to the calculator's own page, preloaded
+        // with this pair, instead of embedding the whole tool here.
         if (section.id === "calculator") {
           return (
-            <HeroTool key={section.id} id="calculator" title={content.h1} intro={content.heroText}>
-              <Calculator strings={strings} brand={undefined} initialA="aries" initialB="taurus" autoRun />
-            </HeroTool>
+            <Section key={section.id} id={section.id} title={section.title} lead={section.body || undefined}>
+              <a className="ss-primary" href="/?sign1=aries&sign2=taurus">{strings.calculate}</a>
+            </Section>
           );
         }
         return (
@@ -57,7 +57,7 @@ function ContentSections({ content }: { content: PageContent }) {
         id="closing"
         title="Score your pair"
         line={strings.pairClosingLine}
-        action={<a className="ss-primary" href="#calculator">{strings.calculate}</a>}
+        action={<a className="ss-primary" href="/?sign1=aries&sign2=taurus">{strings.calculate}</a>}
       />
     </>
   );
