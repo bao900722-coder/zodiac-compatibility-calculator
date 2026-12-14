@@ -1,0 +1,107 @@
+{
+  "title": "Aries and Taurus Compatibility: Score & Analysis",
+  "description": "Get a real Aries-Taurus compatibility score from our 78-pair rules table, see strengths and friction points, and verify it instantly in the calculator.",
+  "h1": "Are Aries and Taurus Compatible?",
+  "heroText": "Yes — with work. Aries and Taurus are a fire-meets-earth pair: our 78-pair rules table scores them as a demanding but workable match, not an easy one. The calculator below shows the live score and element analysis for Aries × Taurus right now, and you can swap in any two signs to check your own pairing.",
+  "ctas": [
+    {
+      "label": "Calculate your match score",
+      "href": "/compatibility/aries-and-taurus/#calculator",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculator",
+      "title": "Check the Aries-Taurus score live",
+      "body": "The calculator is preloaded with Aries and Taurus. You get the score, a one-sentence verdict and the per-dimension breakdown immediately — no sign-up, nothing stored. To verify any other pairing, just swap the signs and calculate again."
+    },
+    {
+      "id": "score-explained",
+      "title": "What the score means",
+      "body": "The score is not an opinion. It comes from the site's 78-pair rules table, built on three classical dimensions, and the full method is published on our [methodology page](/methodology/). Here is how each dimension reads for this pair.",
+      "items": [
+        {
+          "title": "Element: fire meets earth",
+          "body": "Aries is cardinal fire; Taurus is fixed earth. Fire against earth is scored as a low-complement match in our rules table — the flame wants to burn, the ground wants to hold its shape. This is the dimension that pulls the Aries-Taurus total down."
+        },
+        {
+          "title": "Modality: cardinal vs fixed",
+          "body": "Cardinal signs start things; fixed signs refuse to move once started. Cardinal-fixed pairs sit between the easy flex of cardinal-mutable and the standoff of two cardinals or two fixed signs — a workable middle, but one where someone has to yield."
+        },
+        {
+          "title": "Polarity and the wheel angle",
+          "body": "Aries and Taurus sit at adjacent signs on the zodiac wheel, and both are yang polarity signs. The angle between neighbors scores as a steady, everyday-contact pairing: these two are close enough to constantly affect each other, for better and for friction."
+        }
+      ]
+    },
+    {
+      "id": "strengths",
+      "title": "Why it works",
+      "body": "The same traits that make this pair demanding also make it valuable — for an Aries man with a Taurus woman, a Taurus man with an Aries woman, or any combination, the dynamic is the same because it comes from the signs, not the genders.",
+      "items": [
+        {
+          "title": "Aries brings the spark",
+          "body": "Cardinal fire energy means initiative: Aries starts things, says the thing, moves first. In love compatibility, that is the momentum that gets a cautious Taurus off the couch and into the world."
+        },
+        {
+          "title": "Taurus brings the ground",
+          "body": "Fixed earth means staying power: Taurus commits, sustains and finishes what Aries abandons halfway. That steadiness is exactly what impulsive fire needs to become something lasting."
+        }
+      ]
+    },
+    {
+      "id": "friction",
+      "title": "Where they clash",
+      "body": "No honest compatibility page hides the friction, and this pair has a clear one. The clashes below follow directly from the element and modality traits — nothing else is at work here.",
+      "items": [
+        {
+          "title": "Impulse vs routine",
+          "body": "Aries decides in a flash and Taurus has a routine for everything. Aries reads Taurus as stubborn; Taurus reads Aries as reckless. Both are half right, and neither enjoys being told so."
+        },
+        {
+          "title": "Speed vs patience",
+          "body": "Cardinal fire wants everything now; fixed earth sees no reason to hurry. Fast decisions feel hasty to Taurus, and slow ones feel like stalling to Aries. The fix is not personality change — it is agreeing in advance which decisions get to be fast."
+        }
+      ]
+    },
+    {
+      "id": "tips",
+      "title": "Dating and long-term tips",
+      "body": "Grounded only in what this pair's element and modality actually are, not generic advice:",
+      "items": [
+        {
+          "title": "Give the fire a fireproof plan",
+          "body": "Aries should bring spontaneity Taurus can plan around — pitch the adventure early, not at the door. Fixed earth says yes far more easily to a decision already made than to a surprise."
+        },
+        {
+          "title": "Let the earth set the pace once",
+          "body": "Taurus should let Aries lead the start of things — cardinal signs need to initiate to feel invested — then take over sustaining it. Each gets the role their modality is built for."
+        },
+        {
+          "title": "Fight on schedule, not in flashes",
+          "body": "Fire wants to argue it out immediately; earth needs time to process. Agreeing that a disagreement can be resumed later, rather than resolved on the spot, keeps the fire from scorching the ground."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Check any other pair",
+      "body": "This page is one entry of the site's 78-pair rules table. To see how any two signs score — including your own pairing — scroll back up to the calculator, swap the signs and calculate. For every pair at a glance, browse the full chart on the [compatibility page](/compatibility/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are Aries and Taurus compatible?",
+      "answer": "They are a workable, demanding match rather than an easy one. Fire against earth scores low on element complement, while the cardinal-fixed and neighbor-sign dimensions land in the middle, so the pair's total score is middling. Use the calculator on this page for the live number and the one-sentence verdict."
+    },
+    {
+      "question": "How is the compatibility score calculated?",
+      "answer": "Every pair is scored on three classical dimensions — element, modality and the angle between the two signs on the zodiac wheel — then combined into one 0–100 score. The rules come from our 78-pair table, and the full method is laid out on the [methodology page](/methodology/)."
+    },
+    {
+      "question": "Is this astrology tool scientific?",
+      "answer": "No. The calculator is for entertainment purposes only. It applies classical astrology rules consistently and transparently, but it is not a scientific measure of any real relationship."
+    }
+  ]
+}

@@ -176,16 +176,20 @@ async function drawCard(pair: PairResult, strings: UiStrings, brand: string | un
   return new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png"));
 }
 
-export default function Calculator({ strings, brand, resultOnly = false }: { strings: UiStrings; brand?: string; resultOnly?: boolean }) {
-  const [a, setA] = useState("leo");
-  const [b, setB] = useState("aries");
+export default function Calculator({ strings, brand, resultOnly = false, initialA = "leo", initialB = "aries", autoRun = false }: { strings: UiStrings; brand?: string; resultOnly?: boolean; initialA?: string; initialB?: string; autoRun?: boolean }) {
+  const [a, setA] = useState(initialA);
+  const [b, setB] = useState(initialB);
   const [nameA, setNameA] = useState("");
   const [nameB, setNameB] = useState("");
   const [birthA, setBirthA] = useState("");
   const [birthB, setBirthB] = useState("");
   const [badA, setBadA] = useState(false);
   const [badB, setBadB] = useState(false);
-  const [result, setResult] = useState<PairResult | null>(null);
+  const [result, setResult] = useState<PairResult | null>(() =>
+    // Pair pages (autoRun) render their fixed pair's real score on the server,
+    // so the preloaded result is in the HTML before any script runs.
+    autoRun && initialA && initialB ? computePair(initialA, initialB) : null,
+  );
   const [resultLoaded, setResultLoaded] = useState(!resultOnly);
   const [busy, setBusy] = useState(false);
   const [copied, setCopied] = useState(false);
@@ -239,6 +243,17 @@ export default function Calculator({ strings, brand, resultOnly = false }: { str
     setResult(computePair(a, b));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [a, b]);
+
+  // Pair pages preload a fixed pair (e.g. Aries & Taurus): show that pair's
+  // real score at once, through the same engine and live-update path.
+  const bootstrapped = useRef(false);
+  useEffect(() => {
+    if (!autoRun || bootstrapped.current) return;
+    bootstrapped.current = true;
+    const pair = initialA && initialB ? computePair(initialA, initialB) : null;
+    if (pair) { latest.current.live = true; setResult(pair); }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const setBirth = (side: "a" | "b", raw: string) => {
     const text = raw.trim();

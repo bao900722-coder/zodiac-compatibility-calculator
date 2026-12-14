@@ -251,6 +251,17 @@
       "navLabel": "Compatibility Chart",
       "lastModified": "2026-12-15",
       "canonical": "/compatibility/"
+    },
+    {
+      "path": "/compatibility/aries-and-taurus/",
+      "contentKey": "compatibility-aries-and-taurus",
+      "role": "tool_variant",
+      "title": "Aries and Taurus Compatibility: Score & Analysis",
+      "description": "Get a real Aries-Taurus compatibility score from our 78-pair rules table, see strengths and friction points, and verify it instantly in the calculator.",
+      "index": true,
+      "navLabel": "Aries & Taurus",
+      "lastModified": "2026-12-14",
+      "canonical": "/compatibility/aries-and-taurus/"
     }
   ],
   "nav": [
@@ -286,6 +297,10 @@
         {
           "label": "Compatibility Chart",
           "href": "/compatibility/"
+        },
+        {
+          "label": "Aries & Taurus",
+          "href": "/compatibility/aries-and-taurus/"
         }
       ]
     }
@@ -1801,6 +1816,10 @@
         {
           "label": "Compatibility Chart",
           "href": "/compatibility/"
+        },
+        {
+          "label": "Aries & Taurus",
+          "href": "/compatibility/aries-and-taurus/"
         }
       ]
     },
