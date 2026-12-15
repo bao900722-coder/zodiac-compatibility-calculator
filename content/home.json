@@ -35,6 +35,16 @@
       ]
     },
     {
+      "id": "calculator-explains",
+      "title": "What a zodiac compatibility calculator actually does",
+      "body": "A zodiac compatibility calculator takes two Sun signs — chosen from a list, or read from two birthdays — and nothing else. How does a zodiac compatibility calculator work? It measures the angle between the two signs on the zodiac wheel, reads their elements and modalities, and turns that arithmetic into a 0–100 zodiac compatibility score. What comes out is the score itself, a one-line verdict and a per-dimension breakdown, calculated in your browser in the same second."
+    },
+    {
+      "id": "checked-example",
+      "title": "A checked example: Leo and Aquarius",
+      "body": "Leo and Aquarius sit opposite each other on the zodiac wheel, and the calculator reads that opposition plainly: the 180° opposition sets the base score, while the supporting fire–air pairing shows up in the three-point reading that sits beside it. Below is the calculator's own output for the pair, checked on December 15, 2026: a score of 64 out of 100, band “Workable match”, verdict “A strong pairing”, with temperament 70 and everyday pace 58 in the three-point reading, and the per-dimension estimates shown under the same numbers. Swap in any other pairing and the same arithmetic produces the same kind of breakdown."
+    },
+    {
       "id": "sign-dates",
       "title": "Every sign's date range",
       "body": "The twelve ranges below are the ones the calculator uses to turn any birthday into a sign, following the standard tropical calendar tabulated by [Wikipedia's astrological sign table](https://en.wikipedia.org/wiki/Astrological_sign) and [The Farmers' Almanac's birthday guide](https://www.farmersalmanac.com/birthday-astrology).",
@@ -227,8 +237,8 @@
     },
     {
       "id": "how-it-works",
-      "title": "How the score is calculated",
-      "body": "The score combines the three classical building blocks astrologers use to describe a sign. The exact weights and a worked example are on the [methodology page](/methodology/). What sets this zodiac compatibility calculator apart from the quizzes most sites offer is that it shows the arithmetic: you can check any score against the same table yourself.",
+      "title": "How the score is built",
+      "body": "One zodiac compatibility score comes from three classical building blocks astrologers use to describe a sign. The exact weights, the full rules table and a worked example are on the [methodology page](/methodology/); this page keeps only the short version. What sets this zodiac compatibility checker apart from the quizzes most sites offer is that it shows the arithmetic: you can check any score against the same table yourself.",
       "steps": [
         {
           "title": "Element match",
@@ -241,6 +251,21 @@
         {
           "title": "Aspect match",
           "body": "The angle between the two signs on the zodiac wheel: comfortable angles raise the score, awkward ones lower it."
+        }
+      ]
+    },
+    {
+      "id": "boundaries",
+      "title": "What the score can and cannot tell you",
+      "body": "A zodiac compatibility score reads the relationship between two Sun signs — that is all, and this calculator is honest about it. It does not read a full synastry chart: no Moon, Venus or rising signs, no birth times, no houses, and nothing beyond the sign the Sun sat in on each birthday. Inside that boundary it is exact; outside it, it says nothing.",
+      "items": [
+        {
+          "title": "What it can tell you",
+          "body": "How the two signs' elements and modalities get along, where a pairing's friction comes from, and which angles on the wheel score high or low — the same result every time for the same pair."
+        },
+        {
+          "title": "What it cannot tell you",
+          "body": "How two whole birth charts interact, or whether a real relationship will last. For that you would need a full synastry reading with birth times and all the planets, which this tool deliberately does not pretend to give."
         }
       ]
     },
@@ -260,6 +285,14 @@
     }
   ],
   "faq": [
+    {
+      "question": "Is a zodiac compatibility score accurate?",
+      "answer": "Accurate to the rules it publishes: the same two signs always produce the same zodiac compatibility score, and every number traces back to the aspect, element and modality tables on the methodology page. What no Sun-sign score can do is measure a real relationship — treat it as entertainment, not a verdict on two people."
+    },
+    {
+      "question": "Can a zodiac compatibility calculator work from birthdays?",
+      "answer": "Yes. Enter each birth date instead of picking signs and the calculator converts it to its sign first, using the date ranges tabulated on this page, then scores the pair exactly as if the two signs had been picked by hand."
+    },
     {
       "question": "Is this calculator free to use?",
       "answer": "Yes. Every calculation is free, with no account and nothing to install, because the whole calculation runs on your own device. Results appear the moment you enter your two signs or birthdays, and you can run as many pairs as you like."
