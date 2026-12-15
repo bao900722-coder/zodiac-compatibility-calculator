@@ -211,6 +211,12 @@
     padding: 10px 8px;
     white-space: normal;
   }
+  .zdc-table th,
+  .zdc-editorial-table th,
+  .zdc-table td,
+  .zdc-editorial-table td {
+    min-width: 6rem;
+  }
 }
 
 /* Numbered step lists (how-it-works, guides). */
