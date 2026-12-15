@@ -81,17 +81,18 @@ function RuleTable({ table }: { table: NonNullable<HomeSection["table"]> }) {
 }
 
 /** The product's own result, drawn in code: the calculator's real output for one pair. */
-function ScoreFigure() {
-  const pair = computePair("aries", "taurus");
+function ScoreFigure({ a, b, caption }: { a: string; b: string; caption: string }) {
+  const pair = computePair(a, b);
   if (!pair) return null;
   const bars = [
     { label: "Overall match", value: pair.score },
     { label: "Temperament", value: pair.temperamentScore },
     { label: "Everyday pace", value: pair.paceScore },
   ];
+  const dims = pair.dimensionScores.map((d) => `${stringsForDimension(d.id)} ${d.score}`).join(" · ");
   return (
     <figure className="zdc-scorefig">
-      <figcaption>The calculator's actual output for Aries &amp; Taurus: a mid-range score, with the friction said plainly.</figcaption>
+      <figcaption>{caption}</figcaption>
       <div className="zdc-scorefig-bars">
         {bars.map((bar) => (
           <div key={bar.label} className="zdc-scorefig-row">
@@ -110,8 +111,15 @@ function ScoreFigure() {
           </div>
         ))}
       </div>
+      <p className="zdc-scorefig-dims">{pair.bandLabel}: {dims}</p>
     </figure>
   );
+}
+
+/** The dimension label from the calculator's own strings. */
+function stringsForDimension(id: string): string {
+  const s = (uiStringsFor("en") as unknown as Record<string, string>)[id];
+  return s ?? id;
 }
 
 /** The engine's real aspect scores for one example sign, from the same table the tool uses. */
@@ -267,7 +275,13 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
               {section.items?.length ? (
                 <Points items={section.items.map((item) => ({ title: item.title, text: item.body }))} />
               ) : null}
-              {section.id === "result-gives" ? <ScoreFigure /> : null}
+              {section.id === "checked-example" ? (
+                <ScoreFigure
+                  a="leo"
+                  b="aquarius"
+                  caption="The calculator's own output for Leo & Aquarius, checked December 15, 2026."
+                />
+              ) : null}
             </Section>
           );
         })}
