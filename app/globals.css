@@ -717,6 +717,7 @@
   border-radius: var(--radius-lg);
   padding: 16px 20px;
   background: var(--surface-alt);
+  min-width: 0;
 }
 .zdc-takeaway.is-challenge {
   background: #F2E0DB;
@@ -730,6 +731,7 @@
   font-weight: 700;
   font-size: 1rem;
   color: var(--text-on-surface);
+  overflow-wrap: anywhere;
 }
 .zdc-takeaway ul {
   margin: 0;
@@ -737,6 +739,21 @@
   display: grid;
   gap: 6px;
   color: var(--text-on-surface);
+  overflow-wrap: anywhere;
+}
+.zdc-section-image {
+  margin: 0 0 16px;
+}
+.zdc-section-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+}
+.zdc-section-image figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
 }
 .zdc-actions {
   display: flex;

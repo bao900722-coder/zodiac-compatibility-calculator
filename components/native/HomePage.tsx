@@ -20,7 +20,20 @@ type HomeSection = {
     rows: { cells: string[]; sourceUrl?: string; status?: string; observedAt?: string }[];
     lastCheckedAt?: string;
   };
+  image?: { src: string; alt: string; credit: string; sourceUrl: string };
 };
+
+/** The section's own photograph, with the licence credit the copy asks for. */
+function SectionImage({ image }: { image: NonNullable<HomeSection["image"]> }) {
+  return (
+    <figure className="zdc-section-image">
+      <img src={image.src} alt={image.alt} loading="lazy" />
+      <figcaption>
+        Photo: <a href={image.sourceUrl} rel="noopener">{image.credit}</a>
+      </figcaption>
+    </figure>
+  );
+}
 
 /** The rule table from the approved copy, with its sources and check date. */
 function RuleTable({ table }: { table: NonNullable<HomeSection["table"]> }) {
@@ -248,6 +261,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
               ) : null}
               {section.id === "how-it-works" ? <AspectScoreTable /> : null}
               {section.id === "how-it-works" ? <AspectWheel /> : null}
+              {section.image ? <SectionImage image={section.image} /> : null}
               {section.table ? <RuleTable table={section.table} /> : null}
               {section.id === "sign-dates" ? <SignLookup strings={strings} /> : null}
               {section.items?.length ? (

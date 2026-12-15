@@ -14,7 +14,7 @@
     {
       "id": "result-gives",
       "title": "What the result gives you",
-      "body": "Every result answers one question — how well these two signs get along, and why. Compatibility by birthday works the same way: enter each birth date and the calculator converts it to its sign before scoring.",
+      "body": "Every result answers one question — how well these two signs get along, and why. Compatibility by birthday works the same way: enter each birth date and the calculator converts it to its sign before scoring. Because the whole zodiac compatibility calculator runs in your browser, the pair you look up is never sent anywhere.",
       "items": [
         {
           "title": "The score",
@@ -40,6 +40,7 @@
       "body": "The twelve ranges below are the ones the calculator uses to turn any birthday into a sign, following the standard tropical calendar tabulated by [Wikipedia's astrological sign table](https://en.wikipedia.org/wiki/Astrological_sign) and [The Farmers' Almanac's birthday guide](https://www.farmersalmanac.com/birthday-astrology).",
       "table": {
         "caption": "The 12 zodiac signs, their date ranges, elements and modalities",
+        "lastCheckedAt": "2026-12-12",
         "columns": [
           "Sign",
           "Dates",
@@ -227,7 +228,7 @@
     {
       "id": "how-it-works",
       "title": "How the score is calculated",
-      "body": "The score combines the three classical building blocks astrologers use to describe a sign. The exact weights and a worked example are on the [methodology page](/methodology/).",
+      "body": "The score combines the three classical building blocks astrologers use to describe a sign. The exact weights and a worked example are on the [methodology page](/methodology/). What sets this zodiac compatibility calculator apart from the quizzes most sites offer is that it shows the arithmetic: you can check any score against the same table yourself.",
       "steps": [
         {
           "title": "Element match",

@@ -1,5 +1,5 @@
 {
-  "title": "Zodiac Compatibility Calculator: How It Works",
+  "title": "How Is Zodiac Compatibility Calculated? The Zodiac Compatibility Calculator's Method",
   "description": "How the Zodiac Compatibility Calculator turns two sun signs into a 0–100 score from elements, modalities and aspects — the dates, the three dimensions, and the limits.",
   "h1": "How the Zodiac Compatibility Calculator Works",
   "heroText": "The calculator takes two zodiac signs, or two birth dates it converts using the 12 published date ranges, and returns a 0–100 score with a one-sentence verdict and a per-dimension breakdown you can copy and share. This page shows exactly how that [sun sign compatibility](/) score is built: the date table, the three classical dimensions, and what the tool honestly does not do.",
@@ -14,11 +14,11 @@
     {
       "id": "method",
       "title": "The method, step by step",
-      "body": "Every calculation runs the same three steps: turn the inputs into two sun signs, score the pair on three classical dimensions, then combine those scores into one 0–100 number. Nothing about the visitor, the birth date or the result is stored between steps.",
+      "body": "Every calculation runs the same three steps: turn the inputs into two sun signs, score the pair on three classical dimensions, then combine those scores into one 0–100 number. Nothing about the visitor, the birth date or the result is stored between steps. So how is zodiac compatibility calculated here, in one line: dates become signs, signs are scored on three classical dimensions, and those scores combine into one number.",
       "items": [
         {
           "title": "Step 1: two birth dates or two signs",
-          "body": "You can enter two signs directly, or two birth dates. A birth date is matched against the 12 published date ranges below, and the matching sign is used. The table is the same one most western astrology sites publish."
+          "body": "You can enter two signs directly, or two birth dates. A birth date is matched against the 12 published date ranges below, and the matching sign is used. The table is the same one most western astrology sites publish. Anyone asking how is zodiac compatibility calculated from dates alone gets only half the answer here: the date picks the sign, and the scoring happens in the two steps after."
         },
         {
           "title": "Step 2: three classical dimensions",
@@ -26,7 +26,7 @@
         },
         {
           "title": "Step 3: one 0–100 score and a verdict",
-          "body": "The three dimension scores are combined and rescaled to 0–100. You get the number, a one-sentence verdict, a short per-dimension breakdown, and a shareable match result you can copy."
+          "body": "The three dimension scores are combined and rescaled to 0–100. You get the number, a one-sentence verdict, a short per-dimension breakdown, and a shareable match result you can copy. This final blend is the step most pages that promise to show how is zodiac compatibility calculated skip: the weighting (elements 40%, modalities 30%, aspects 30%) is stated here rather than left hidden."
         },
         {
           "title": "Element match: fire, earth, air, water",
@@ -241,7 +241,7 @@
     {
       "id": "sources",
       "title": "Where the data comes from",
-      "body": "The method is the classical one: the four elements and the three modalities come from Hellenistic astrology, and the five aspect angles are the standard ones every western astrology tradition uses. The 12 date ranges in the table above were cross-checked against the signs pages of the large astrology portals, such as [Horoscope.com's zodiac signs pages](https://horoscope.com/) (read 12 Dec 2026) and [Astrology.com](https://www.astrology.com/) (read 12 Dec 2026), which publish the same dates. Where those portals agree, this site publishes their dates; a [sign near its cusp dates](/methodology/) may still differ from one portal's table by a day.",
+      "body": "The method is the classical one: the four elements and the three modalities come from Hellenistic astrology, and the five aspect angles are the standard ones every western astrology tradition uses. Most portals that answer the question “how is zodiac compatibility calculated?” stop at the element table; the modality and aspect stages below are what this page adds. The 12 date ranges in the table above were cross-checked against the signs pages of the large astrology portals, such as [Horoscope.com's zodiac signs pages](https://horoscope.com/) (read 12 Dec 2026) and [Astrology.com](https://www.astrology.com/) (read 12 Dec 2026), which publish the same dates. Where those portals agree, this site publishes their dates; a [sign near its cusp dates](/methodology/) may still differ from one portal's table by a day.",
       "items": [
         {
           "title": "What the tool reads",
