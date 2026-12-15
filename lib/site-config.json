@@ -1848,5 +1848,8 @@
   "footerNote": "Zodiac Compatibility Calculator is an independent entertainment site and is not affiliated with astrology.com, horoscope.com or any astrology publisher. Scores are for fun — never medical, financial or relationship advice.",
   "attribution": false,
   "contactEmail": "hello@compatibility.yizuolab.com",
+  "analyticsTags": {
+    "ga4": "G-L7TD8XZZFQ"
+  },
   "googleSiteVerification": "opx0Gi7--AHtG0tq9H1W-YCDCQg0_V1hgwZ0atXgqaU"
 }
