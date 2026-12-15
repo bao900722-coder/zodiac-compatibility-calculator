@@ -22,15 +22,24 @@ export async function handleEventsPost(request, env, ctx) {
     at: Math.floor(Date.now() / 1000),
   };
   try {
+    // The record table is shipsite_events: one row per event, id "evt_" +
+    // 16 hex, as the platform's review reads it. A failed write (missing
+    // table, quota) never blocks the visitor's task.
     await env.DB.prepare(
-      `INSERT INTO site_events (name, path, sid, props, created_at) VALUES (?1, ?2, ?3, ?4, ?5)`
-    ).bind(row.name, row.path, row.sid, row.props, row.at).run();
+      `INSERT INTO shipsite_events (id, name, path, sid, props, created_at) VALUES (?1, ?2, ?3, ?4, ?5, ?6)`
+    ).bind(newEventId(), row.name, row.path, row.sid, row.props, row.at).run();
   } catch (error) {
     // The page already keeps its own record; a log write that cannot run
     // (missing table, quota) never blocks the visitor's task.
     console.error("event_write_failed", error);
   }
   return new Response(null, { status: 204 });
+}
+
+function newEventId() {
+  const bytes = new Uint8Array(8);
+  crypto.getRandomValues(bytes);
+  return "evt_" + Array.from(bytes).map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
 function safeJson(value) {
