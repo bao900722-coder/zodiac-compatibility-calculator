@@ -28,6 +28,11 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
         </Section>
         <Section id="form">
           <ContactForm language={language} />
+          {typeof content.lastChecked === "string" ? (
+            <p className="zdc-updated">
+              Page last updated <time dateTime={content.lastChecked}>{content.lastChecked}</time>.
+            </p>
+          ) : null}
         </Section>
         {sections.map((section) =>
           section.items?.length ? (

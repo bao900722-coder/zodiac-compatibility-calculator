@@ -17,6 +17,7 @@
   --accent-hover: #A86567;
   --on-accent: #FFFFFF;
   --line: #E4D8CB;
+  --field-line: #8A786B;
   --paper-line: #E4D8CB;
   --error: #A12830;
   --error-ink: #98494C;
@@ -90,7 +91,7 @@ button.ss-secondary:disabled { opacity: 0.45; cursor: not-allowed; }
   appearance: none;
   background: var(--surface);
   color: var(--text-on-surface);
-  border: 1.5px solid var(--line);
+  border: 1.5px solid var(--field-line);
   border-radius: var(--radius);
   min-height: 48px;
   font-size: 17px;

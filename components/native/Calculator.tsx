@@ -524,7 +524,7 @@ export default function Calculator({ strings, brand, resultOnly = false, initial
                   <button type="button" className="ss-secondary" onClick={() => void copy()}>
                     {copied ? strings.copied : strings.copyResult}
                   </button>
-                  <button type="button" className="ss-secondary" onClick={() => void download()}>
+                  <button type="button" className="ss-secondary" data-shipsite-export="png" onClick={() => void download()}>
                     {strings.downloadCard}
                   </button>
                   {resultOnly ? (

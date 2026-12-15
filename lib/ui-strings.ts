@@ -85,7 +85,7 @@ const primary = {
   lookupNeed: "Enter a birthday",
   tryExample: "Try an example",
   exampleCredit: "The example pair uses the site's own zodiac sign data (Leo and Aquarius).",
-  lookupExampleCredit: "The example date, August 4, falls under Leo in the site's own zodiac sign data.",
+  lookupExampleCredit: "Try the example date, August 4 — it comes back as a Leo.",
   lookupYourSign: "Your sign",
   lookupDates: "Dates",
   lookupElement: "Element",
